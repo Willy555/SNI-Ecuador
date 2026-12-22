@@ -6,7 +6,7 @@ Red, generación, demanda e hidrología del SNI en tablas CSV, por elemento y si
 
 ![Mapa de la red existente del SNI, de 22 a 500 kV](imagenes/mapa_red_SNI.png)
 
-Todas las líneas en servicio de 22 a 500 kV sobre el Ecuador continental. Las líneas unen sus extremos en recta y no siguen su recorrido real. La posición de cada punto es aproximada o estimada, y su método está en [`ubicaciones_del_mapa.csv`](imagenes/ubicaciones_del_mapa.csv). Esas ubicaciones sirven para dibujar, no son un dato de CENACE.
+Todas las líneas en servicio de 22 a 500 kV sobre el Ecuador continental. A la derecha se amplían Quito, Guayaquil y Cuenca, donde la red es más densa. Las líneas unen sus extremos en recta y no siguen su recorrido real. La posición de cada punto es aproximada o estimada, y su método está en [`ubicaciones_del_mapa.csv`](imagenes/ubicaciones_del_mapa.csv). Esas ubicaciones sirven para dibujar, no son un dato de CENACE.
 
 Para ver los nombres de las subestaciones hay dos esquemas: [red completa](imagenes/red_completa_SNI.png) y [solo 230 y 500 kV](imagenes/red_230_500_kV.png).
 
