@@ -1,0 +1,8 @@
+elemento,motivo
+G_XFIC_PERU,"generador ficticio, equivalente o del exterior"
+G_E_Colombia,"generador ficticio, equivalente o del exterior"
+G_XFICTI_POMA,"generador ficticio, equivalente o del exterior"
+C_XFICTI_POMA,"carga ficticia, fuera de servicio"
+C_XFICTI_PERU,"carga ficticia, fuera de servicio"
+C_XFICTI_TULCA,"carga ficticia, fuera de servicio"
+Impedancia Equivalente,impedancia equivalente del sistema colombiano

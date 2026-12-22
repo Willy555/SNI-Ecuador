@@ -1,0 +1,63 @@
+central,unidades,P_min_MW,P_max_MW,tipo,factor_produccion_MW_m3s,caudal_turbinable_min_m3s,caudal_turbinable_max_m3s,FOR_pct
+Coca Codo S.,8,0.0,187.5,Pasada,5.304,0.0,34.8,5
+Paute AB,5,0.0,105.0,Embalse,5.595,0.0,19.102,5.2
+Paute C,5,0.0,115.0,Embalse,5.595,0.0,20.92,8
+Mazar,2,0.0,85.0,Embalse,1.26,0.0,73.0,8
+M. Laniado,3,55.0,71.0,Embalse,0.5243,105.0,135.43,8.85
+Pucará,2,0.0,36.5,Embalse,3.528,0.0,10.345,8.27
+Agoyan,2,0.0,78.0,Pasada,1.3,0.0,60.0,8.17
+San Francisco,2,0.0,106.0,Pasada,1.88,0.0,58.0,7.75
+Sibimbe,2,0.0,7.5,Pasada,1.2,0.0,6.7,0.3
+Ocaña,2,0.0,13.0,Pasada,3.183,0.0,4.1,4.37
+Abanico,5,0.0,7.7,Pasada,3.08,0.0,2.5,3
+Calope A,1,0.0,9.0,Pasada,1.433,0.0,5.79,0.5
+Calope B,1,0.0,9.0,Pasada,1.433,0.0,6.21,0.5
+Baba,2,0.0,21.0,Pasada,0.246,0.0,85.5,0.2
+Manduriacu,2,10.0,32.5,Pasada,0.3095,32.4,105.0,0.3
+San Bartolo,3,7.0,17.1,Pasada,0.57,12.29,30.0,0.3
+Alazan,1,1.0,3.0,Pasada,1.731,0.5778,1.7335,0.3
+San Jose Tambo,2,1.5,4.0,Pasada,1.195,1.3,6.5,-
+Sopladora,3,106.0,162.34,Pasada,3.264,32.4756,49.733,4.626
+Topo,2,0.0,14.6,Pasada,1.46,0.0,10.0,9.1
+Hidrovictoria,2,0.0,5.0,Pasada,3.65,0.0,1.37,8.86
+Due 1,2,0.0,25.0,Pasada,0.994,0.0,25.0,-
+Due 2,1,0.0,15.0,Pasada,0.994,0.0,15.091,-
+Delsitanisagua,3,0.0,60.0,Pasada,4.241,0.0,14.147,-
+Sigchos,3,1.25,6.19,Pasada,2.664,0.47,2.33,-
+Palmira,2,2.5,5.0,Pasada,0.7752,3.25,6.5,-
+Normandia,5,0.0,9.92,Pasada,2.1,0.0,4.72,-
+Pusuno 1,2,5.2,11.02,Pasada,1.758,3.0,12.0,-
+Pusuno 2,2,4.0,8.11,Pasada,1.3319,3.0,12.0,-
+Minas San Francisco,3,20.0,90.0,Pasada,4.154,4.813,21.666,-
+Rio Verde,2,0.0,5.0,Pasada,1.713,0.0,2.9188,-
+Perlabi,1,0.0,2.78,Pasada,0.653,0.0,4.26,-
+San Jose de Minas,1,0.0,5.95,Pasada,2.5869,0.0387,2.3,-
+Vindobona,1,0.0,4.87,Pasada,1.0,0.0,4.875,-
+Chalpi,2,0.0,3.79,Pasada,6.9,0.0,1.1,-
+Alluriquin,3,34.0,68.0,Pasada,2.04,16.666,33.333,-
+Sarapullo,3,8.0,15.79,Pasada,1.23,6.504,13.13,-
+Sabanilla,2,0.0,15.0,Pasada,1.5,0.0,10.0,-
+Ulba,1,0.0,1.0,Pasada,0.6385,0.62,1.55,-
+Calera A,1,0.5,2.0,Pasada,,,,8.25
+Isimachi A,3,0.0,0.75,Pasada,,,,-
+Saucay A,4,0.0,6.0,Pasada,,,,4.3
+Saymirin,6,0.0,2.4,Pasada,,,,4.3
+Saymirin V,2,0.0,3.75,Pasada,,,,4.3
+Cumbaya A,4,0.0,10.0,Pasada,,,,6.5
+Nayon,2,0.0,15.0,Pasada,,,,6.5
+Guangopolo A,6,0.0,3.5,Pasada,,,,6.5
+Los Chillos,2,0.0,0.9,Pasada,,,,6.5
+Alao A,4,0.0,2.61,Pasada,,,,3.46
+Illuchi A,4,0.0,1.0,Pasada,,,,5.56
+Illuchi B,2,0.0,2.5,Pasada,,,,5.56
+Ambi A,2,0.0,4.0,Pasada,,,,8.25
+La Playa A,3,0.0,0.4,Pasada,,,,8.25
+Peninsula,4,0.0,0.8,Pasada,,,,3.96
+Carmen,1,0.0,8.3,Pasada,,,,2.89
+Papallacta,2,0.0,3.1,Pasada,,,,0.5
+Loreto,1,0.0,2.1,Pasada,,,,0.5
+Carlos mora,3,0.0,0.8,Pasada,,,,13.85
+Pasochoa,2,0.0,2.3,Pasada,,,,6.5
+Rio Blanco,1,0.0,3.0,Pasada,,,,3.46
+San Miguel de Carchi,1,0.0,2.94,Pasada,,,,8.25
+Recuperadora,1,0.0,14.7,Pasada,,,,2.89

@@ -1,0 +1,681 @@
+barra,kV_nominal,subestacion,zona_CENACE,pais,tipo,V_P03_pu,V_P12_pu,V_P19_pu
+Chorrillos_500,500.0,Chorrillos_500,Red 230,Ecuador,barra principal,0.9363472,0.9359873,0.9226538
+Coca_Codo_500,500.0,Coca_Codo_500,Zona Santa Rosa - Totoras,Ecuador,barra principal,1.01059,1.012975,1.017992
+El_Inga_500,500.0,El_Inga_500,Zona Santa Rosa - Totoras,Ecuador,barra principal,1.011792,1.013741,1.009685
+GIS_1_500,500.0,,Zona Santa Rosa - Totoras,Ecuador,barra principal,1.010616,1.012985,1.01797
+GIS_2_500,500.0,,Zona Santa Rosa - Totoras,Ecuador,barra principal,1.010615,1.012985,1.017971
+San_Rafael_500,500.0,San_Rafael_500,Zona Santa Rosa - Totoras,Ecuador,barra principal,1.011385,1.013612,1.017987
+Tisaleo_500,500.0,Tisaleo_500,Red 230,Ecuador,barra principal,0.9948321,0.9959294,0.9870372
+Adelca_230,230.0,,Zona Molino Milagro,Ecuador,barra principal,0.978192,0.9864088,0.9662734
+Alipio_230,230.0,,Zona Molino Milagro,Ecuador,barra principal,,,
+Alluriquin_230,230.0,Alluriquin_230,Zona Santa Rosa - Totoras,Ecuador,barra principal,1.020597,1.01823,1.016858
+Baba_230,230.0,Baba_230,Zona Santo Domingo - Quevedo,Ecuador,barra principal,1.018942,1.013112,1.003928
+Baba_Central_230,230.0,,Zona Santo Domingo - Quevedo,Ecuador,barra principal,1.019011,1.013177,1.003998
+Bomboiza_230,230.0,Bomboiza_230,Zona Santa Rosa - Totoras,Ecuador,barra principal,1.028213,1.050871,1.042348
+Cajas_230,230.0,Cajas_230,Red 230,Ecuador,barra principal,1.01928,1.010307,1.009559
+Cap_Esclusas_230,230.0,Cap_Esclusas_230,Zona Pascuales,Ecuador,barra principal,0.9918562,1.003433,0.9862425
+Chorrillos_230,230.0,Chorrillos_230,Red 230,Ecuador,barra principal,1.003254,1.001871,0.9860844
+Dos_Cerritos_230,230.0,Dos_Cerritos_230,Zona Molino Milagro,Ecuador,barra principal,0.9948649,0.9927471,0.9759691
+Dos_Cerritos_TMK_230,230.0,,Zona Molino Milagro,Ecuador,barra principal,0.994857,0.992742,0.9759624
+Due_230,230.0,,Zona Santa Rosa - Totoras,Ecuador,barra principal,1.023502,1.021808,1.024754
+Duran_230,230.0,Duran_230,Zona Molino Milagro,Ecuador,barra principal,0.961746,0.9756375,0.9530967
+E113_Tanicuchi_A_230,230.0,,Zona Santa Rosa - Totoras,Ecuador,barra principal,1.012593,1.008976,1.010214
+E113_Tanicuchi_B_230,230.0,,Zona Santa Rosa - Totoras,Ecuador,barra principal,1.012853,1.009506,1.010632
+E121_Frontera_Peru_230,230.0,,Zona Molino Milagro,Ecuador,barra principal,,0.9737361,0.9419195
+E20_Machala_230,230.0,,Zona Molino Milagro,Ecuador,barra principal,,0.9733749,0.9415701
+El_Inga_230,230.0,El_Inga_230,Zona Santa Rosa - Totoras,Ecuador,barra principal,1.014534,1.005418,1.009817
+Esmeraldas_230,230.0,Esmeraldas_230,Zona Santo Domingo - Quevedo,Ecuador,barra principal,1.006087,1.023328,1.017652
+Frontera_Peru_230,230.0,,Zona Molino Milagro,Ecuador,barra principal,0.9510025,0.9737361,0.9419195
+Jamondino_230,230.0,,Interconexiones CAN,Colombia,barra principal,1.015518,1.009373,1.003456
+Jivino_230,230.0,Jivino_230,Zona Santa Rosa - Totoras,Ecuador,barra principal,1.024885,1.021518,1.025779
+Machala_230,230.0,Machala_230,Zona Molino Milagro,Ecuador,barra principal,0.9595584,0.9807145,0.9513931
+Manduriacu_230,230.0,Manduriacu_230,Zona Santo Domingo - Quevedo,Ecuador,barra principal,1.024305,1.02241,1.021936
+Mazar_U1_230,230.0,,Zona Molino Milagro,Ecuador,barra principal,1.00883,1.030637,1.019369
+Mazar_U2_230,230.0,,Zona Molino Milagro,Ecuador,barra principal,1.008752,1.030622,1.019347
+Milagro_230,230.0,Milagro_230,Zona Molino Milagro,Ecuador,barra principal,0.979358,0.9875783,0.9669541
+Minas_San_Francisco_230,230.0,,Zona Molino Milagro,Ecuador,barra principal,0.9830282,1.007477,0.9851256
+Mirador_230,230.0,Mirador_230,Zona Santa Rosa - Totoras,Ecuador,barra principal,1.028487,1.051165,1.042619
+Mirador_230__2,230.0,Mirador_230,Zona Santa Rosa - Totoras,Ecuador,seccion o celda separada por un interruptor abierto,,,
+Mirador_230__3,230.0,Mirador_230,Zona Santa Rosa - Totoras,Ecuador,seccion o celda separada por un interruptor abierto,,,
+Molino_230,230.0,Molino_230,Zona Molino Milagro,Ecuador,barra principal,1.011859,1.035578,1.025009
+Normandia_230,230.0,,Zona Molino Milagro,Ecuador,barra principal,1.02303,1.048145,1.040875
+Novacero_230,230.0,,Zona Santa Rosa - Totoras,Ecuador,barra principal,1.012009,1.008653,1.009989
+Nueva_Prosperina_230,230.0,Nueva_Prosperina_230,Zona Pascuales,Ecuador,barra principal,0.9973437,0.993286,0.9773763
+Pascuales_230,230.0,Pascuales_230,Zona Pascuales,Ecuador,barra principal,1.001187,0.9996056,0.9837107
+Pimampiro_230,230.0,Pimampiro_230,Zona Santa Rosa - Totoras,Ecuador,barra principal,1.024091,1.014717,1.011631
+Pomasqui_230,230.0,Pomasqui_230,Zona Santa Rosa - Totoras,Ecuador,barra principal,1.015308,1.006539,1.006859
+Quevedo_230,230.0,Quevedo_230,Zona Santo Domingo - Quevedo,Ecuador,barra principal,1.014572,1.006402,0.994056
+Riobamba_230,230.0,Riobamba_230,Zona Santa Rosa - Totoras,Ecuador,barra principal,1.016123,1.019003,1.016877
+SE La Avanzada 230,230.0,SE La Avanzada 230,Zona Molino Milagro,Ecuador,barra principal,0.9502591,0.9729749,0.9411831
+San_Bartolo_230,230.0,,Zona Molino Milagro,Ecuador,barra principal,1.017042,1.042441,1.036656
+San_Francisco_230,230.0,,Zona Santa Rosa - Totoras,Ecuador,barra principal,1.025691,1.028499,1.023979
+San_Gregorio_230,230.0,San_Gregorio_230,Zona Santo Domingo - Quevedo,Ecuador,barra principal,0.9984658,0.977086,0.9658375
+San_Juan _Manta_230,230.0,San_Juan _Manta_230,Zona Santo Domingo - Quevedo,Ecuador,barra principal,0.9945661,0.9701965,0.9590357
+San_Rafael_230,230.0,San_Rafael_230,Zona Santa Rosa - Totoras,Ecuador,barra principal,1.021457,1.020627,1.024475
+Santa_Rosa_230,230.0,Santa_Rosa_230,Zona Santa Rosa - Totoras,Ecuador,barra principal,1.014019,1.00634,1.007135
+Santo_Domingo_230,230.0,Santo_Domingo_230,Zona Santo Domingo - Quevedo,Ecuador,barra principal,1.019387,1.017379,1.013493
+Sarapullo_230,230.0,,Red 230,Ecuador,barra principal,1.021103,1.018725,1.0169
+Shushufindi_230,230.0,Shushufindi_230,Zona Santa Rosa - Totoras,Ecuador,barra principal,1.025535,1.022167,1.02643
+Sinincay_230,230.0,,Zona Molino Milagro,Ecuador,barra principal,1.006098,1.025065,1.010919
+Sopladora_230,230.0,Sopladora_230,Zona Molino Milagro,Ecuador,barra principal,1.012926,1.0386,1.033495
+Taday_230,230.0,Taday_230,Zona Santa Rosa - Totoras,Ecuador,barra principal,1.015723,1.035713,1.027214
+Tanicuchi_230,230.0,Tanicuchi_230,Zona Santa Rosa - Totoras,Ecuador,barra principal,1.012431,1.008982,1.010244
+Tisaleo_230,230.0,Tisaleo_230,Red 230,Ecuador,barra principal,0.9948547,0.9959519,0.9870596
+Totoras_230,230.0,Totoras_230,Zona Santa Rosa - Totoras,Ecuador,barra principal,1.020838,1.021728,1.01964
+Trinitaria_230,230.0,Trinitaria_230,Zona Pascuales,Ecuador,barra principal,0.9950904,0.9916916,0.9766175
+Union_1_230,230.0,,Zona Molino Milagro,Ecuador,barra principal,0.9771892,1.00033,0.9759758
+Union_2_230,230.0,,Zona Molino Milagro,Ecuador,barra principal,0.9844364,1.007131,0.9849414
+Zhoray_230,230.0,Zhoray_230,Zona Molino Milagro,Ecuador,barra principal,1.008675,1.030343,1.018919
+Zorritos_230,230.0,,Zona Molino Milagro,Ecuador,barra principal,0.0,0.0,0.0
+Adelca_138,138.0,,Zona Quito,Ecuador,barra principal,1.019504,1.010902,1.010392
+Agoyan_138,138.0,Agoyan_138,Zona Santa Rosa - Totoras,Ecuador,barra principal,1.031792,1.041171,1.044349
+Alangasi(SE26)_138,138.0,,Zona Quito,Ecuador,barra principal,1.018161,1.008876,1.011665
+Ambato_138,138.0,Ambato_138,Zona Santa Rosa - Totoras,Ecuador,barra principal,1.022775,1.024947,1.028177
+Banos_138,138.0,Banos_138,Zona Santa Rosa - Totoras,Ecuador,barra principal,1.031691,1.040486,1.043447
+Bicentenario(SE51)_138,138.0,,Zona Quito,Ecuador,barra principal,1.032651,1.021285,1.018938
+Booster1_138,138.0,,Zona Quito,Ecuador,barra principal,1.01968,1.00906,1.014124
+Booster2_138,138.0,,Zona Quito,Ecuador,barra principal,1.019438,1.008988,1.013878
+Boosters0_138,138.0,,Zona Quito,Ecuador,barra principal,1.019666,1.009046,1.01411
+Boosters_138,138.0,,Zona Quito,Ecuador,barra principal,1.019438,1.008988,1.013878
+CGSR_138,138.0,CGSR_138,Zona Santa Rosa - Totoras,Ecuador,barra principal,1.027378,1.019821,1.019252
+Cap_Santa_Rosa_138,138.0,Cap_Santa_Rosa_138,Zona Santa Rosa - Totoras,Ecuador,barra principal,1.027606,1.019853,1.019387
+Caraguay_138,138.0,Caraguay_138,Zona Pascuales,Ecuador,barra principal,1.013918,1.014693,1.002488
+Cedege_Pascuales_138,138.0,,Zona Pascuales,Ecuador,barra principal,1.016467,1.014848,0.9993544
+Chilibulo(SE05)_138,138.0,,Zona Quito,Ecuador,barra principal,1.028965,1.02013,1.017534
+Chone_138,138.0,Chone_138,Zona Santo Domingo - Quevedo,Ecuador,barra principal,0.9834989,0.9757069,0.9453647
+Chongon_138,138.0,Chongon_138,Zona Pascuales,Ecuador,barra principal,0.99558,1.000881,0.9786875
+Concordia_138,138.0,Concordia_138,Zona Santo Domingo - Quevedo,Ecuador,barra principal,1.008938,1.010172,1.002193
+Conocoto(SE23)_B3_138,138.0,,Zona Santa Rosa - Totoras,Ecuador,barra principal,1.0279,1.01675,1.014632
+Cotocollao(SE19)_138,138.0,,Zona Quito,Ecuador,barra principal,1.029836,1.01988,1.015097
+Cristiania(SE18)_138,138.0,,Zona Quito,Ecuador,barra principal,1.029643,1.018423,1.01528
+Cuenca_138,138.0,Cuenca_138,Zona Molino Milagro,Ecuador,barra principal,1.003962,1.015918,1.010094
+Cumbaratza_138,138.0,Cumbaratza_138,Zona Molino Milagro,Ecuador,barra principal,1.034508,1.024996,1.032708
+Daule_Peripa_138,138.0,Daule_Peripa_138,Zona Santo Domingo - Quevedo,Ecuador,barra principal,1.017592,1.024248,1.014344
+Delsitanisagua_138,138.0,Delsitanisagua_138,Zona Molino Milagro,Ecuador,barra principal,1.036733,1.028496,1.037398
+E001_EEQ_138,138.0,,Zona Santa Rosa - Totoras,Ecuador,barra principal,1.031343,1.018135,1.015685
+E001_EME_GYE_138,138.0,,Zona Pascuales,Ecuador,barra principal,1.009547,0.9987994,0.9871285
+E089_GYE_138,138.0,,Zona Pascuales,Ecuador,barra principal,1.009567,0.9988403,0.9871637
+E103_Pucara_138,138.0,,Zona Santa Rosa - Totoras,Ecuador,barra principal,1.009543,1.00422,1.009611
+E1A_TGM_II_138,138.0,,Zona Molino Milagro,Ecuador,barra principal,1.007625,1.014452,1.004929
+E42_Tanicuchi_138,138.0,,Zona Santa Rosa - Totoras,Ecuador,barra principal,1.00996,1.003918,1.007692
+E65_TGM_II_138,138.0,,Zona Molino Milagro,Ecuador,barra principal,1.006109,1.011883,1.001695
+El_Carmen_138,138.0,,Zona Quito,Ecuador,barra principal,1.022451,1.013649,1.015307
+El_Inga_138,138.0,El_Inga_138,Zona Santa Rosa - Totoras,Ecuador,barra principal,1.016295,1.006852,1.010709
+El_Obraje(SE73)_138,138.0,,Zona Quito,Ecuador,barra principal,1.020834,1.012169,1.011642
+Electroquil_138,138.0,,Zona Pascuales,Ecuador,barra principal,0.9890707,0.9964038,0.9734351
+Esclusas_138,138.0,Esclusas_138,Zona Pascuales,Ecuador,barra principal,1.014715,1.016449,1.003822
+Esmeraldas_138,138.0,Esmeraldas_138,Zona Santo Domingo - Quevedo,Ecuador,barra principal,1.021369,1.040449,1.03387
+Estructura42_1_EEQ_138,138.0,,Zona Quito,Ecuador,barra principal,1.025315,1.017045,1.017599
+Estructura42_2_EEQ_138,138.0,,Zona Quito,Ecuador,barra principal,1.018226,1.008954,1.011728
+Estuctura_10A_EEQ_138,138.0,,Zona Quito,Ecuador,barra principal,1.032749,1.021333,1.018984
+Estuctura_10B_EEQ_138,138.0,,Zona Quito,Ecuador,barra principal,1.032438,1.020988,1.018643
+Estuctura_38_EEQ_138,138.0,,Zona Quito,Ecuador,barra principal,1.03192,1.021489,1.01875
+Eugenio_Espejo(SE59)_138,138.0,,Zona Quito,Ecuador,barra principal,1.027707,1.019149,1.017329
+Francisco_de_Orellana_138,138.0,Francisco_de_Orellana_138,Zona Santa Rosa - Totoras,Ecuador,barra principal,0.9922739,0.9221387,0.9000691
+Gualaceo_138,138.0,Gualaceo_138,Zona Molino Milagro,Ecuador,barra principal,1.005218,1.015391,1.007211
+Gualo(SE14)_138,138.0,,Zona Santa Rosa - Totoras,Ecuador,barra principal,1.030254,1.016899,1.014329
+Guangopolo_138,138.0,,Zona Quito,Ecuador,barra principal,1.031127,1.017953,1.01561
+Hidrotopo_138,138.0,,Zona Santa Rosa - Totoras,Ecuador,barra principal,1.03457,1.032389,1.029649
+Ibarra_138,138.0,Ibarra_138,Zona Santa Rosa - Totoras,Ecuador,barra principal,1.015118,0.9935093,0.9896496
+Inga_Bajo(SE46)_138,138.0,,Zona Quito,Ecuador,barra principal,1.014693,1.004565,1.008362
+Jaramijo_138,138.0,Jaramijo_138,Zona Santo Domingo - Quevedo,Ecuador,barra principal,1.035021,1.013113,1.00192
+KPSE_Central_138,138.0,,Zona Pascuales,Ecuador,barra principal,1.01447,1.016222,1.003977
+KPSM_Central_138,138.0,,Zona Pascuales,Ecuador,barra principal,1.015163,1.016899,1.005306
+KPS_conexionT_138,138.0,,Zona Pascuales,Ecuador,barra principal,1.014428,1.016078,1.003814
+La_Paz_138,138.0,La_Paz_138,Zona Molino Milagro,Ecuador,barra principal,1.022098,1.028441,1.028625
+Limon_138,138.0,Limon_138,Zona Molino Milagro,Ecuador,barra principal,1.012413,1.020564,1.010403
+Loja_138,138.0,Loja_138,Zona Molino Milagro,Ecuador,barra principal,1.038699,1.024593,1.034136
+Loreto_138,138.0,Loreto_138,Zona Santa Rosa - Totoras,Ecuador,barra principal,1.007227,0.9489702,0.9282362
+Macas_138,138.0,Macas_138,Zona Molino Milagro,Ecuador,barra principal,1.026842,1.031017,1.017111
+Machala_138,138.0,Machala_138,Zona Molino Milagro,Ecuador,barra principal,0.9997443,1.003474,0.9950061
+Manta_138,138.0,,Zona Santo Domingo - Quevedo,Ecuador,barra principal,1.031633,1.009555,0.9983682
+Mendez_138,138.0,Mendez_138,Zona Molino Milagro,Ecuador,barra principal,1.017864,1.024526,1.012961
+Milagro_138,138.0,Milagro_138,Zona Molino Milagro,Ecuador,barra principal,0.9869176,0.9903098,0.9622336
+Mirador_Alto(SE48)_138,138.0,,Zona Santa Rosa - Totoras,Ecuador,barra principal,1.027656,1.018328,1.017128
+Molino_138,138.0,Molino_138,Zona Molino Milagro,Ecuador,barra principal,1.010687,1.037238,1.027831
+Montecristi_138,138.0,Montecristi_138,Zona Santo Domingo - Quevedo,Ecuador,barra principal,1.035631,1.014508,1.003559
+Movil_Papallacta_138,138.0,,Zona Quito,Ecuador,barra principal,1.019673,1.009038,1.014117
+Mulalo_138,138.0,Mulalo_138,Zona Santa Rosa - Totoras,Ecuador,barra principal,1.008132,1.001537,1.006906
+Novacero_138,138.0,,Zona Santa Rosa - Totoras,Ecuador,barra principal,,,
+Nueva_Babahoyo_138,138.0,Nueva_Babahoyo_138,Zona Molino Milagro,Ecuador,barra principal,0.9685344,0.9663241,0.9312219
+Pascuales_138,138.0,Pascuales_138,Zona Pascuales,Ecuador,barra principal,1.016467,1.014848,0.9993536
+Pedernales_138,138.0,Pedernales_138,Zona Santo Domingo - Quevedo,Ecuador,barra principal,1.002265,1.003497,0.9942497
+Pimampiro_138,138.0,Pimampiro_138,Zona Santa Rosa - Totoras,Ecuador,barra principal,1.022398,1.007816,1.004703
+Policentro_138,138.0,Policentro_138,Zona Pascuales,Ecuador,barra principal,1.009564,0.9988289,0.987159
+Pomasqui_138,138.0,Pomasqui_138,Zona Santa Rosa - Totoras,Ecuador,barra principal,1.033062,1.022519,1.020248
+Pomasqui_EEQ(SE57)_138,138.0,,Zona Quito,Ecuador,barra principal,1.031329,1.020848,1.017909
+Portoviejo_138,138.0,Portoviejo_138,Zona Santo Domingo - Quevedo,Ecuador,barra principal,1.037211,1.020646,1.014338
+Posorja_138,138.0,Posorja_138,Zona Pascuales,Ecuador,barra principal,0.9425747,0.951084,0.9179612
+Posorja_Estructura_284_138,138.0,,Zona Pascuales,Ecuador,barra principal,0.9426823,0.9511639,0.9180608
+Pucara_138,138.0,Pucara_138,Zona Santa Rosa - Totoras,Ecuador,barra principal,1.017759,1.02116,1.027459
+Puerto_Napo_138,138.0,Puerto_Napo_138,Zona Santa Rosa - Totoras,Ecuador,barra principal,1.026008,0.9907844,0.9747758
+Pusuno_II_138,138.0,,Zona Santa Rosa - Totoras,Ecuador,barra principal,1.028274,0.9930817,0.9783749
+Pusuno_I_138,138.0,,Zona Santa Rosa - Totoras,Ecuador,barra principal,1.028197,0.9930022,0.9782338
+Puyo_138,138.0,Puyo_138,Zona Santa Rosa - Totoras,Ecuador,barra principal,1.030051,1.016522,1.00684
+Quevedo_138,138.0,Quevedo_138,Zona Santo Domingo - Quevedo,Ecuador,barra principal,1.005002,1.003029,0.9887999
+Quinche(SE58)_138,138.0,,Zona Quito,Ecuador,barra principal,1.0135,1.002939,1.005334
+Quininde_138,138.0,Quininde_138,Zona Santo Domingo - Quevedo,Ecuador,barra principal,1.009023,1.015645,1.007499
+Recuperadora_138,138.0,,Zona Quito,Ecuador,barra principal,1.018084,1.008357,1.012511
+SE La Avanzada 138,138.0,SE La Avanzada 138,Zona Molino Milagro,Ecuador,barra principal,0.9771388,0.9991583,0.9608928
+SE La Avanzada CNEL 138,138.0,SE La Avanzada CNEL 138,Zona Molino Milagro,Ecuador,barra principal,0.9769694,0.9989755,0.9606795
+Sabanilla_138,138.0,,Zona Molino Milagro,Ecuador,barra principal,1.045103,1.032748,1.042606
+Salitral_138,138.0,Salitral_138,Zona Pascuales,Ecuador,barra principal,1.011074,1.006246,0.9928503
+San_Antonio_138,138.0,,Zona Santa Rosa - Totoras,Ecuador,barra principal,1.031152,1.018956,1.016476
+San_Gregorio_138,138.0,San_Gregorio_138,Zona Santo Domingo - Quevedo,Ecuador,barra principal,1.043177,1.024969,1.016925
+San_Idelfonso_B1_138,138.0,,Zona Molino Milagro,Ecuador,barra principal,1.006099,1.011867,1.001675
+Santa_Elena_138,138.0,Santa_Elena_138,Zona Pascuales,Ecuador,barra principal,0.9806022,0.99717,0.9644252
+Santa_Rosa2_138,138.0,,Zona Quito,Ecuador,barra principal,1.027471,1.019666,1.019151
+Santo_Domingo_138,138.0,Santo_Domingo_138,Zona Santo Domingo - Quevedo,Ecuador,barra principal,1.009073,1.005732,0.998734
+Selva_Alegre(SE41)_138,138.0,,Zona Quito,Ecuador,barra principal,1.029075,1.019411,1.015963
+Severino_138,138.0,,Zona Santo Domingo - Quevedo,Ecuador,barra principal,0.9842376,0.9762296,0.9458048
+Shushufindi_138,138.0,Shushufindi_138,Zona Santa Rosa - Totoras,Ecuador,barra principal,0.9999122,0.996628,1.000784
+TGM_II_138,138.0,,Zona Molino Milagro,Ecuador,barra principal,1.007629,1.014456,1.004939
+TGM_I_138,138.0,,Zona Molino Milagro,Ecuador,barra principal,1.007632,1.014469,1.004945
+Tababela(SE31)_138,138.0,,Zona Quito,Ecuador,barra principal,1.012807,1.001987,1.004581
+Tanicuchi_138,138.0,Tanicuchi_138,Zona Santa Rosa - Totoras,Ecuador,barra principal,1.011361,1.006005,1.00848
+Tena_138,138.0,Tena_138,Zona Santa Rosa - Totoras,Ecuador,barra principal,1.024588,0.987832,0.9711564
+Terminal_Obraje_138,138.0,,Zona Quito,Ecuador,barra principal,1.021316,1.012809,1.012278
+Topo_138,138.0,Topo_138,Zona Santa Rosa - Totoras,Ecuador,barra principal,1.033803,1.031545,1.028553
+Totoras_138,138.0,Totoras_138,Zona Santa Rosa - Totoras,Ecuador,barra principal,1.026382,1.030275,1.032032
+Trinitaria_138,138.0,Trinitaria_138,Zona Pascuales,Ecuador,barra principal,1.014484,1.013848,1.000261
+Tulcan_138,138.0,Tulcan_138,Zona Santa Rosa - Totoras,Ecuador,barra principal,1.017898,0.9983862,0.9927992
+Uchucay_138,138.0,,Zona Molino Milagro,Ecuador,barra principal,1.022456,1.032423,1.030723
+Vicentina_138,138.0,Vicentina_138,Zona Santa Rosa - Totoras,Ecuador,barra principal,1.029787,1.016599,1.014153
+Yanacocha_138,138.0,Yanacocha_138,Zona Molino Milagro,Ecuador,barra principal,1.038357,1.027338,1.035885
+Abanico_69,69.0,,Zona Molino Milagro,Ecuador,barra principal,1.009661,1.008814,1.010148
+Agoyan_69,69.0,,Zona Santa Rosa - Totoras,Ecuador,barra principal,0.9991085,1.000856,0.9971441
+Alazan_69,69.0,,Zona Molino Milagro,Ecuador,barra principal,0.9948029,1.007876,1.003003
+Alvaro_Tinajero_1_69,69.0,,Zona Salitral,Ecuador,barra principal,1.004259,0.9915247,0.9786514
+Ambato_69,69.0,Ambato_69,Zona Santa Rosa - Totoras,Ecuador,barra principal,1.015461,1.01079,1.018964
+Anibal_Santos-TG1_69,69.0,,Zona Salitral,Ecuador,barra principal,1.00494,0.9926481,0.9807934
+Anibal_Santos_69,69.0,,Zona Salitral,Ecuador,barra principal,1.005044,0.9932349,0.9813269
+Anibal_Santos_CTG_69,69.0,,Zona Salitral,Ecuador,barra principal,1.004924,0.9929436,0.9810331
+Arenal(SE05)_69,69.0,,Zona Molino Milagro,Ecuador,barra principal,0.9878922,0.999874,0.9902088
+Azogues(SE9)_69,69.0,,Zona Molino Milagro,Ecuador,barra principal,0.9909884,1.004356,0.999173
+Azogues1_69,69.0,,Zona Molino Milagro,Ecuador,barra principal,0.990989,1.004357,0.9991736
+Azogues2_69,69.0,,Zona Molino Milagro,Ecuador,barra principal,0.9911573,1.004458,0.9994756
+Banos_69,69.0,Banos_69,Zona Santa Rosa - Totoras,Ecuador,barra principal,0.9989267,1.000692,0.9969869
+Banos_69__2,69.0,,Zona Santa Rosa - Totoras,Ecuador,seccion o celda separada por un interruptor abierto,1.013915,1.005998,1.006363
+Bomboiza_69,69.0,Bomboiza_69,Zona Santa Rosa - Totoras,Ecuador,barra principal,1.00089,1.002555,0.9946579
+Cajas_69,69.0,Cajas_69,Red 230,Ecuador,barra principal,1.000198,0.9787628,0.9906582
+Calope_69,69.0,,Zona Santo Domingo - Quevedo,Ecuador,barra principal,0.9914598,0.9889152,0.9839936
+Canar(SE18)_69,69.0,,Zona Molino Milagro,Ecuador,barra principal,0.9907742,1.004435,0.996169
+Cap_Dos_Cerritos_69,69.0,Cap_Dos_Cerritos_69,Zona Molino Milagro,Ecuador,barra principal,1.003835,0.9849724,0.9689302
+Cap_Esmeraldas_69,69.0,Cap_Esmeraldas_69,Zona Santo Domingo - Quevedo,Ecuador,barra principal,0.998802,0.9964308,0.998715
+Cap_Portoviejo_69,69.0,Cap_Portoviejo_69,Zona Santo Domingo - Quevedo,Ecuador,barra principal,1.014363,1.010203,1.012126
+Cap_Posorja_69,69.0,Cap_Posorja_69,Zona Pascuales,Ecuador,barra principal,0.9962324,0.9997627,0.9921659
+Caraguay_69,69.0,Caraguay_69,Zona Pascuales,Ecuador,barra principal,0.9954813,0.9971818,0.99222
+Catamayo_69,69.0,,Zona Molino Milagro,Ecuador,barra principal,1.005579,1.006421,1.008355
+Chone_69,69.0,Chone_69,Zona Santo Domingo - Quevedo,Ecuador,barra principal,1.010205,1.007167,1.00739
+Colectora_69,69.0,,Zona Molino Milagro,Ecuador,barra principal,0.9938816,1.007025,1.002119
+Corpanche(SE19)_69,69.0,,Zona Molino Milagro,Ecuador,barra principal,0.9939937,1.006598,1.000052
+Cuenca_69,69.0,Cuenca_69,Zona Molino Milagro,Ecuador,barra principal,0.9997196,1.012282,1.004571
+Cumbaratza_69,69.0,Cumbaratza_69,Zona Molino Milagro,Ecuador,barra principal,0.9970469,1.00198,1.001052
+Descanso(SE12)_69,69.0,,Zona Molino Milagro,Ecuador,barra principal,0.9904336,1.003398,0.9996249
+Dos_Cerritos_69,69.0,Dos_Cerritos_69,Zona Molino Milagro,Ecuador,barra principal,,,
+Dos_Cerritos_TMK_69,69.0,,Zona Molino Milagro,Ecuador,barra principal,1.001947,0.980002,0.9657794
+Duran_69,69.0,Duran_69,Zona Molino Milagro,Ecuador,barra principal,0.986939,0.9904207,0.9675707
+ENAP_69,69.0,ENAP_69,Zona Santa Rosa - Totoras,Ecuador,barra principal,0.9792225,1.016767,0.9815241
+ENAP_69__2,69.0,ENAP_69,Zona Santa Rosa - Totoras,Ecuador,seccion o celda separada por un interruptor abierto,0.9998066,0.9859325,0.9800149
+Electroquil_69,69.0,,Zona Pascuales,Ecuador,barra principal,1.007415,1.027152,0.9961926
+Estuctura_A_RVC_69,69.0,,Zona Santa Rosa - Totoras,Ecuador,barra principal,,,
+Estuctura_B_RVC_69,69.0,,Zona Santa Rosa - Totoras,Ecuador,barra principal,1.000138,1.001879,0.9981644
+Francisco_de_Orellana_69,69.0,Francisco_de_Orellana_69,Zona Santa Rosa - Totoras,Ecuador,barra principal,0.999581,0.98571,0.9797937
+Generoca_69,69.0,,Zona Pascuales,Ecuador,barra principal,1.005654,1.026394,0.995019
+Gonzalo_Zevallos_69,69.0,Gonzalo_Zevallos_69,Zona Salitral,Ecuador,barra principal,1.005643,0.9939931,0.98202
+Holcim_69,69.0,,Zona Pascuales,Ecuador,barra principal,1.005399,1.02613,0.9947555
+Ibarra_69,69.0,Ibarra_69,Zona Santa Rosa - Totoras,Ecuador,barra principal,1.014021,0.9750688,0.9708765
+Jivino_69,69.0,Jivino_69,Zona Santa Rosa - Totoras,Ecuador,barra principal,0.9778906,1.020031,0.9886011
+Jivino_69__2,69.0,,Zona Santa Rosa - Totoras,Ecuador,seccion o celda separada por un interruptor abierto,0.9826297,1.021649,0.9872599
+La_Troncal1(SE50)_69,69.0,,Zona Molino Milagro,Ecuador,barra principal,0.9820922,0.9946224,0.9799006
+Lago_Agrio_69,69.0,,Zona Santa Rosa - Totoras,Ecuador,barra principal,0.936543,0.9698899,0.9437878
+Lentag(SE14)_69,69.0,,Zona Molino Milagro,Ecuador,barra principal,0.9784896,0.9917119,0.9759111
+Loja_69,69.0,Loja_69,Zona Molino Milagro,Ecuador,barra principal,0.9996785,1.000817,1.002195
+Loreto_69,69.0,Loreto_69,Zona Santa Rosa - Totoras,Ecuador,barra principal,0.9991723,0.9895503,0.9854441
+Los_Bancos_69,69.0,,Zona Santo Domingo - Quevedo,Ecuador,barra principal,0.9782399,0.9599138,0.9347574
+Los_Cerezos(SE17)_69,69.0,,Zona Molino Milagro,Ecuador,barra principal,0.9885136,1.00121,0.9928763
+Macas_69,69.0,Macas_69,Zona Molino Milagro,Ecuador,barra principal,0.9980639,0.9993903,0.9982482
+Macas_69__2,69.0,,Zona Molino Milagro,Ecuador,seccion o celda separada por un interruptor abierto,0.9979838,0.9993147,0.9981151
+Machala_69,69.0,Machala_69,Zona Molino Milagro,Ecuador,barra principal,0.9987484,0.9979053,0.991511
+Machala_TRL_69,69.0,Machala_TRL_69,Zona Molino Milagro,Ecuador,barra principal,0.9988543,0.9992356,0.9955525
+Manta_69,69.0,,Zona Santo Domingo - Quevedo,Ecuador,barra principal,0.9983786,1.00286,0.9978927
+Milagro_69,69.0,Milagro_69,Zona Molino Milagro,Ecuador,barra principal,0.9934009,1.002542,0.9760475
+Milagro_AMQ_69,69.0,,Zona Molino Milagro,Ecuador,barra principal,1.001056,0.9962488,0.9919324
+Monay(SE03)_69,69.0,,Zona Molino Milagro,Ecuador,barra principal,0.9967768,1.008939,1.000325
+Montecristi_69,69.0,Montecristi_69,Zona Santo Domingo - Quevedo,Ecuador,barra principal,1.012437,1.011605,1.010607
+Mulalo_69,69.0,Mulalo_69,Zona Santa Rosa - Totoras,Ecuador,barra principal,0.9969311,1.000955,0.9985019
+Nueva_Babahoyo_69,69.0,Nueva_Babahoyo_69,Zona Molino Milagro,Ecuador,barra principal,1.001657,0.9954225,0.952761
+Nueva_Prosperina_69,69.0,Nueva_Prosperina_69,Zona Pascuales,Ecuador,barra principal,0.9977885,1.001514,0.9956833
+Ocana_69,69.0,,Zona Molino Milagro,Ecuador,barra principal,0.9884647,1.001457,0.9889567
+Palmira_Central_69,69.0,,Zona Santo Domingo - Quevedo,Ecuador,barra principal,0.9857119,0.9672999,0.9426103
+Parque_Industrial(SE04)_69,69.0,,Zona Molino Milagro,Ecuador,barra principal,0.990048,1.002938,0.9963939
+Pascuales_69,69.0,Pascuales_69,Zona Pascuales,Ecuador,barra principal,1.003794,1.005577,0.9915575
+Pascuales_69__2,69.0,Pascuales_69,Zona Pascuales,Ecuador,seccion o celda separada por un interruptor abierto,,,
+Pedernales_69,69.0,Pedernales_69,Zona Santo Domingo - Quevedo,Ecuador,barra principal,0.9971034,0.9986327,0.9950338
+Pelileo_69,69.0,,Zona Santa Rosa - Totoras,Ecuador,barra principal,1.018826,1.01352,1.014323
+Policentro_69,69.0,Policentro_69,Zona Pascuales,Ecuador,barra principal,0.9980186,1.003574,0.9948647
+Policentro_Movil_69,69.0,,Zona Pascuales,Ecuador,barra principal,0.9927619,0.9577707,0.953339
+Posorja_Movil_69,69.0,,Zona Pascuales,Ecuador,barra principal,0.9821611,0.9854698,0.9470472
+Puyo_69,69.0,Puyo_69,Zona Santa Rosa - Totoras,Ecuador,barra principal,0.9964173,0.9921342,0.9962442
+Quevedo_69,69.0,Quevedo_69,Zona Santo Domingo - Quevedo,Ecuador,barra principal,0.9965199,0.9961529,0.9995262
+Quininde_69,69.0,Quininde_69,Zona Santo Domingo - Quevedo,Ecuador,barra principal,0.9971789,0.9966921,1.000706
+Ricaurte(SE07)_69,69.0,,Zona Molino Milagro,Ecuador,barra principal,0.9926748,1.005287,0.9983746
+Rio_Verde_Chico_69,69.0,,Zona Santa Rosa - Totoras,Ecuador,barra principal,1.000327,1.002067,0.9983514
+Riobamba_69,69.0,Riobamba_69,Zona Santa Rosa - Totoras,Ecuador,barra principal,1.005964,1.006488,1.008296
+SE La Avanzada CNEL 69,69.0,SE La Avanzada CNEL 69,Zona Molino Milagro,Ecuador,barra principal,1.000486,0.9964806,0.9921808
+SE13_69,69.0,,Zona Molino Milagro,Ecuador,barra principal,0.9850724,0.9973995,0.9858493
+Sacha_69,69.0,Sacha_69,Zona Santa Rosa - Totoras,Ecuador,barra principal,0.979978,1.017457,0.9822863
+Salitral_69,69.0,Salitral_69,Zona Salitral,Ecuador,barra principal,1.005515,0.9937677,0.9817527
+San_Gregorio_69,69.0,San_Gregorio_69,Zona Santo Domingo - Quevedo,Ecuador,barra principal,1.001284,0.9930941,0.9985942
+San_Juan_Manta_69,69.0,San_Juan_Manta_69,Zona Santo Domingo - Quevedo,Ecuador,barra principal,0.9963826,0.9960034,0.9962869
+Santa_Elena_69,69.0,Santa_Elena_69,Zona Pascuales,Ecuador,barra principal,0.9824918,1.01262,0.9714325
+Santo_Domingo_69,69.0,Santo_Domingo_69,Zona Santo Domingo - Quevedo,Ecuador,barra principal,0.9879797,0.9763448,0.9642966
+Saucay(SE20)_69,69.0,,Zona Molino Milagro,Ecuador,barra principal,0.9926969,1.008677,1.002145
+Saymirin(SE11)_69,69.0,,Zona Molino Milagro,Ecuador,barra principal,0.9941625,1.006765,1.000271
+Sinincay_69,69.0,Sinincay_69,Zona Molino Milagro,Ecuador,barra principal,0.9931085,1.008096,1.004775
+Tena_69,69.0,Tena_69,Zona Santa Rosa - Totoras,Ecuador,barra principal,0.9956687,0.9897355,0.9972478
+Totoras_69,69.0,Totoras_69,Zona Santa Rosa - Totoras,Ecuador,barra principal,1.022394,1.020192,1.022095
+Trinitaria_69,69.0,Trinitaria_69,Zona Pascuales,Ecuador,barra principal,0.9968859,1.002087,0.9922656
+Tulcan_69,69.0,Tulcan_69,Zona Santa Rosa - Totoras,Ecuador,barra principal,0.9982982,0.9755477,0.9707499
+Turi(SE08)_69,69.0,,Zona Molino Milagro,Ecuador,barra principal,0.9910474,1.003013,0.9930863
+Verdillo(SE06)_69,69.0,,Zona Molino Milagro,Ecuador,barra principal,0.9900644,1.003524,0.9968296
+Verdillo2(SE06)_69,69.0,,Zona Molino Milagro,Ecuador,barra principal,0.9907173,1.004135,0.9984585
+Villonaco_69,69.0,,Zona Molino Milagro,Ecuador,barra principal,1.000077,1.001811,1.002698
+Yanacocha_69,69.0,Yanacocha_69,Zona Molino Milagro,Ecuador,barra principal,0.9972745,0.996134,0.9983971
+Aeropuerto(SE33)_46,46.0,,Zona Quito,Ecuador,barra principal,0.9856574,0.9692234,0.9670652
+Andalucia(SE17)_46,46.0,,Zona Quito,Ecuador,barra principal,1.001176,0.9962601,0.9964702
+Barrionuevo(SE03)_46,46.0,,Zona Quito,Ecuador,barra principal,1.003898,0.9946475,0.9967611
+Belisario_Quevedo(SE11)_46,46.0,,Zona Quito,Ecuador,barra principal,0.9975811,0.9950475,0.9943182
+Carolina(SE24)_46,46.0,,Zona Quito,Ecuador,barra principal,0.994321,0.9893769,0.986779
+Chimbacalle(SE04)_46,46.0,,Zona Quito,Ecuador,barra principal,1.00005,0.9963621,0.9942878
+Cotocollao(SE19)_46,46.0,,Zona Quito,Ecuador,barra principal,1.000641,0.9969346,0.9978193
+Cumbaya(SE80)_46,46.0,,Zona Quito,Ecuador,barra principal,0.9909956,0.9813576,0.9775375
+El_Bosque(SE15)_46,46.0,,Zona Quito,Ecuador,barra principal,0.9982311,0.9918985,0.9902434
+Epiclachima(SE21)_46,46.0,,Zona Quito,Ecuador,barra principal,1.005075,0.9969159,0.9995977
+Esc_Sucre(SE08)_46,46.0,,Zona Quito,Ecuador,barra principal,1.000456,0.9958473,0.9944667
+Estuctura_07_EEQ_46,46.0,,Zona Quito,Ecuador,barra principal,0.9986942,0.9957544,0.9934902
+Estuctura_09_EEQ_46,46.0,,Zona Quito,Ecuador,barra principal,0.9958148,0.989818,0.9885148
+Estuctura_13_EEQ_46,46.0,,Zona Quito,Ecuador,barra principal,0.9956182,0.9899926,0.9874688
+Estuctura_17_EEQ_46,46.0,,Zona Quito,Ecuador,barra principal,0.9950119,0.9873225,0.985288
+Estuctura_20_EEQ_46,46.0,,Zona Quito,Ecuador,barra principal,0.9994871,0.9973248,0.9955661
+Estuctura_46_EEQ_46,46.0,,Zona Quito,Ecuador,barra principal,1.001097,0.9964144,0.9967506
+Floresta(SE12)_46,46.0,,Zona Quito,Ecuador,barra principal,0.9986195,0.9957435,0.9934579
+GCenteno(SE13)_46,46.0,,Zona Quito,Ecuador,barra principal,0.9961945,0.9909025,0.9896957
+Guangopolo_Hidro(SE84)_46,46.0,,Zona Quito,Ecuador,barra principal,1.006108,1.000912,0.9978015
+Guangopolo_Termica(SE82)_46,46.0,,Zona Quito,Ecuador,barra principal,1.006234,1.000838,0.9974617
+Inaquito(SE28)_46,46.0,,Zona Quito,Ecuador,barra principal,0.9950299,0.9874172,0.98571
+La_Marin(SE06)_46,46.0,,Zona Quito,Ecuador,barra principal,1.000304,0.9955396,0.9942138
+Los_Bancos_46,46.0,,Zona Santo Domingo - Quevedo,Ecuador,barra principal,1.00267,0.9989566,0.9998432
+Miraflores(SE09)_46,46.0,,Zona Quito,Ecuador,barra principal,0.9999592,0.9973636,0.9960425
+Nayon(SE86)_46,46.0,,Zona Quito,Ecuador,barra principal,0.9910491,0.9793848,0.9759478
+Norte(SE38)_46,46.0,,Zona Quito,Ecuador,barra principal,0.9949515,0.9874238,0.9848313
+Pasochoa(88)_46,46.0,,Zona Quito,Ecuador,barra principal,0.9891256,0.9757105,0.9697092
+Perez_Guerrero(SE53)_46,46.0,,Zona Quito,Ecuador,barra principal,0.9998525,0.9975124,0.9960656
+Plataforma(SE30)_46,46.0,,Zona Quito,Ecuador,barra principal,0.9955541,0.9889077,0.9875687
+Pto_Comun(SE06_SE08)_46,46.0,,Zona Quito,Ecuador,barra principal,1.000565,0.9960132,0.9946111
+Rio_Coca(SE16)_46,46.0,,Zona Quito,Ecuador,barra principal,0.9964398,0.9880699,0.9858178
+San_Rafael(SE27)_46,46.0,,Zona Quito,Ecuador,barra principal,1.001218,0.9935687,0.9880132
+San_Roque(SE07)_46,46.0,,Zona Quito,Ecuador,barra principal,1.000578,0.9962222,0.9971516
+Sangolqui(SE55)_46,46.0,,Zona Quito,Ecuador,barra principal,0.983577,0.970131,0.9640978
+Santa_Rosa(SE37)_46,46.0,,Zona Quito,Ecuador,barra principal,1.019404,1.014566,1.01428
+Selva_Alegre(SE41)_46,46.0,,Zona Quito,Ecuador,barra principal,0.9994014,0.9959851,0.9954335
+Sur(SE20)_46,46.0,,Zona Quito,Ecuador,barra principal,1.001275,0.9972277,0.9956362
+Tumbaco(SE36)_46,46.0,,Zona Quito,Ecuador,barra principal,0.985062,0.9760638,0.9709816
+Vicentina(SE39)_T1_46,46.0,,Zona Quito,Ecuador,barra principal,0.9995907,0.9970633,0.9949215
+Villonaco_35,35.0,,Zona Molino Milagro,Ecuador,barra principal,1.000086,1.002128,1.002773
+Chorrillos_ATI_34.5,34.5,,Red 230,Ecuador,barra principal,0.9113774,0.910079,0.8957436
+Chorrillos_ATJ_34.5,34.5,,Red 230,Ecuador,barra principal,0.9113774,0.910079,0.8957436
+El_Inga_ATH_34.5,34.5,,Zona Santa Rosa - Totoras,Ecuador,barra principal,1.014781,1.018616,1.010074
+El_Inga_ATI_34.5,34.5,,Zona Santa Rosa - Totoras,Ecuador,barra principal,1.014781,1.018616,1.010074
+El_Inga_ATJ_34.5,34.5,,Zona Santa Rosa - Totoras,Ecuador,barra principal,1.014781,1.018616,1.010074
+Ibarra_34.5,34.5,Ibarra_34.5,Zona Santa Rosa - Totoras,Ecuador,barra principal,1.015095,1.011228,1.011276
+M_de_Huascachaca_34.5,34.5,,Zona Molino Milagro,Ecuador,barra principal,1.022335,1.031145,1.030523
+Quevedo_U1_34.5,34.5,,Zona Santo Domingo - Quevedo,Ecuador,barra principal,1.013579,1.00462,0.9921798
+San_Rafael_ATH_34.5,34.5,,Red 230,Ecuador,barra principal,1.021892,1.020945,1.024785
+Santa_Elena_II_34.5,34.5,,Zona Pascuales,Ecuador,barra principal,0.9890365,1.005798,0.9731023
+Tisaleo_ATI_34.5,34.5,,Red 230,Ecuador,barra principal,0.9948547,0.9959519,0.9870596
+Chorrillos_SVC_30,30.0,,Red 230,Ecuador,barra principal,1.038866,1.037544,1.022467
+Aeropuerto(SE33)_23,23.0,,Zona Quito,Ecuador,barra principal,0.9894753,0.962135,0.9646592
+Alangasi(SE26)_23,23.0,,Zona Quito,Ecuador,barra principal,1.008765,0.9997278,1.001215
+Barrionuevo(SE03)_23,23.0,,Zona Quito,Ecuador,barra principal,0.9967198,1.000853,1.003829
+Bicentenario(SE51)_23,23.0,,Zona Quito,Ecuador,barra principal,1.032165,1.031491,1.02917
+Chilibulo1(SE05)_23,23.0,,Zona Quito,Ecuador,barra principal,1.044021,1.031162,1.027499
+Chilibulo2(SE05)_23,23.0,,Zona Quito,Ecuador,barra principal,1.028681,1.030338,1.027826
+Conocoto1(SE23)_23,23.0,,Zona Quito,Ecuador,barra principal,1.013987,0.9972868,0.989526
+Conocoto2(SE23)_23,23.0,,Zona Quito,Ecuador,barra principal,1.020475,1.005464,1.001278
+Cotocollao1(SE19)_23,23.0,,Zona Quito,Ecuador,barra principal,1.033223,1.02276,1.017069
+Cotocollao2(SE19)_23,23.0,,Zona Quito,Ecuador,barra principal,1.016982,1.023677,0.995437
+Cotocollao3(SE19)_23,23.0,,Zona Quito,Ecuador,barra principal,1.034441,1.030776,1.004613
+Cristiania1(SE18)_23,23.0,,Zona Quito,Ecuador,barra principal,1.01511,1.024155,0.9948067
+Cristiania2(SE18)_23,23.0,,Zona Quito,Ecuador,barra principal,1.016444,0.9868288,0.9973243
+El_Obraje(SE73)_23,23.0,,Zona Quito,Ecuador,barra principal,1.013768,1.002249,1.002899
+Epiclachima1(SE21)_23,23.0,,Zona Quito,Ecuador,barra principal,0.9923943,0.9898799,1.029809
+Epiclachima2(SE21)_23,23.0,,Zona Quito,Ecuador,barra principal,0.9919502,0.973578,1.001561
+Eugenio_Espejo1(SE59)_23,23.0,,Zona Quito,Ecuador,barra principal,1.021654,1.019783,1.018902
+Eugenio_Espejo2(SE59)_23,23.0,,Zona Quito,Ecuador,barra principal,1.003196,0.9906334,1.004663
+Gualo(SE14)_23,23.0,,Zona Quito,Ecuador,barra principal,1.01081,0.9791436,0.9791133
+Gualo(SE14)_23__2,23.0,,Zona Quito,Ecuador,seccion o celda separada por un interruptor abierto,1.024666,0.9963019,0.990295
+Inga_Bajo(SE46)_23,23.0,,Zona Quito,Ecuador,barra principal,1.005845,0.990993,0.9991982
+Mirador_Alto(SE48)_23,23.0,,Zona Santa Rosa - Totoras,Ecuador,barra principal,1.026304,1.01566,1.014545
+Movil_Papallacta_23,23.0,,Zona Quito,Ecuador,barra principal,1.023504,1.003721,1.018391
+Nueva_Cumbaya(SE29)_23,23.0,,Zona Quito,Ecuador,barra principal,0.9835781,0.9612651,0.9592774
+Perez_Guerrero(SE53)_23,23.0,,Zona Quito,Ecuador,barra principal,1.021811,1.01942,1.017941
+Plataforma(SE30)_23,23.0,,Zona Quito,Ecuador,barra principal,0.995377,0.9863417,0.987393
+Pomasqui_EEQ1(SE57)_23,23.0,,Zona Quito,Ecuador,barra principal,0.9997426,0.9969614,1.027545
+Pomasqui_EEQ2(SE57)_23,23.0,,Zona Quito,Ecuador,barra principal,1.008457,0.9917117,1.004734
+Quinche(SE58)_23,23.0,,Zona Quito,Ecuador,barra principal,1.007831,0.9928624,0.9907183
+San_Antonio_23,23.0,,Zona Santa Rosa - Totoras,Ecuador,barra principal,1.018446,0.9897195,0.9907403
+San_Pablo(SE25)_23,23.0,,Zona Quito,Ecuador,barra principal,1.027285,1.036595,1.034642
+San_Rafael(SE27)_23,23.0,,Zona Quito,Ecuador,barra principal,0.9905166,0.9948287,0.9643302
+Sangolqui1(SE55)_23,23.0,,Zona Quito,Ecuador,barra principal,0.954194,1.03978,1.029297
+Sangolqui2(SE55)_23,23.0,,Zona Quito,Ecuador,barra principal,0.9791024,1.032454,1.031135
+Santa_Rosa1(SE37)_23,23.0,,Zona Quito,Ecuador,barra principal,0.9997998,1.006765,1.004463
+Santa_Rosa2(SE37)_23,23.0,,Zona Quito,Ecuador,barra principal,1.006671,0.9966245,0.996587
+Tababela(SE31)_23,23.0,,Zona Quito,Ecuador,barra principal,1.183345,1.16727,1.166639
+Tumbaco1(SE36)_23,23.0,,Zona Quito,Ecuador,barra principal,0.9873429,0.9820745,0.9968878
+Tumbaco2(SE36)_23,23.0,,Zona Quito,Ecuador,barra principal,1.000841,0.9992318,1.009125
+Arenal(SE05)_22,22.0,,Zona Molino Milagro,Ecuador,barra principal,0.9834669,0.9934837,0.9829976
+Centenario(SE02)_22,22.0,,Zona Molino Milagro,Ecuador,barra principal,0.9896806,0.9987969,0.987299
+Descanso(SE12)_22,22.0,,Zona Molino Milagro,Ecuador,barra principal,0.9860583,0.9991676,0.9910803
+Gualaceo_22,22.0,Gualaceo_22,Zona Molino Milagro,Ecuador,barra principal,0.9899723,0.993428,0.9760599
+Lentag(SE14)_22,22.0,,Zona Molino Milagro,Ecuador,barra principal,0.9726867,0.9864117,0.9680206
+Los_Cerezos(SE17)_22,22.0,,Zona Molino Milagro,Ecuador,barra principal,0.9821111,0.9941887,0.9833951
+Luis_Cordero(SE01)_22,22.0,,Zona Molino Milagro,Ecuador,barra principal,1.004366,1.013253,1.004288
+Macas_1_22,22.0,,Zona Molino Milagro,Ecuador,barra principal,0.9886902,0.9916975,0.9837177
+Monay(SE03)_22,22.0,,Zona Molino Milagro,Ecuador,barra principal,0.9923304,1.002897,0.9921089
+Parque_Industrial(SE04)_22,22.0,,Zona Molino Milagro,Ecuador,barra principal,1.006398,1.016961,1.008327
+SE13_22,22.0,,Zona Molino Milagro,Ecuador,barra principal,0.9842445,0.9966145,0.9846519
+Turi(SE08)_22,22.0,,Zona Molino Milagro,Ecuador,barra principal,0.9867696,0.9978259,0.9852827
+Verdillo2(SE06)_22,22.0,,Zona Molino Milagro,Ecuador,barra principal,1.011505,1.023616,1.016393
+Agoyan_13.8,13.8,,Zona Santa Rosa - Totoras,Ecuador,barra principal,0.9972845,0.9969475,0.9930868
+Agoyan_U1_13.8,13.8,,Zona Santa Rosa - Totoras,Ecuador,barra principal,0.98,1.0,1.01
+Agoyan_U2_13.8,13.8,,Zona Santa Rosa - Totoras,Ecuador,barra principal,0.9813743,1.005,1.01
+Agroazucar_13.8,13.8,,Zona Molino Milagro,Ecuador,barra principal,0.9543198,0.9664957,0.9521902
+Alluriquin_U1_13.8,13.8,,Zona Santa Rosa - Totoras,Ecuador,barra principal,1.052296,1.057182,1.06905
+Alluriquin_U2_13.8,13.8,,Zona Santa Rosa - Totoras,Ecuador,barra principal,1.052324,1.05642,1.068504
+Alluriquin_U3_13.8,13.8,,Zona Santa Rosa - Totoras,Ecuador,barra principal,1.05232,1.057124,1.068287
+Alpachaca_13.8,13.8,,Zona Santa Rosa - Totoras,Ecuador,barra principal,1.014021,0.9748929,0.9708765
+Alvaro_Tinajero_AT1_13.8,13.8,,Zona Salitral,Ecuador,barra principal,0.9633792,0.9511634,0.9388139
+Alvaro_Tinajero_AT2_13.8,13.8,,Zona Salitral,Ecuador,barra principal,0.976281,0.9642595,0.9395557
+Ambato_AT1_13.8,13.8,,Zona Santa Rosa - Totoras,Ecuador,barra principal,1.016268,1.011813,1.020387
+Ambato_AT2_13.8,13.8,,Zona Santa Rosa - Totoras,Ecuador,barra principal,1.015171,1.010177,1.018669
+Anibal_Santos_TG1_13.8,13.8,,Zona Salitral,Ecuador,barra principal,0.9640321,0.9522404,0.940868
+Anibal_Santos_TG2_13.8,13.8,,Zona Salitral,Ecuador,barra principal,0.9641231,0.952794,0.9413704
+Anibal_Santos_TG3_13.8,13.8,,Zona Salitral,Ecuador,barra principal,0.9641234,0.9532801,0.9418342
+Anibal_Santos_TG5_13.8,13.8,,Zona Salitral,Ecuador,barra principal,0.9648223,0.9534888,0.9420602
+Anibal_Santos_TG6_13.8,13.8,,Zona Salitral,Ecuador,barra principal,0.9641224,0.9527933,0.9413696
+Anibal_Santos_TV1_13.8,13.8,,Zona Salitral,Ecuador,barra principal,0.9639716,0.9521791,0.940806
+Arenal_T052_13.8,13.8,,Zona Molino Milagro,Ecuador,barra principal,0.9834493,0.9933254,0.9830081
+Avanzada_ATQ_13.8,13.8,,Zona Molino Milagro,Ecuador,barra principal,1.013038,1.042461,0.9920469
+Avanzada_ATR_13.8,13.8,,Zona Molino Milagro,Ecuador,barra principal,1.013002,1.028014,0.9920022
+Avanzada_ATT_13.8,13.8,,Zona Molino Milagro,Ecuador,barra principal,0.9589585,0.980071,0.9383568
+Avanzada_ATU_13.8,13.8,,Zona Molino Milagro,Ecuador,barra principal,0.9589801,0.9800956,0.9383829
+Baba_U1_13.8,13.8,,Zona Santo Domingo - Quevedo,Ecuador,barra principal,1.019489,1.013333,1.004576
+Baba_U2_13.8,13.8,,Zona Santo Domingo - Quevedo,Ecuador,barra principal,1.019319,1.01312,1.00434
+Banos_13.8,13.8,,Zona Santa Rosa - Totoras,Ecuador,barra principal,1.002353,0.9901973,0.991979
+Banos_ATQ_13.8,13.8,,Zona Santa Rosa - Totoras,Ecuador,barra principal,1.030442,1.038994,1.041937
+Bomboiza_ATK_13.8,13.8,,Zona Santa Rosa - Totoras,Ecuador,barra principal,1.026605,1.04847,1.040274
+Cajas_TRK_13.8,13.8,,Red 230,Ecuador,barra principal,1.019309,1.010335,1.009588
+Cajas_TRL_13.8,13.8,,Red 230,Ecuador,barra principal,1.01931,1.010336,1.009588
+Caraguay_ATQ_13.8,13.8,,Zona Pascuales,Ecuador,barra principal,1.015146,1.010497,0.9991303
+Central_Macas_13.8,13.8,,Zona Molino Milagro,Ecuador,barra principal,0.997693,0.9990235,0.9978243
+Central_Normandia_13.8,13.8,,Zona Molino Milagro,Ecuador,barra principal,1.015759,1.03952,1.027629
+Central_San_Bartolo_13.8,13.8,,Zona Molino Milagro,Ecuador,barra principal,1.015111,1.03705,1.026346
+Chone_ATQ_13.8,13.8,,Zona Santo Domingo - Quevedo,Ecuador,barra principal,0.9864021,0.9795233,0.9520197
+Chone_ATQ_13.8_t,13.8,,Zona Santo Domingo - Quevedo,Ecuador,barra principal,0.0,0.0,0.0
+Coca_Codo_U1_13.8,13.8,,Zona Santa Rosa - Totoras,Ecuador,barra principal,0.995,1.0,1.015
+Coca_Codo_U2_13.8,13.8,,Zona Santa Rosa - Totoras,Ecuador,barra principal,0.995,1.0,1.015
+Coca_Codo_U3_13.8,13.8,,Zona Santa Rosa - Totoras,Ecuador,barra principal,0.995,1.0,1.015
+Coca_Codo_U4_13.8,13.8,,Zona Santa Rosa - Totoras,Ecuador,barra principal,0.995,1.0,1.015
+Coca_Codo_U5_13.8,13.8,,Zona Santa Rosa - Totoras,Ecuador,barra principal,0.995,1.0,1.015
+Coca_Codo_U6_13.8,13.8,,Zona Santa Rosa - Totoras,Ecuador,barra principal,0.995,1.0,1.015
+Coca_Codo_U7_13.8,13.8,,Zona Santa Rosa - Totoras,Ecuador,barra principal,0.995,1.0,1.015
+Coca_Codo_U8_13.8,13.8,,Zona Santa Rosa - Totoras,Ecuador,barra principal,0.995,1.0,1.015
+Ctza_13.8,13.8,,Zona Molino Milagro,Ecuador,barra principal,1.029137,1.014128,1.019719
+Cuenca_ATQ_13.8,13.8,,Zona Molino Milagro,Ecuador,barra principal,0.9993139,1.01204,1.004019
+Cuenca_ATR_13.8,13.8,,Zona Molino Milagro,Ecuador,barra principal,0.999851,1.012622,1.004667
+Daule_Peripa_U1_13.8,13.8,,Zona Santo Domingo - Quevedo,Ecuador,barra principal,0.96,0.99,0.99
+Daule_Peripa_U2_13.8,13.8,,Zona Santo Domingo - Quevedo,Ecuador,barra principal,0.96,0.99,0.99
+Daule_Peripa_U3_13.8,13.8,,Zona Santo Domingo - Quevedo,Ecuador,barra principal,0.96,0.99,0.99
+Delsitanisagua_U1_13.8,13.8,,Zona Molino Milagro,Ecuador,barra principal,0.98,0.98,0.99
+Delsitanisagua_U2_13.8,13.8,,Zona Molino Milagro,Ecuador,barra principal,0.98,0.98,0.99
+Delsitanisagua_U3_13.8,13.8,,Zona Molino Milagro,Ecuador,barra principal,0.9865863,0.9787477,0.9872193
+Dos_Cerritos_ATK_13.8,13.8,,Zona Molino Milagro,Ecuador,barra principal,1.003329,0.9836862,0.9678847
+Dos_Cerritos_TMK_13.8,13.8,,Zona Molino Milagro,Ecuador,barra principal,0.994397,0.9924794,0.9755339
+Due_13.8,13.8,,Zona Santa Rosa - Totoras,Ecuador,barra principal,1.027618,1.01862,1.013912
+Duran_ATK_13.8,13.8,,Zona Molino Milagro,Ecuador,barra principal,0.9525836,0.9733513,0.9452897
+Duran_ATL_13.8,13.8,,Zona Molino Milagro,Ecuador,barra principal,0.9505101,0.971746,0.9433928
+El_Inga_ATT_13.8,13.8,,Zona Santa Rosa - Totoras,Ecuador,barra principal,1.016626,1.007197,1.011021
+El_Inga_ATU_13.8,13.8,,Zona Quito,Ecuador,barra principal,1.016684,1.007219,1.011002
+Electroquil_U1_13.8,13.8,,Zona Pascuales,Ecuador,barra principal,0.9838189,1.003115,0.9728464
+Electroquil_U2_13.8,13.8,,Zona Pascuales,Ecuador,barra principal,0.9745024,0.9935972,0.9636449
+Electroquil_U3_13.8,13.8,,Zona Pascuales,Ecuador,barra principal,0.9888973,0.9962322,0.9732577
+Electroquil_U4_13.8,13.8,,Zona Pascuales,Ecuador,barra principal,0.9888973,0.9962322,0.9732577
+Enrique_Garcia_TG5_13.8,13.8,,Zona Pascuales,Ecuador,barra principal,0.9701743,0.9913323,0.9880323
+Esclusas_ATT_13.8,13.8,,Zona Pascuales,Ecuador,barra principal,1.014446,1.015158,1.003113
+EsmeraldasII_U1_U6_13.8,13.8,,Zona Santo Domingo - Quevedo,Ecuador,barra principal,0.9756082,0.9936584,0.9876109
+EsmeraldasII_U7_U12_13.8,13.8,,Zona Santo Domingo - Quevedo,Ecuador,barra principal,0.9711838,0.9893849,0.9831098
+Esmeraldas_13.8,13.8,,Zona Santo Domingo - Quevedo,Ecuador,barra principal,0.955,0.97,0.97
+Esmeraldas_AA2_13.8,13.8,,Zona Santo Domingo - Quevedo,Ecuador,barra principal,1.066241,1.072598,1.072001
+Esmeraldas_ATR_13.8,13.8,,Zona Santo Domingo - Quevedo,Ecuador,barra principal,1.068914,1.073321,1.073657
+Esmeraldas_ATT_13.8,13.8,,Zona Santo Domingo - Quevedo,Ecuador,barra principal,1.019625,1.038977,1.032306
+Esmeraldas_III_13.8,13.8,,Zona Santo Domingo - Quevedo,Ecuador,barra principal,1.006037,1.023277,1.017602
+Francisco_de_Orellana_ATQ_13.8,13.8,,Zona Santa Rosa - Totoras,Ecuador,barra principal,1.037966,0.9609276,0.9380771
+Gasvesubio_13.8,13.8,,Zona Molino Milagro,Ecuador,barra principal,1.00574,1.007696,1.001419
+Generoca_U1_U8_13.8,13.8,,Zona Pascuales,Ecuador,barra principal,1.011286,1.032811,1.001113
+Gonzalo_Zevallos_TG4_13.8,13.8,,Zona Salitral,Ecuador,barra principal,1.061649,1.04935,1.03671
+Gonzalo_Zevallos_TV2_13.8,13.8,,Zona Salitral,Ecuador,barra principal,0.956,0.96,0.9552811
+Gonzalo_Zevallos_TV3_13.8,13.8,,Zona Salitral,Ecuador,barra principal,0.9379543,0.9270838,0.9159119
+Gualberto_Hernandez_13.8,13.8,,Zona Quito,Ecuador,barra principal,1.015856,1.01478,1.01319
+GuangopoloII_13.8,13.8,,Zona Quito,Ecuador,barra principal,1.035413,1.022407,1.021629
+GuangopoloII_13.8__2,13.8,,Zona Quito,Ecuador,seccion o celda separada por un interruptor abierto,1.03258,1.027373,1.024104
+Hidrotopo_13.8,13.8,,Zona Santa Rosa - Totoras,Ecuador,barra principal,1.03557,1.034742,1.036432
+Huayquichuma_13.8,13.8,,Zona Molino Milagro,Ecuador,barra principal,1.00948,1.00608,1.001119
+Ibarra_ATQ_13.8,13.8,,Zona Santa Rosa - Totoras,Ecuador,barra principal,1.019132,0.9784816,0.9748282
+Ibarra_ATR_13.8,13.8,,Zona Santa Rosa - Totoras,Ecuador,barra principal,1.017534,0.9756458,0.9721143
+Ibarra_T1_13.8,13.8,,Zona Santa Rosa - Totoras,Ecuador,barra principal,0.9667572,0.946178,0.9780909
+Jaramijo_Grupo1_13.8,13.8,,Zona Santo Domingo - Quevedo,Ecuador,barra principal,1.04427,1.019432,1.006917
+Jaramijo_Grupo2_13.8,13.8,,Zona Santo Domingo - Quevedo,Ecuador,barra principal,1.044339,1.019573,1.007092
+Jaramijo_Grupo3_13.8,13.8,,Zona Santo Domingo - Quevedo,Ecuador,barra principal,1.035178,1.013276,1.002085
+Jaramijo_Grupo4_13.8,13.8,,Zona Santo Domingo - Quevedo,Ecuador,barra principal,1.034872,1.012968,1.001776
+Jivino_III_13.8,13.8,,Zona Santa Rosa - Totoras,Ecuador,barra principal,1.010436,1.051559,1.016193
+Jivino_II_13.8,13.8,,Zona Santa Rosa - Totoras,Ecuador,barra principal,0.9826464,1.021695,0.9872804
+Jivino_I_13.8,13.8,,Zona Santa Rosa - Totoras,Ecuador,barra principal,1.006348,1.04495,1.008522
+Jivino_TRK_13.8,13.8,,Zona Santa Rosa - Totoras,Ecuador,barra principal,1.015206,1.006195,1.013101
+KPSE_Grupo1_13.8,13.8,,Zona Pascuales,Ecuador,barra principal,1.012977,1.030881,1.021511
+KPSE_Grupo2_13.8,13.8,,Zona Pascuales,Ecuador,barra principal,1.010493,1.032729,1.024052
+KPSM_Grupo1_13.8,13.8,,Zona Pascuales,Ecuador,barra principal,1.010927,1.012693,1.01776
+KPSM_Grupo2_13.8,13.8,,Zona Pascuales,Ecuador,barra principal,1.01349,1.01524,1.015543
+KPSS_Barra1_13.8,13.8,,Zona Pascuales,Ecuador,barra principal,1.110585,1.132504,1.115154
+KPSS_Barra3_13.8,13.8,,Zona Pascuales,Ecuador,barra principal,1.110195,1.126121,1.110374
+Lentag_T142_13.8,13.8,,Zona Molino Milagro,Ecuador,barra principal,0.9724668,0.9862093,0.9677295
+Limon_13.8,13.8,Limon_13.8,Zona Molino Milagro,Ecuador,barra principal,1.007451,1.014283,1.003921
+Loja_ATQ_13.8,13.8,,Zona Molino Milagro,Ecuador,barra principal,1.046993,1.01284,1.036076
+Lore_ATQ_13.8,13.8,,Zona Santa Rosa - Totoras,Ecuador,barra principal,1.030714,0.9705833,0.9491826
+Loreto_13.8_T,13.8,,Zona Santa Rosa - Totoras,Ecuador,barra principal,0.9941968,0.983958,0.9793221
+Los_Bancos_13.8,13.8,,Zona Santo Domingo - Quevedo,Ecuador,barra principal,0.9613106,0.9393264,0.904034
+Los_Cerezos(SE17)_13.8,13.8,,Zona Molino Milagro,Ecuador,barra principal,0.9833033,0.9954919,0.9851295
+MSF_U1_13.8,13.8,,Zona Molino Milagro,Ecuador,barra principal,1.0,1.025,1.008027
+MSF_U2_13.8,13.8,,Zona Molino Milagro,Ecuador,barra principal,1.0,1.025,1.008027
+MSF_U3_13.8,13.8,,Zona Molino Milagro,Ecuador,barra principal,0.9829796,1.025,1.008027
+Macas_TRQ_13.8,13.8,,Zona Molino Milagro,Ecuador,barra principal,1.008754,1.009921,0.9963032
+Machala_ATQ_13.8,13.8,,Zona Molino Milagro,Ecuador,barra principal,1.008518,1.006671,1.000574
+Machala_ATR_13.8,13.8,,Zona Molino Milagro,Ecuador,barra principal,0.998811,1.005073,0.9988726
+Machala_TRK_13.8,13.8,,Zona Molino Milagro,Ecuador,barra principal,0.9617961,0.9972033,0.961187
+Machala_TRL_13.8,13.8,,Zona Molino Milagro,Ecuador,barra principal,0.9678847,0.986125,0.9528911
+Manduriacu_U1_13.8,13.8,,Zona Santo Domingo - Quevedo,Ecuador,barra principal,0.9974679,0.9964469,1.009992
+Manduriacu_U2_13.8,13.8,,Zona Santo Domingo - Quevedo,Ecuador,barra principal,0.9958957,0.9942197,1.008117
+Manta_13.8,13.8,,Zona Santo Domingo - Quevedo,Ecuador,barra principal,0.9631547,0.9388054,0.9287778
+Manta_II_13.8,13.8,,Zona Santo Domingo - Quevedo,Ecuador,barra principal,1.00803,1.010371,1.006347
+Mazar_U1_13.8,13.8,,Zona Molino Milagro,Ecuador,barra principal,0.97,1.0,1.0
+Mazar_U2_13.8,13.8,,Zona Molino Milagro,Ecuador,barra principal,0.965,1.0,1.0
+Mendez_13.8,13.8,Mendez_13.8,Zona Molino Milagro,Ecuador,barra principal,1.013906,1.021589,1.007314
+Milagro_AMQ_13.8,13.8,,Zona Molino Milagro,Ecuador,barra principal,1.05058,1.042648,1.049146
+Milagro_ATK_13.8,13.8,,Zona Molino Milagro,Ecuador,barra principal,0.9997981,1.009157,0.9819523
+Milagro_ATU_13.8,13.8,,Zona Molino Milagro,Ecuador,barra principal,0.9852765,0.988103,0.9593671
+Miraflores_13.8,13.8,,Zona Santo Domingo - Quevedo,Ecuador,barra principal,0.9981638,0.9980976,0.9982956
+Miraflores_TG1_13.8,13.8,,Zona Santo Domingo - Quevedo,Ecuador,barra principal,0.9678802,0.9675118,0.9677873
+Molino_AT1_13.8,13.8,,Zona Molino Milagro,Ecuador,barra principal,1.010211,1.03734,1.0282
+Molino_AT2_13.8,13.8,,Zona Molino Milagro,Ecuador,barra principal,1.01023,1.037364,1.028221
+Monay_T034_13.8,13.8,,Zona Molino Milagro,Ecuador,barra principal,0.9922326,1.002761,0.9919257
+Monay_T035_13.8,13.8,,Zona Molino Milagro,Ecuador,barra principal,0.9922326,1.002761,0.9919257
+Montecristi_13.8,13.8,,Zona Santo Domingo - Quevedo,Ecuador,barra principal,1.068062,1.046357,1.038697
+Mulalo_ATQ_13.8,13.8,,Zona Santa Rosa - Totoras,Ecuador,barra principal,1.02202,1.006427,1.017097
+NBabahoyo_ATQ_13.8,13.8,,Zona Molino Milagro,Ecuador,barra principal,0.9910101,0.984347,0.9410922
+NBabahoyo_ATR_13.8,13.8,,Zona Molino Milagro,Ecuador,barra principal,1.00715,1.000674,0.9572135
+Nueva_Prosperina_TRK_13.8,13.8,,Zona Pascuales,Ecuador,barra principal,1.010252,0.9945371,0.9766196
+Ocana_U1_13.8,13.8,,Zona Molino Milagro,Ecuador,barra principal,0.9884988,1.001829,0.9899705
+Ocana_U2_13.8,13.8,,Zona Molino Milagro,Ecuador,barra principal,0.9886187,1.002004,0.989573
+Parque_Industrial_T042_4.2,13.8,,Zona Molino Milagro,Ecuador,barra principal,1.005967,1.016434,1.007707
+Pascuales_ATQ_13.8,13.8,,Zona Pascuales,Ecuador,barra principal,1.027814,1.030351,1.016324
+Pascuales_ATR_13.8,13.8,,Zona Pascuales,Ecuador,barra principal,1.027814,1.030351,1.016324
+Pascuales_ATT_13.8,13.8,,Zona Pascuales,Ecuador,barra principal,1.01638,1.015099,0.999713
+Pascuales_ATU_13.8,13.8,,Zona Pascuales,Ecuador,barra principal,1.016053,1.014864,0.9995418
+Paute_U10_13.8,13.8,,Zona Molino Milagro,Ecuador,barra principal,1.01,1.05,1.04
+Paute_U1_13.8,13.8,,Zona Molino Milagro,Ecuador,barra principal,0.99,1.03,1.02
+Paute_U2_13.8,13.8,,Zona Molino Milagro,Ecuador,barra principal,0.99,1.03,1.02
+Paute_U3_13.8,13.8,,Zona Molino Milagro,Ecuador,barra principal,0.99,1.03,1.02
+Paute_U4_13.8,13.8,,Zona Molino Milagro,Ecuador,barra principal,0.9859352,1.03,1.02
+Paute_U5_13.8,13.8,,Zona Molino Milagro,Ecuador,barra principal,0.9859352,1.011836,1.002659
+Paute_U6_13.8,13.8,,Zona Molino Milagro,Ecuador,barra principal,1.01,1.05,1.04
+Paute_U7_13.8,13.8,,Zona Molino Milagro,Ecuador,barra principal,1.01,1.05,1.04
+Paute_U8_13.8,13.8,,Zona Molino Milagro,Ecuador,barra principal,1.01,1.05,1.04
+Paute_U9_13.8,13.8,,Zona Molino Milagro,Ecuador,barra principal,1.01,1.05,1.04
+Pedernales_13.8,13.8,,Zona Santo Domingo - Quevedo,Ecuador,barra principal,1.007857,1.00875,1.00011
+Pelileo_13.8,13.8,,Zona Santa Rosa - Totoras,Ecuador,barra principal,1.021279,1.009153,1.009977
+Pimamiro_ATT_13.8,13.8,,Zona Santa Rosa - Totoras,Ecuador,barra principal,1.022414,1.00751,1.00448
+Policentro_ATQ_13.8,13.8,,Zona Pascuales,Ecuador,barra principal,1.030255,1.041347,1.039287
+Policentro_MO4_13.8,13.8,,Zona Pascuales,Ecuador,barra principal,1.03028,1.051202,1.030489
+Pomasqui_ATT_13.8,13.8,,Zona Santa Rosa - Totoras,Ecuador,barra principal,1.031719,1.021428,1.018769
+Pomasqui_ATU_13.8,13.8,,Zona Quito,Ecuador,barra principal,1.031719,1.021429,1.018769
+Portoviejo_AA1_13.8,13.8,,Zona Santo Domingo - Quevedo,Ecuador,barra principal,1.094175,1.080134,1.062901
+Portoviejo_AA2_13.8,13.8,,Zona Santo Domingo - Quevedo,Ecuador,barra principal,1.094175,1.080134,1.062901
+Posorja_ATQ_13.8,13.8,,Zona Pascuales,Ecuador,barra principal,0.0,0.0,0.0
+Posorja_ATR_13.8,13.8,,Zona Pascuales,Ecuador,barra principal,0.9602302,0.9758618,0.9397329
+Pucara_U1_13.8,13.8,,Zona Santa Rosa - Totoras,Ecuador,barra principal,0.9683692,1.0,0.99
+Pucara_U2_13.8,13.8,,Zona Santa Rosa - Totoras,Ecuador,barra principal,0.9683692,0.9716048,0.99
+Pusuno_II_13.8,13.8,,Zona Santa Rosa - Totoras,Ecuador,barra principal,1.02901,0.9938463,0.9842274
+Pusuno_I_13.8,13.8,,Zona Santa Rosa - Totoras,Ecuador,barra principal,1.028768,0.9935959,0.9827325
+Puyo_ATQ_13.8,13.8,,Zona Santa Rosa - Totoras,Ecuador,barra principal,1.012611,1.000487,0.9843909
+Quevedo_ATR_13.8,13.8,,Zona Santo Domingo - Quevedo,Ecuador,barra principal,0.9891627,0.982546,0.9616277
+Quevedo_ATT_13.8,13.8,,Zona Santo Domingo - Quevedo,Ecuador,barra principal,1.003648,1.00234,0.9877854
+Quininde_13.8,13.8,,Zona Santo Domingo - Quevedo,Ecuador,barra principal,1.003506,1.009507,1.000706
+Riobamba_ATL_13.8,13.8,,Zona Santa Rosa - Totoras,Ecuador,barra principal,1.005173,1.005512,1.007939
+Riobamba_TRK_13.8,13.8,,Zona Santa Rosa - Totoras,Ecuador,barra principal,0.9969146,0.9972842,1.007979
+Sabanilla_13.8,13.8,,Zona Molino Milagro,Ecuador,barra principal,1.045502,1.027627,1.042869
+Sacha_13.8,13.8,,Zona Santa Rosa - Totoras,Ecuador,barra principal,0.9765002,1.009701,0.9723934
+Salitral_ATQ_13.8,13.8,,Zona Pascuales,Ecuador,barra principal,1.002458,0.9869698,0.9755664
+Salitral_ATR_13.8,13.8,,Zona Pascuales,Ecuador,barra principal,1.002458,0.9869698,0.9755664
+San_Francisco_U1_13.8,13.8,,Zona Santa Rosa - Totoras,Ecuador,barra principal,1.01,1.01,1.0
+San_Francisco_U2_13.8,13.8,,Zona Santa Rosa - Totoras,Ecuador,barra principal,1.000429,1.01,1.0
+San_Gregorio_ATK_13.8,13.8,,Zona Santo Domingo - Quevedo,Ecuador,barra principal,1.013339,0.986054,0.973366
+San_Gregorio_ATR_13.8,13.8,,Zona Santo Domingo - Quevedo,Ecuador,barra principal,1.042185,1.024583,1.017053
+San_Juan_Manta_ATK_13.8,13.8,,Zona Santo Domingo - Quevedo,Ecuador,barra principal,0.9845376,0.9549535,0.9439175
+Santa _Elena_ATQ_13.8,13.8,,Zona Pascuales,Ecuador,barra principal,0.0,0.0,0.0
+Santa_Elena_ATR_13.8,13.8,,Zona Pascuales,Ecuador,barra principal,0.9944078,1.0285,0.9854023
+Santa_Elena_III_13.8,13.8,,Zona Pascuales,Ecuador,barra principal,0.9998732,1.032726,0.9897743
+Santa_Rosa_ATT_13.8,13.8,,Zona Santa Rosa - Totoras,Ecuador,barra principal,1.024978,1.017463,1.016777
+Santa_Rosa_ATU_13.8,13.8,,Zona Santa Rosa - Totoras,Ecuador,barra principal,1.00876,1.004654,1.001352
+Santa_Rosa_TG1_13.8,13.8,,Zona Santa Rosa - Totoras,Ecuador,barra principal,0.9903966,1.0,0.9819022
+Santa_Rosa_TG2_13.8,13.8,,Zona Santa Rosa - Totoras,Ecuador,barra principal,1.0,1.0,1.01
+Santa_Rosa_TG3_13.8,13.8,,Zona Santa Rosa - Totoras,Ecuador,barra principal,0.9950249,1.0,0.9865742
+Santa_Rosa_TRN_13.8,13.8,,Zona Quito,Ecuador,barra principal,0.9980083,0.9939211,0.9937654
+Santa_Rosa_TRP_13.8,13.8,,Zona Quito,Ecuador,barra principal,0.9980072,0.99392,0.9937642
+Santo_Domingo_ATQ_13.8,13.8,,Zona Santo Domingo - Quevedo,Ecuador,barra principal,1.040427,1.050844,1.051746
+Santo_Domingo_ATR_13.8,13.8,,Zona Santo Domingo - Quevedo,Ecuador,barra principal,0.9892272,0.9792067,0.9669594
+Santo_Domingo_ATT_13.8,13.8,,Zona Santo Domingo - Quevedo,Ecuador,barra principal,1.010041,1.007033,1.000295
+Santo_Domingo_ATU_13.8,13.8,,Zona Santo Domingo - Quevedo,Ecuador,barra principal,1.007943,1.004354,0.9970382
+Sarapullo_13.8,13.8,,Zona Santa Rosa - Totoras,Ecuador,barra principal,0.9971177,0.9945658,0.9831179
+Selva_Alegre_T1_13.8,13.8,,Zona Quito,Ecuador,barra principal,1.029762,1.027605,1.022517
+Selva_Alegre_T2_13.8,13.8,,Zona Quito,Ecuador,barra principal,1.029757,1.027539,1.022461
+Shushufindi_ATT_13.8,13.8,,Zona Santa Rosa - Totoras,Ecuador,barra principal,1.025551,1.022183,1.026446
+Sigchos_13.8,13.8,,Zona Santa Rosa - Totoras,Ecuador,barra principal,1.003697,1.006302,1.004557
+Sinincay_13.8,13.8,,Zona Molino Milagro,Ecuador,barra principal,1.024402,1.039437,1.022643
+Sopladora_U1_13.8,13.8,,Zona Molino Milagro,Ecuador,barra principal,1.0,1.04,1.045
+Sopladora_U2_13.8,13.8,,Zona Molino Milagro,Ecuador,barra principal,1.0,1.04,1.045
+Sopladora_U3_13.8,13.8,,Zona Molino Milagro,Ecuador,barra principal,1.012802,1.038473,1.033369
+TGM_II_Grupo1_13.8,13.8,,Zona Molino Milagro,Ecuador,barra principal,1.03359,1.040598,1.034501
+TGM_II_Grupo2_13.8,13.8,,Zona Molino Milagro,Ecuador,barra principal,1.033639,1.040642,1.032723
+TGM_I_U1_13.8,13.8,,Zona Molino Milagro,Ecuador,barra principal,1.037527,1.052787,1.043123
+TGM_I_U2_13.8,13.8,,Zona Molino Milagro,Ecuador,barra principal,1.033469,1.040481,1.030713
+Tanicuchi_ATT_13.8,13.8,,Zona Santa Rosa - Totoras,Ecuador,barra principal,1.010946,1.003296,1.006285
+Tanicuchi_ATU_13.8,13.8,,Zona Santa Rosa - Totoras,Ecuador,barra principal,1.010943,1.003305,1.006298
+Tena_TRK_13.8,13.8,,Zona Santa Rosa - Totoras,Ecuador,barra principal,1.021353,0.9840118,0.9614603
+Totoras_ATQ_13.8,13.8,,Zona Santa Rosa - Totoras,Ecuador,barra principal,1.022184,1.019005,1.021267
+Totoras_ATT_13.8,13.8,,Zona Santa Rosa - Totoras,Ecuador,barra principal,0.9951301,1.02751,1.029489
+Trinitaria_ATQ_13.8,13.8,,Zona Pascuales,Ecuador,barra principal,1.027077,1.02717,1.016221
+Trinitaria_ATT_13.8,13.8,,Zona Pascuales,Ecuador,barra principal,1.013653,1.013592,1.000243
+Trinitaria_U1_13.8,13.8,,Zona Pascuales,Ecuador,barra principal,0.96,0.9677823,0.9553216
+Tulcan_ATQ_13.8,13.8,,Zona Santa Rosa - Totoras,Ecuador,barra principal,1.037001,1.013188,1.008779
+Yanacocha_ATQ_13.8,13.8,,Zona Molino Milagro,Ecuador,barra principal,1.034488,1.017573,1.027148
+T131_11,11.0,,Zona Molino Milagro,Ecuador,barra principal,0.9844181,0.9967801,0.9848945
+Arenal_T051_10,10.0,,Zona Molino Milagro,Ecuador,barra principal,0.9835269,0.9934482,0.9831233
+Parque_Industrial_T041_10,10.0,,Zona Molino Milagro,Ecuador,barra principal,1.006397,1.016989,1.008338
+Calope_6.9,6.9,,Zona Santo Domingo - Quevedo,Ecuador,barra principal,0.9914425,0.9886939,0.9839608
+Nayon_6.9,6.9,,Zona Quito,Ecuador,barra principal,0.9660298,0.9527188,0.9494092
+Palmira_6.9,6.9,,Zona Santo Domingo - Quevedo,Ecuador,barra principal,0.9921894,0.9735165,0.9498573
+Rio_Verde_Chico_6.9,6.9,,Zona Santa Rosa - Totoras,Ecuador,barra principal,1.001897,1.003509,0.9996493
+Alazan_6.6,6.6,,Zona Molino Milagro,Ecuador,barra principal,0.9962904,1.008762,1.004185
+El_Carmen_6.6,6.6,,Zona Quito,Ecuador,barra principal,1.030397,1.02158,1.023228
+Guangopolo_6.6,6.6,,Zona Quito,Ecuador,barra principal,1.035521,1.02236,1.020049
+HidroVictoria_6.6,6.6,,Zona Quito,Ecuador,barra principal,1.033395,1.007227,1.030067
+Recuperadora_6.6,6.6,,Zona Quito,Ecuador,barra principal,0.948312,0.9398629,0.9433346
+Andalucia(SE17)_6.3,6.3,,Zona Quito,Ecuador,barra principal,1.012162,1.005795,1.002394
+Barrionuevo(SE03)_6.3,6.3,,Zona Quito,Ecuador,barra principal,0.9970745,0.9836911,0.9888205
+Barrionuevo(SE3)_6.3_T2,6.3,,Zona Quito,Ecuador,barra principal,1.024858,1.008632,1.012789
+Belisario_Quevedo(SE11)_6.3,6.3,,Zona Quito,Ecuador,barra principal,0.9863168,1.000638,0.9980445
+Carolina(SE24)_6.3,6.3,,Zona Quito,Ecuador,barra principal,0.9823133,1.002735,0.9977045
+Centenario(SE02)_6.3,6.3,,Zona Molino Milagro,Ecuador,barra principal,0.9862666,0.9936263,0.9812611
+Chimbacalle(SE04)_6.3,6.3,,Zona Quito,Ecuador,barra principal,0.9899676,1.006622,1.001292
+Diez_Nueva(SE32)_6.3,6.3,,Zona Quito,Ecuador,barra principal,0.9838118,1.010536,1.005858
+Diez_Vieja(SE10)_6.3,6.3,,Zona Quito,Ecuador,barra principal,0.9912028,1.012133,1.011714
+El_Bosque3(SE15)_6.3,6.3,,Zona Quito,Ecuador,barra principal,1.016619,1.017257,1.009595
+Esc_Sucre(SE08)_6.3,6.3,,Zona Quito,Ecuador,barra principal,1.033194,1.027206,1.026703
+Floresta(SE12)_6.3,6.3,,Zona Quito,Ecuador,barra principal,0.9926235,1.003662,0.9975749
+GCenteno(SE13)_6.3,6.3,,Zona Quito,Ecuador,barra principal,0.9811321,1.005432,0.9995703
+Guangopolo_Hidro(SE84)_6.3,6.3,,Zona Quito,Ecuador,barra principal,0.9915031,0.9864609,0.983443
+Inaquito1(SE28)_6.3,6.3,,Zona Quito,Ecuador,barra principal,0.9902349,0.9722436,0.974361
+Inaquito2(SE28)_6.3,6.3,,Zona Quito,Ecuador,barra principal,0.9941202,0.9835309,0.9835182
+La_Calera(SE43)_6.3,6.3,,Zona Quito,Ecuador,barra principal,1.018154,1.005802,1.007331
+La_Marin(SE06)_6.3,6.3,,Zona Quito,Ecuador,barra principal,1.025049,1.013231,1.01507
+Luis_Cordero(SE01)_6.3,6.3,,Zona Molino Milagro,Ecuador,barra principal,1.002748,1.010393,1.001178
+Luluncoto(SE02)_6.3,6.3,,Zona Quito,Ecuador,barra principal,0.9934367,1.004918,1.00278
+Miraflores(SE09)_6.3,6.3,,Zona Quito,Ecuador,barra principal,1.020951,1.020411,1.042457
+Olimpico(SE01)_6.3,6.3,,Zona Quito,Ecuador,barra principal,1.013268,1.0072,1.001381
+Perez_Guerrero(SE53)_6.3,6.3,,Zona Quito,Ecuador,barra principal,0.9877048,1.009049,1.004555
+Rio_Coca1(SE16)_6.3,6.3,,Zona Quito,Ecuador,barra principal,0.9963003,0.9941432,0.9947728
+Rio_Coca2(SE16)_6.3,6.3,,Zona Quito,Ecuador,barra principal,0.9844674,1.001839,0.9942578
+San_Roque(SE07)_6.3,6.3,,Zona Quito,Ecuador,barra principal,0.9933043,1.013641,1.01693
+Saymirin_B4_6.3,6.3,,Zona Molino Milagro,Ecuador,barra principal,0.9938917,1.006491,0.9999989
+Vicentina(SE39)_T1_6.3,6.3,,Zona Quito,Ecuador,barra principal,1.03231,1.024029,1.021893
+Vicentina(SE39)_T2_6.3,6.3,,Zona Quito,Ecuador,barra principal,1.048045,1.035392,1.033206
+Agroazucar_5.5,5.5,,Zona Molino Milagro,Ecuador,barra principal,1.032986,1.046166,1.030681
+Cemento_Selva_Alegre_4.6,4.6,,Zona Santa Rosa - Totoras,Ecuador,barra principal,1.014021,0.9750688,0.9708765
+Agroazucar_TPR_4.2,4.2,,Zona Molino Milagro,Ecuador,barra principal,1.085865,1.09972,1.083442
+Lentag_T141_4.2,4.2,,Zona Molino Milagro,Ecuador,barra principal,0.9919895,1.005912,0.9874961
+Verdillo2_T061_4.2,4.2,,Zona Molino Milagro,Ecuador,barra principal,1.01214,1.024447,1.017402
+Abanico_Grupo1_4.16,4.16,,Zona Molino Milagro,Ecuador,barra principal,0.9843198,0.9816281,0.985203
+Abanico_Grupo2_4.16,4.16,,Zona Molino Milagro,Ecuador,barra principal,0.9840419,0.9814272,0.9848329
+Abanico_Grupo3_4.16,4.16,,Zona Molino Milagro,Ecuador,barra principal,0.9866974,0.98,0.9878125
+Cumbaya_4.16,4.16,,Zona Quito,Ecuador,barra principal,1.000845,0.991092,0.9872177
+Descanso_4.16,4.16,,Zona Molino Milagro,Ecuador,barra principal,0.985177,0.9982746,0.9896359
+Esperanza_4.16,4.16,,Zona Santo Domingo - Quevedo,Ecuador,barra principal,1.010205,1.007167,1.00739
+HCJB_Papallacta(SE54)_4.16,4.16,,Zona Quito,Ecuador,barra principal,1.027825,1.005359,1.020834
+Holcim_4.16,4.16,,Zona Pascuales,Ecuador,barra principal,0.9728124,1.003901,0.9664945
+Isimanchi_4.16,4.16,,Zona Molino Milagro,Ecuador,barra principal,0.9991462,1.000284,1.001662
+Pasochoa(SE88)_4.16,4.16,,Zona Quito,Ecuador,barra principal,0.9671086,0.9539711,0.9481543
+Pedernales_4.16,4.16,,Zona Santo Domingo - Quevedo,Ecuador,barra principal,0.996841,0.9983716,0.9947698
+Pozahonda_4.16,4.16,,Zona Santo Domingo - Quevedo,Ecuador,barra principal,1.014363,1.010203,1.012126
+SJM_4.16,4.16,,Zona Santa Rosa - Totoras,Ecuador,barra principal,1.015129,0.9897101,0.9894925
+Saucay_B1_4.16,4.16,,Zona Molino Milagro,Ecuador,barra principal,0.9950915,1.011017,1.00448
+Saucay_B2_4.16,4.16,,Zona Molino Milagro,Ecuador,barra principal,0.9924914,1.023412,1.016881
+Saucay_B3_4.16,4.16,,Zona Molino Milagro,Ecuador,barra principal,0.9924914,1.008468,1.001938
+Posorja_M01_3,3.0,,Zona Pascuales,Ecuador,barra principal,0.9800618,0.9821929,0.9429939
+Saymirin_B3_2.4,2.4,,Zona Molino Milagro,Ecuador,barra principal,0.9972252,1.009808,1.0068
+Descanso_T122_2.39,2.39,,Zona Molino Milagro,Ecuador,barra principal,0.9862573,0.9993555,0.9899066
+Descanso_T123_2.39,2.39,,Zona Molino Milagro,Ecuador,barra principal,0.9867138,0.9998007,0.9913364
+Turi_T081_2.39,2.39,,Zona Molino Milagro,Ecuador,barra principal,0.9867145,0.9977606,0.985191
+Los_Chillos(90)_2.3,2.3,,Zona Quito,Ecuador,barra principal,1.008609,0.9995734,1.001061
+Central_Macas_0.48,0.48,,Zona Molino Milagro,Ecuador,barra principal,0.9975511,0.9988815,0.9976824
+GasGreen_0.48,0.48,,Zona Quito,Ecuador,barra principal,1.057857,1.049214,1.050636
+Gran_Solar_0.27,0.27,,Zona Santa Rosa - Totoras,Ecuador,barra principal,1.014021,0.9811878,0.9708765

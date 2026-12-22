@@ -1,0 +1,107 @@
+equipo,clase,barra,kV,Q_capacitivo_Mvar,Q_reactivo_Mvar,estado_P19
+XL_Chor_RL6_500,capacitor o reactor,Chorrillos_500,500.0,0.0,120.0,en servicio
+XL_Tisa_RL4_500,capacitor o reactor,Tisaleo_500,500.0,0.0,30.0,en servicio
+XL_Tisa_RL8_500,capacitor o reactor,Tisaleo_500,500.0,0.0,30.0,en servicio
+XLC_A_Chor_SVC_30,capacitor o reactor,Chorrillos_SVC_30,30.0,17.33333,156.0,en servicio
+XLC_B_Chor_SVC_30,capacitor o reactor,Chorrillos_SVC_30,30.0,29.088,727.2,en servicio
+XLC_C_Chor_SVC_30,capacitor o reactor,Chorrillos_SVC_30,30.0,19.10204,935.9999,en servicio
+XL_INGA_RB_500,capacitor o reactor,El_Inga_500,500.0,0.0,30.0,en servicio
+XC_DCer_C1_69,capacitor o reactor,Cap_Dos_Cerritos_69,69.0,12.0,0.0,en servicio
+XC_DCer_C2_69,capacitor o reactor,Cap_Dos_Cerritos_69,69.0,12.0,0.0,en servicio
+XC_Loja_C1_69,capacitor o reactor,Loja_69,69.0,12.0,0.0,en servicio
+XC_Mach_C1_13.8,capacitor o reactor,Machala_ATQ_13.8,13.8,6.0,0.0,en servicio
+XC_Mach_C2_13.8,capacitor o reactor,Machala_ATR_13.8,13.8,5.4,0.0,en servicio
+XC_Mila_C1_13.8,capacitor o reactor,Milagro_ATK_13.8,13.8,18.0,0.0,en servicio
+XL_Moli_R1_13.8,capacitor o reactor,Molino_AT1_13.8,13.8,0.0,10.0,fuera de servicio
+XL_Moli_R2_13.8,capacitor o reactor,Molino_AT2_13.8,13.8,0.0,10.0,fuera de servicio
+XC_Cara_C1_69,capacitor o reactor,Caraguay_69,69.0,12.0,0.0,en servicio
+XC_Cara_C2_69,capacitor o reactor,Caraguay_69,69.0,12.0,0.0,en servicio
+XC_Esc_C1_230,capacitor o reactor,Cap_Esclusas_230,230.0,60.0,0.0,en servicio
+XC_Esc_C2_230,capacitor o reactor,Cap_Esclusas_230,230.0,60.0,0.0,en servicio
+XC_Escl_C1_138,capacitor o reactor,Esclusas_138,138.0,30.0,0.0,fuera de servicio
+XC_NPro_C1_69,capacitor o reactor,Nueva_Prosperina_69,69.0,12.0,0.0,en servicio
+XC_Pasc_C1_138,capacitor o reactor,Pascuales_138,138.0,60.0,0.0,en servicio
+XC_Pasc_C1_69,capacitor o reactor,Pascuales_69,69.0,12.0,0.0,en servicio
+XC_Pasc_C2_138,capacitor o reactor,Pascuales_138,138.0,60.0,0.0,en servicio
+XC_Pasc_C2_69,capacitor o reactor,Pascuales_69,69.0,12.0,0.0,en servicio
+XC_Poli_C1_13.8,capacitor o reactor,Policentro_ATQ_13.8,13.8,6.0,0.0,en servicio
+XC_Poli_C2_13.8,capacitor o reactor,Policentro_ATQ_13.8,13.8,6.0,0.0,en servicio
+XC_Poso_C1_69,capacitor o reactor,Cap_Posorja_69,69.0,6.0,0.0,en servicio
+XC_Poso_C2_69,capacitor o reactor,Cap_Posorja_69,69.0,6.0,0.0,en servicio
+XC_SEle_C1_69,capacitor o reactor,Santa_Elena_69,69.0,12.0,0.0,en servicio
+XL_Pasc_RCW_13.8,capacitor o reactor,Pascuales_ATU_13.8,13.8,0.0,9.0,fuera de servicio
+XL_Pasc_RCX_13.8,capacitor o reactor,Pascuales_ATU_13.8,13.8,0.0,9.0,fuera de servicio
+XC_Aero_C1_23,capacitor o reactor,Aeropuerto(SE33)_23,23.0,4.5,0.0,en servicio
+XC_Anda_C1_6.3,capacitor o reactor,Andalucia(SE17)_6.3,6.3,3.0,0.0,en servicio
+XC_BQue_C1_6.3,capacitor o reactor,Belisario_Quevedo(SE11)_6.3,6.3,3.0,0.0,en servicio
+XC_Barr_C1_23,capacitor o reactor,Barrionuevo(SE03)_23,23.0,3.0,0.0,fuera de servicio
+XC_Bice_C1_23,capacitor o reactor,Bicentenario(SE51)_23,23.0,4.5,0.0,en servicio
+XC_Caro_C1_6.3,capacitor o reactor,Carolina(SE24)_6.3,6.3,3.2,0.0,en servicio
+XC_Chil_C1_23,capacitor o reactor,Chilibulo1(SE05)_23,23.0,4.5,0.0,fuera de servicio
+XC_Chil_C2_23,capacitor o reactor,Chilibulo2(SE05)_23,23.0,4.5,0.0,en servicio
+XC_Chim_C1_6.3,capacitor o reactor,Chimbacalle(SE04)_6.3,6.3,3.0,0.0,en servicio
+XC_Coto_C1_23,capacitor o reactor,Cotocollao2(SE19)_23,23.0,4.5,0.0,fuera de servicio
+XC_Coto_C2_23,capacitor o reactor,Cotocollao3(SE19)_23,23.0,4.5,0.0,en servicio
+XC_Coto_C3_23,capacitor o reactor,Cotocollao3(SE19)_23,23.0,4.5,0.0,fuera de servicio
+XC_Cris_C1_23,capacitor o reactor,Cristiania1(SE18)_23,23.0,6.6,0.0,fuera de servicio
+XC_Cris_C2_23,capacitor o reactor,Cristiania2(SE18)_23,23.0,6.6,0.0,fuera de servicio
+XC_DNue_C1_6.3,capacitor o reactor,Diez_Nueva(SE32)_6.3,6.3,3.0,0.0,en servicio
+XC_DVie_C1_6.3,capacitor o reactor,Diez_Vieja(SE10)_6.3,6.3,3.0,0.0,en servicio
+XC_EBos_C1_6.3,capacitor o reactor,El_Bosque3(SE15)_6.3,6.3,4.5,0.0,en servicio
+XC_EEsp_C1_23,capacitor o reactor,Eugenio_Espejo1(SE59)_23,23.0,4.5,0.0,en servicio
+XC_EEsp_C2_23,capacitor o reactor,Eugenio_Espejo2(SE59)_23,23.0,4.5,0.0,en servicio
+XC_Epic_C1_23,capacitor o reactor,Epiclachima1(SE21)_23,23.0,4.5,0.0,en servicio
+XC_Epic_C2_23,capacitor o reactor,Epiclachima2(SE21)_23,23.0,4.5,0.0,en servicio
+XC_GCen_C1_6.3,capacitor o reactor,GCenteno(SE13)_6.3,6.3,3.0,0.0,en servicio
+XC_LFlo_C1_6.3,capacitor o reactor,Floresta(SE12)_6.3,6.3,3.0,0.0,en servicio
+XC_Lulu_C1_6.3,capacitor o reactor,Luluncoto(SE02)_6.3,6.3,3.0,0.0,en servicio
+XC_Mira_C1_6.3,capacitor o reactor,Miraflores(SE09)_6.3,6.3,4.5,0.0,en servicio
+XC_Olim_C1_6.3,capacitor o reactor,Olimpico(SE01)_6.3,6.3,4.5,0.0,en servicio
+XC_PGue_C1_6.3,capacitor o reactor,Perez_Guerrero(SE53)_6.3,6.3,3.0,0.0,en servicio
+XC_PGue_C2_23,capacitor o reactor,Perez_Guerrero(SE53)_23,23.0,4.5,0.0,en servicio
+XC_Poma_C1_23,capacitor o reactor,Pomasqui_EEQ1(SE57)_23,23.0,4.5,0.0,en servicio
+XC_Poma_C2_23,capacitor o reactor,Pomasqui_EEQ2(SE57)_23,23.0,4.5,0.0,fuera de servicio
+XC_RCoc_C1_6.3,capacitor o reactor,Rio_Coca1(SE16)_6.3,6.3,4.5,0.0,en servicio
+XC_RCoc_C2_6.3,capacitor o reactor,Rio_Coca2(SE16)_6.3,6.3,3.0,0.0,en servicio
+XC_SPab_C1_23,capacitor o reactor,San_Pablo(SE25)_23,23.0,4.5,0.0,en servicio
+XC_SRaf_C1_23,capacitor o reactor,San_Rafael(SE27)_23,23.0,4.5,0.0,fuera de servicio
+XC_SRaf_C2_23,capacitor o reactor,San_Rafael(SE27)_23,23.0,4.5,0.0,fuera de servicio
+XC_SRoq_C1_6.3,capacitor o reactor,San_Roque(SE07)_6.3,6.3,4.5,0.0,en servicio
+XC_SRos_C1_23,capacitor o reactor,Santa_Rosa1(SE37)_23,23.0,4.5,0.0,en servicio
+XC_Sang_C1_23,capacitor o reactor,Sangolqui1(SE55)_23,23.0,4.5,0.0,fuera de servicio
+XC_Sang_C2_23,capacitor o reactor,Sangolqui2(SE55)_23,23.0,4.5,0.0,fuera de servicio
+XC_Tumb_C1_23,capacitor o reactor,Tumbaco1(SE36)_23,23.0,4.5,0.0,en servicio
+XC_Tumb_C2_23,capacitor o reactor,Tumbaco2(SE36)_23,23.0,4.5,0.0,en servicio
+XL_Inga_RL10_500,capacitor o reactor,El_Inga_500,500.0,0.0,90.0,en servicio
+XL_Inga_RL6_500,capacitor o reactor,El_Inga_500,500.0,0.0,30.0,en servicio
+XL_Inga_RL8_500,capacitor o reactor,El_Inga_500,500.0,0.0,30.0,en servicio
+XL_SRaf_RL6_500,capacitor o reactor,San_Rafael_500,500.0,0.0,30.0,en servicio
+XL_SRaf_RL8_500,capacitor o reactor,San_Rafael_500,500.0,0.0,30.0,en servicio
+XC_Ibar_C1_13.8,capacitor o reactor,Ibarra_ATQ_13.8,13.8,6.0,0.0,fuera de servicio
+XC_Ibar_C2_13.8,capacitor o reactor,Ibarra_T1_13.8,13.8,6.0,0.0,en servicio
+XC_Mira_C1_230,capacitor o reactor,Mirador_230__2,230.0,5.0,0.0,fuera de servicio
+XC_Mira_C2_230,capacitor o reactor,Mirador_230__3,230.0,5.0,0.0,fuera de servicio
+XC_SRos_C1_138,capacitor o reactor,Cap_Santa_Rosa_138,138.0,27.0,0.0,fuera de servicio
+XC_SRos_C2_138,capacitor o reactor,Cap_Santa_Rosa_138,138.0,27.0,0.0,fuera de servicio
+XC_SRos_C3_138,capacitor o reactor,Cap_Santa_Rosa_138,138.0,27.0,0.0,fuera de servicio
+XC_Shus_C1_138,capacitor o reactor,Shushufindi_138,138.0,20.0,0.0,fuera de servicio
+XC_Shus_C2_138,capacitor o reactor,Shushufindi_138,138.0,20.0,0.0,fuera de servicio
+XC_Tulc_C1_13.8,capacitor o reactor,Tulcan_ATQ_13.8,13.8,3.0,0.0,fuera de servicio
+XL_Jivi_RCW_230,capacitor o reactor,Jivino_230,230.0,0.0,25.0,fuera de servicio
+XL_Jivi_RCX_230,capacitor o reactor,Jivino_230,230.0,0.0,25.0,fuera de servicio
+XL_Poma_RCW_230,capacitor o reactor,Pomasqui_230,230.0,0.0,25.0,fuera de servicio
+XL_Riob_RCQ_13.8,capacitor o reactor,Riobamba_TRK_13.8,13.8,0.0,10.0,fuera de servicio
+XL_SRos_RCW_13.8,capacitor o reactor,Santa_Rosa_ATU_13.8,13.8,0.0,10.0,en servicio
+XL_SRos_RCX_13.8,capacitor o reactor,Santa_Rosa_ATU_13.8,13.8,0.0,10.0,en servicio
+XL_Toto_RCQ_13.8,capacitor o reactor,Totoras_ATT_13.8,13.8,0.0,10.0,fuera de servicio
+XC_Esme_C1_69,capacitor o reactor,Cap_Esmeraldas_69,69.0,12.0,0.0,en servicio
+XC_Esme_C2_69,capacitor o reactor,Cap_Esmeraldas_69,69.0,12.0,0.0,en servicio
+XC_Port_C1_69,capacitor o reactor,Cap_Portoviejo_69,69.0,12.0,0.0,en servicio
+XC_Port_C2_69,capacitor o reactor,Cap_Portoviejo_69,69.0,12.0,0.0,en servicio
+XC_Port_C3_69,capacitor o reactor,Cap_Portoviejo_69,69.0,12.0,0.0,en servicio
+XC_SGre_C1_138,capacitor o reactor,San_Gregorio_138,138.0,30.0,0.0,en servicio
+Cap Jamondino 72 MVAR,capacitor o reactor,Jamondino_230,230.0,71.82587,0.0,en servicio
+Rea Jamondino 1 12.5 MVAR,capacitor o reactor,Jamondino_230,230.0,0.0,12.5,en servicio
+Rea Jamondino 2 12.5 MVAR,capacitor o reactor,Jamondino_230,230.0,0.0,12.5,en servicio
+Rea Jamondino 3.25 MVAR,capacitor o reactor,Jamondino_230,230.0,0.0,25.0,en servicio
+SVS_CHOR,SVC,Chorrillos_SVC_30,30.0,,,en servicio

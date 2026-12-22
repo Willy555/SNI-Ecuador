@@ -1,0 +1,121 @@
+Item,Central,Unidad,Código_Epsr,Tipo,Combustible,Potencia_Nominal,Número_Unidades,Potencia_Unitaria,Potencia_Minima,T_min_Apagado,T_min_encendido,T_max_encendido,Carga_Estable,Ubicación
+1,Central Anibal Santos,Anibal Santos TV,ANSFTVA01,Térmico,FOIL,32.5,1.0,32.5,20.0,12.0,171.0,,24.0,Guayas
+2,,Anibal Santos TG1,ANSATTG01,Térmico,DIESEL,20.0,1.0,20.0,10.0,6.0,1.0,24.0,,Guayas
+3,,Anibal Santos TG2,ANSATTG02,Térmico,DIESEL,20.0,1.0,20.0,10.0,8.0,1.0,48.0,,Guayas
+4,,Anibal Santos TG3,ANSATTG03,Térmico,DIESEL,20.0,1.0,20.0,10.0,6.0,1.0,24.0,,Guayas
+5,,Anibal Santos TG5,ANSATTG05,Térmico,DIESEL,20.0,1.0,20.0,10.0,8.0,4.0,998.0,,Guayas
+6,,Anibal Santos TG6,ANSATTG06,Térmico,DIESEL,18.0,1.0,18.0,10.0,8.0,4.0,998.0,,Guayas
+7,Central Alvaro Tinajero,Alvaro tinajero TG1,ALTITTG01,Térmico,DIESEL,45.0,1.0,45.0,20.0,3.0,8.0,700.0,,Guayas
+8,,Alvaro tinajero TG2,ALTITTG02,Térmico,DIESEL,35.0,1.0,35.0,15.0,10.0,24.0,720.0,,Guayas
+9,Central Catamayo,Catamayo U1,CATATMC01,Térmico,DIESEL,1.0,1.0,1.0,0.6,1.0,1.0,240.0,,Loja
+10,,Catamayo U2,CATATMC02,Térmico,DIESEL,1.0,1.0,1.0,0.6,1.0,1.0,240.0,,Loja
+11,,Catamayo U4,CATATMC04,Térmico,DIESEL,1.0,1.0,1.0,0.6,1.0,1.0,144.0,,Loja
+12,,Catamayo U5,CATATMC05,Térmico,DIESEL,1.0,1.0,1.0,0.6,1.0,1.0,144.0,,Loja
+13,,Catamayo U6,CATATMC06,Térmico,DIESEL,2.3,1.0,2.3,1.4,1.0,1.0,240.0,,Loja
+14,,Catamayo U7,CATATMC07,Térmico,DIESEL,2.3,1.0,2.3,1.2,1.0,1.0,240.0,,Loja
+15,,Catamayo U8,CATATMC08,Térmico,DIESEL,2.3,1.0,2.3,1.2,1.0,1.0,144.0,,Loja
+16,,Catamayo U9,CATATMC09,Térmico,DIESEL,2.0,1.0,2.0,1.2,1.0,1.0,144.0,,Loja
+17,,Catamayo U10,CATATMC10,Térmico,DIESEL,2.0,1.0,2.0,1.1,1.0,1.0,144.0,,Loja
+18,Central Enrique García,Enrique Garcia TG01,EGARTTG01,Térmico,DIESEL,96.0,1.0,96.0,40.0,12.0,48.0,200.0,,Guayas
+19,Central Esmeraldas,ESMERALDAS TV1,ESMETVA01,Térmico,RESIDUO,125.0,1.0,125.0,65.0,72.0,999.0,999.0,744.0,Esmeraldas
+20,,ESMERALDAS 2 Bloque 1,ESM2TMC01,Térmico,RESIDUO,48.0,1.0,48.0,6.0,4.0,3.0,999.0,1.0,Esmeraldas
+21,,ESMERALDAS 2 Bloque 2,ESM2TMC02,Térmico,RESIDUO,48.0,1.0,48.0,6.0,4.0,3.0,999.0,1.0,Esmeraldas
+22,E.E.Q,G. Hernandez U1,GHERTMC01,Térmico,RESIDUO,5.2,1.0,5.2,5.2,3.0,3.0,998.0,,Pichincha
+23,,G. Hernandez U2,GHERTMC02,Térmico,RESIDUO,5.2,1.0,5.2,5.2,3.0,3.0,998.0,,Pichincha
+24,,G. Hernandez U3,GHERTMC03,Térmico,RESIDUO,5.2,1.0,5.2,5.2,3.0,3.0,998.0,,Pichincha
+25,,G. Hernandez U4,GHERTMC04,Térmico,RESIDUO,5.2,1.0,5.2,5.2,3.0,3.0,998.0,,Pichincha
+26,,G. Hernandez U5,GHERTMC05,Térmico,RESIDUO,5.2,1.0,5.2,5.2,3.0,3.0,998.0,,Pichincha
+27,,G. Hernandez U6,GHERTMC06,Térmico,RESIDUO,5.2,1.0,5.2,5.2,3.0,3.0,998.0,,Pichincha
+28,Central Guangopolo I,Guangopolo U1,GUANTMC01,Térmico,RESIDUO,5.1,1.0,4.1,4.5,6.0,6.0,998.0,,Pichincha
+29,,Guangopolo U2,GUANTMC02,Térmico,RESIDUO,5.1,1.0,5.1,5.0,6.0,6.0,998.0,,Pichincha
+30,,Guangopolo U3,GUANTMC03,Térmico,RESIDUO,5.1,1.0,5.1,4.5,6.0,6.0,999.0,,Pichincha
+31,,Guangopolo U4,GUANTMC04,Térmico,RESIDUO,5.1,1.0,5.1,4.5,6.0,6.0,999.0,,Pichincha
+32,,Guangopolo U5,GUANTMC05,Térmico,RESIDUO,5.1,1.0,5.1,5.0,6.0,6.0,998.0,,Pichincha
+33,,Guangopolo U6,GUANTMC06,Térmico,RESIDUO,5.1,1.0,5.1,4.5,6.0,6.0,999.0,,Pichincha
+34,,Guangopolo U7,GUANTMC07,Térmico,RESIDUO,1.5,1.0,1.5,1.2,6.0,6.0,999.0,,Pichincha
+35,Central Gonzalo Cevallos,G. Zevallos TG04,GZEDTTG04,Térmico,DIESEL,20.0,1.0,20.0,8.0,4.0,1.0,24.0,,Guayas
+36,,G. Zevallos TV2,GZEVTVA02,Térmico,FOIL,70.0,1.0,70.0,26.0,72.0,171.0,,4.0,Guayas
+37,,G. Zevallos TV3,GZEVTVA03,Térmico,FOIL,70.0,1.0,70.0,26.0,72.0,171.0,,4.0,Guayas
+38,UNACEM,UNACEM,LCEMTMC01,Térmico,RESIDUO,13.0,1.0,13.0,0.0,,,,,
+39,C.T. LLIGUA,LLIGUA U1,LLIGTMC01,Térmico,DIESEL,1.8,1.0,1.8,1.0,1.0,1.0,8.0,,Tungurahua
+40,,LLIGUA U2,LLIGTMC02,Térmico,DIESEL,1.6,1.0,1.6,1.0,1.0,1.0,8.0,,Tungurahua
+41,C.T. Miraflores,Miraflores U3,MIRARMC03,Térmico,DIESEL,2.0,1.0,2.0,1.5,1.0,1.0,,,Manabí
+42,,Miraflores U7,MIRARMC07,Térmico,DIESEL,2.0,1.0,2.0,1.5,1.0,1.0,,,Manabí
+43,,Miraflores U8,MIRARMC08,Térmico,DIESEL,1.9,1.0,1.9,1.5,1.0,1.0,,,Manabí
+44,,Miraflores U10,MIRARMC10,Térmico,DIESEL,2.0,1.0,2.0,1.5,1.0,1.0,,,Manabí
+45,,Miraflores U11,MIRARMC011,Térmico,DIESEL,4.5,1.0,4.5,4.0,1.0,1.0,,,Manabí
+46,,Miraflores U12,MIRARMC12,Térmico,DIESEL,4.5,1.0,4.5,4.0,1.0,1.0,,,Manabí
+47,,Miraflores U13,MIRARMC13,Térmico,DIESEL,1.9,1.0,1.9,1.5,1.0,1.0,,,Manabí
+48,,Miraflores U14,MIRARMC14,Térmico,DIESEL,1.9,1.0,1.9,1.5,1.0,1.0,,,Manabí
+49,,Miraflores U15,MIRARMC15,Térmico,DIESEL,2.0,1.0,2.0,1.5,1.0,1.0,,,Manabí
+50,,Miraflores U16,MIRARMC16,Térmico,DIESEL,1.9,1.0,1.9,1.5,1.0,1.0,,,Manabí
+51,,Miraflores U18,MIRARMC18,Térmico,DIESEL,1.9,1.0,1.9,1.5,1.0,1.0,,,Manabí
+52,,Miraflores U22,MIRARMC22,Térmico,DIESEL,1.9,1.0,1.9,1.5,1.0,1.0,,,Manabí
+53,,Miraflores TG01,MIRATTG01,Térmico,DIESEL,19.0,1.0,19.0,15.0,1.0,6.0,720.0,,Manabí
+54,C.T. Propicia,Propicia U1,PROPTMC01,Térmico,RESIDUO,2.9,1.0,2.9,2.8,1.0,6.0,24.0,,
+55,,Propicia U2,PROPTMC02,Térmico,RESIDUO,2.8,1.0,2.8,2.6,1.0,6.0,24.0,,
+56,,Propicia U3,PROPTMC03,Térmico,RESIDUO,2.0,1.0,2.0,1.8,1.0,6.0,24.0,,
+57,C.T. Santa Rosa,Santa Rosa U1,SROSTTG01,Térmico,DIESEL,17.0,1.0,17.0,15.0,6.0,2.0,720.0,,Pichincha
+58,,Santa Rosa U2,SROSTTG02,Térmico,DIESEL,17.0,1.0,17.0,15.0,6.0,2.0,720.0,,Pichincha
+59,,Santa Rosa U3,SROSTTG03,Térmico,DIESEL,17.0,1.0,17.0,15.0,6.0,2.0,720.0,,Pichincha
+60,C.T. Trinitaria,Trinitaria TV1,TRINTVA01,Térmico,FOIL,133.0,1.0,133.0,65.0,45.0,171.0,0.0,10.0,Guayas
+61,C.T. Generoca,Generoca U1,GROCTMC01,Térmico,RESIDUO,4.2,1.0,4.2,3.5,1.0,2.0,500.0,,Guayas
+62,,Generoca U2,GROCTMC02,Térmico,RESIDUO,4.2,1.0,4.2,3.5,1.0,2.0,500.0,,Guayas
+63,,Generoca U3,GROCTMC03,Térmico,RESIDUO,4.6,1.0,4.6,3.5,1.0,2.0,500.0,,Guayas
+64,,Generoca U4,GROCTMC04,Térmico,RESIDUO,4.5,1.0,4.5,3.5,1.0,2.0,500.0,,Guayas
+65,,Generoca U5,GROCTMC05,Térmico,RESIDUO,4.2,1.0,4.2,3.5,1.0,2.0,500.0,,Guayas
+66,,Generoca U6,GROCTMC06,Térmico,RESIDUO,4.2,1.0,4.2,3.5,1.0,2.0,500.0,,Guayas
+67,,Generoca U7,GROCTMC07,Térmico,RESIDUO,4.2,1.0,4.2,3.5,1.0,2.0,500.0,,Guayas
+68,,Generoca U8,GROCTMC08,Térmico,RESIDUO,4.2,1.0,4.2,3.5,1.0,2.0,500.0,,Guayas
+69,C.T. Manta,Manta II,MAN2TMC01,Térmico,RESIDUO,17.34,1.0,17.34,11.4,4.0,6.0,999.0,,Manabí
+70,C.T. Santa Elena II,Santa Elena II U1,SEL2TMC01,Térmico,FOIL,76.6,1.0,76.6,23.12,6.0,18.0,999.0,,Santa Elena
+71,C.T. Quevedo,Quevedo II,QUE2TMC01,Térmico,RESIDUO,86.0,1.0,86.0,45.0,6.0,6.0,999.0,4.0,Manabí
+72,C.T. Termogas Machala I,6FA1,TGMATTG01,Térmico,GNAT,64.6,1.0,64.6,30.0,6.0,24.0,998.0,,El Oro
+73,,6FA2,TGMATTG02,Térmico,GNAT,64.6,1.0,64.6,30.0,6.0,24.0,998.0,,El Oro
+74,C.T. Termogas Machala II,TGM2 U1,TGM2TTG01,Térmico,GNAT,20.0,1.0,20.0,13.0,4.0,4.0,720.0,,El Oro
+75,,TGM2 U2,TGM2TTG02,Térmico,GNAT,20.0,1.0,20.0,13.0,4.0,4.0,720.0,,El Oro
+76,,TGM2 U3,TGM2TTG03,Térmico,GNAT,20.0,1.0,20.0,13.0,4.0,4.0,720.0,,El Oro
+77,,TGM2 U4,TGM2TTG04,Térmico,GNAT,20.0,1.0,20.0,13.0,4.0,4.0,720.0,,El Oro
+78,,TGM2 U5,TGM2TTG05,Térmico,GNAT,20.0,1.0,20.0,13.0,4.0,4.0,720.0,,El Oro
+79,,TGM2 U6,TGM2TTG06,Térmico,GNAT,20.0,1.0,20.0,13.0,6.0,6.0,720.0,,El Oro
+80,,TGMD2 U2,TGM2TDG02,Térmico,DIESEL,18.0,1.0,18.0,13.0,4.0,4.0,12.0,,El Oro
+81,,TGMD2 U3,TGM2TDG03,Térmico,DIESEL,18.0,1.0,18.0,13.0,4.0,4.0,12.0,,El Oro
+82,,TGMD2 U4,TGM2TDG04,Térmico,DIESEL,18.0,1.0,18.0,13.0,4.0,4.0,12.0,,El Oro
+83,,TGMD2 U5,TGM2TDG05,Térmico,DIESEL,18.0,1.0,18.0,13.0,4.0,4.0,12.0,,El Oro
+84,C.T. Jivino,Jivino 3 U1,JIV3TMC01,Térmico,RESIDUO,10.5,1.0,10.5,9.0,6.0,6.0,999.0,,Sucumbios
+85,,Jivino 3 U2,JIV3TMC02,Térmico,RESIDUO,10.5,1.0,10.5,9.0,6.0,6.0,999.0,,Sucumbios
+86,,Jivino 3 U3,JIV3TMC03,Térmico,RESIDUO,10.5,1.0,10.5,9.0,6.0,6.0,999.0,,Sucumbios
+87,,Jivino 3 U4,JIV3TMC04,Térmico,RESIDUO,10.5,1.0,10.5,9.0,6.0,6.0,999.0,,Sucumbios
+88,,Jivino 2 U1,JIV2TMC01,Térmico,DIESEL,5.0,1.0,5.0,4.0,6.0,6.0,999.0,,Sucumbios
+89,,Jivino 2 U2,JIV2TMC02,Térmico,DIESEL,5.0,1.0,5.0,4.0,6.0,6.0,999.0,,Sucumbios
+90,,Jivino 1 U1,JIV1TMC01,Térmico,DIESEL,1.8,1.0,1.8,1.6,6.0,2.0,999.0,,Sucumbios
+91,,Jivino 1 U2,JIV1TMC02,Térmico,DIESEL,1.8,1.0,1.8,1.6,6.0,2.0,999.0,,Sucumbios
+92,,Jivino 1 U3,JIV1TMC03,Térmico,DIESEL,1.8,1.0,1.8,1.6,6.0,2.0,999.0,,Sucumbios
+93,C.T. Jaramijo,Jaramijo,JARATMC01,Térmico,RESIDUO,134.28,1.0,134.28,28.64,6.0,6.0,999.0,,Manabí
+94,C.T. Santa Elena III,Santa Elena III U1,SEL3TMC01,Térmico,FOIL,13.3,1.0,13.3,8.4,12.0,12.0,999.0,,Santa Elena
+95,,Santa Elena III U2,SEL3TMC02,Térmico,FOIL,13.3,1.0,13.3,8.4,12.0,12.0,999.0,,Santa Elena
+96,,Santa Elena III U3,SEL3TMC03,Térmico,FOIL,13.3,1.0,13.3,8.4,12.0,12.0,999.0,,Santa Elena
+97,C.T. Payamino,Payamino,PAYATMC01,Térmico,DIESEL,1.8,1.0,1.8,1.6,6.0,2.0,999.0,,
+98,C.T. CELSO CASTELLANO,C. Castellano U1,CCASTMC01,Térmico,DIESEL,1.8,1.0,1.8,1.6,6.0,2.0,999.0,,
+99,,C. Castellano U2,CCASTMC02,Térmico,DIESEL,1.8,1.0,1.8,1.6,6.0,2.0,999.0,,
+100,,C. Castellano U3,CCASTMC03,Térmico,DIESEL,1.8,1.0,1.8,1.6,6.0,2.0,999.0,,
+101,,C. Castellano U4,CCASTMC04,Térmico,DIESEL,1.8,1.0,1.8,1.6,6.0,2.0,999.0,,
+102,C.T. DAYUMA,Dayuma U1,DAYUTMC01,Térmico,DIESEL,1.0,1.0,1.0,0.5,6.0,6.0,999.0,,
+103,,Dayuma U2,DAYUTMC02,Térmico,DIESEL,1.0,1.0,1.0,0.5,6.0,6.0,999.0,,
+104,Central Guangopolo II,Guangopolo II U1,GUA2TMC01,Térmico,RESIDUO,8.0,1.0,8.0,6.4,6.0,6.0,999.0,,Pichincha
+105,,Guangopolo II U2,GUA2TMC02,Térmico,RESIDUO,8.0,1.0,8.0,6.4,6.0,6.0,999.0,,Pichincha
+106,,Guangopolo II U3,GUA2TMC03,Térmico,RESIDUO,8.0,1.0,8.0,6.4,6.0,6.0,999.0,,Pichincha
+107,,Guangopolo II U4,GUA2TMC04,Térmico,RESIDUO,8.0,1.0,8.0,6.4,6.0,6.0,999.0,,Pichincha
+108,,Guangopolo II U5,GUA2TMC05,Térmico,RESIDUO,8.0,1.0,8.0,6.4,6.0,6.0,999.0,,Pichincha
+109,,Guangopolo II U6,GUA2TMC06,Térmico,RESIDUO,8.0,1.0,8.0,6.4,6.0,6.0,999.0,,Pichincha
+110,C.T. Pedernales,Pedernales U10,PEDETMC010,Térmico,DIESEL,2.0,1.0,2.0,1.5,1.0,1.0,,,Manabí
+111,,Pedernales U15,PEDETMC015,Térmico,DIESEL,2.0,1.0,2.0,1.5,1.0,1.0,,,Manabí
+112,KARPOWERSHIP,Emret Bay,KPOWTMC01,Térmico,RESIDUO,100.0,1.0,100.0,12.0,1.0,6.0,999.0,,Guayas
+113,ELECAUSTRO,Murat Bay,KPOMTMC01,Térmico,RESIDUO,100.0,1.0,100.0,12.0,1.0,6.0,999.0,,Guayas
+114,,Sultan Bay,KPOSMTMC01,Térmico,RESIDUO,100.0,1.0,100.0,14.0,1.0,12.0,999.0,,Guayas
+115,,DESCANSO II,DES2TMC01,Térmico,DIESEL,20.0,1.0,20.0,2.6,4.0,1.0,24.0,,
+116,,GAS VESUBIO,GASVTTG01,Térmico,GNAT,13.5,1.0,13.5,9.0,2.0,8.0,998.0,,
+117,,ESCLUSAS 2,ESCLTMC01,Térmico,RESIDUO,85.0,1.0,85.0,12.0,1.0,9.0,999.0,,Guayas
+118,,CHANDUY,CHANTMC01,Térmico,DIESEL,3.0,1.0,3.0,1.0,,1.0,999.0,,Santa Elena
+119,,PECHICHE,PECHTMC01,Térmico,DIESEL,12.0,1.0,12.0,1.0,,1.0,999.0,,Santa Elena
+120,,LIBERTAD,LIBRTMC01,Térmico,DIESEL,6.0,1.0,6.0,1.0,,1.0,999.0,,Santa Elena

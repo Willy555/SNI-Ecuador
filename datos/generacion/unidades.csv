@@ -1,0 +1,251 @@
+unidad,central,tecnologia,barra,kV,P_nominal_MW,P_maxima_MW,S_nominal_MVA,H_inercia_s,estado_P19,despacho_P03_MW,despacho_P12_MW,despacho_P19_MW
+G_HEMB_MAZA_U1,G_MAZA,Hidro embalse,Mazar_U1_13.8,13.8,85.0,85.0,100.0,3.1167,en servicio,84.9996,84.9996,84.9996
+G_HEMB_MAZA_U2,G_MAZA,Hidro embalse,Mazar_U2_13.8,13.8,85.0,85.0,100.0,3.1167,en servicio,84.9996,84.9996,84.9996
+G_HEMB_MISF_U1,G_MISF,Hidro embalse,MSF_U1_13.8,13.8,90.0,90.0,100.0,7.5,en servicio,10.0,89.99667,89.99667
+G_HEMB_MISF_U2,G_MISF,Hidro embalse,MSF_U2_13.8,13.8,90.0,90.0,100.0,7.5,en servicio,10.0,89.99667,89.99667
+G_HEMB_MISF_U3,G_MISF,Hidro embalse,MSF_U3_13.8,13.8,90.0,90.0,100.0,7.5,en servicio,0.0,89.99667,89.99667
+G_HEMB_PAUT_U1,G_PAUT,Hidro embalse,Paute_U1_13.8,13.8,105.45,105.45,111.0,3.604,en servicio,72.96161,96.1366,105.0
+G_HEMB_PAUT_U10,G_PAUT,Hidro embalse,Paute_U10_13.8,13.8,115.02,115.02,127.8,3.133,en servicio,59.41651,104.3855,114.5798
+G_HEMB_PAUT_U2,G_PAUT,Hidro embalse,Paute_U2_13.8,13.8,105.45,105.45,111.0,3.604,en servicio,72.96161,96.1366,105.0
+G_HEMB_PAUT_U3,G_PAUT,Hidro embalse,Paute_U3_13.8,13.8,105.45,105.45,111.0,3.604,en servicio,72.96161,96.1366,105.0
+G_HEMB_PAUT_U4,G_PAUT,Hidro embalse,Paute_U4_13.8,13.8,105.45,105.45,111.0,3.604,en servicio,0.0,96.1366,105.0
+G_HEMB_PAUT_U5,G_PAUT,Hidro embalse,Paute_U5_13.8,13.8,105.45,105.45,111.0,3.604,fuera de servicio,0.0,0.0,0.0
+G_HEMB_PAUT_U6,G_PAUT,Hidro embalse,Paute_U6_13.8,13.8,115.02,115.02,127.8,3.133,en servicio,59.41651,104.3855,114.5798
+G_HEMB_PAUT_U7,G_PAUT,Hidro embalse,Paute_U7_13.8,13.8,115.02,115.02,127.8,3.133,en servicio,59.41651,104.3855,114.5798
+G_HEMB_PAUT_U8,G_PAUT,Hidro embalse,Paute_U8_13.8,13.8,115.02,115.02,127.8,3.133,en servicio,59.41651,104.3855,114.5798
+G_HEMB_PAUT_U9,G_PAUT,Hidro embalse,Paute_U9_13.8,13.8,115.02,115.02,127.8,3.133,en servicio,59.41651,104.3855,114.5798
+G_HEMB_SOPL_U1,G_SOPL,Hidro embalse,Sopladora_U1_13.8,13.8,162.0,162.0,180.0,4.14,en servicio,162.0,162.0,162.0
+G_HEMB_SOPL_U2,G_SOPL,Hidro embalse,Sopladora_U2_13.8,13.8,162.0,162.0,180.0,4.14,en servicio,162.0,162.0,162.0
+G_HEMB_SOPL_U3,G_SOPL,Hidro embalse,Sopladora_U3_13.8,13.8,162.0,162.0,180.0,4.14,fuera de servicio,0.0,0.0,0.0
+G_HPAS_ABAN_U1,G_ABAN,Hidro pasada,Abanico_Grupo1_4.16,4.16,7.690005,7.690005,8.54445,0.886,en servicio,7.2,7.2,7.2
+G_HPAS_ABAN_U2,G_ABAN,Hidro pasada,Abanico_Grupo1_4.16,4.16,7.690005,7.690005,8.54445,0.886,en servicio,7.2,7.2,7.2
+G_HPAS_ABAN_U3,G_ABAN,Hidro pasada,Abanico_Grupo2_4.16,4.16,7.690005,7.690005,8.54445,0.886,en servicio,7.2,7.2,7.2
+G_HPAS_ABAN_U4,G_ABAN,Hidro pasada,Abanico_Grupo2_4.16,4.16,7.690005,7.690005,8.54445,0.886,en servicio,7.2,7.2,7.2
+G_HPAS_ABAN_U5,G_ABAN,Hidro pasada,Abanico_Grupo2_4.16,4.16,7.690005,7.690005,8.54445,0.886,en servicio,7.2,7.2,7.2
+G_HPAS_ABAN_U6,G_ABAN,Hidro pasada,Abanico_Grupo3_4.16,4.16,7.84,7.84,9.8,,en servicio,6.5,6.5,6.5
+G_HPAS_ABAN_U7,G_ABAN,Hidro pasada,Abanico_Grupo3_4.16,4.16,7.84,7.84,9.8,,en servicio,6.5,6.5,6.5
+G_HPAS_ALAZ_U1,G_ALAZ,Hidro pasada,Alazan_6.6,6.6,3.006,3.006,3.34,4.5,en servicio,2.9999,2.9999,2.9999
+G_HPAS_CHTB_U1_U2,G_CHTB,Hidro pasada,Nueva_Babahoyo_69,69.0,8.0001,4.00005,8.889,0.72,en servicio,7.99995,7.99995,7.99995
+G_HPAS_CMOR_U1_U2,G_CMOR,Hidro pasada,Yanacocha_69,69.0,1.2,0.6,1.5,1.27,en servicio,1.2,1.2,1.2
+G_HPAS_CMOR_U3,G_CMOR,Hidro pasada,Yanacocha_69,69.0,1.2,1.2,1.5,4.0,fuera de servicio,0.0,0.0,0.0
+G_HPAS_DELS_U1,G_DELS,Hidro pasada,Delsitanisagua_U1_13.8,13.8,60.003,60.0,66.67,3.6,en servicio,49.25922,46.48136,43.44904
+G_HPAS_DELS_U2,G_DELS,Hidro pasada,Delsitanisagua_U2_13.8,13.8,60.003,60.0,66.67,3.6,en servicio,49.25922,46.48136,43.44904
+G_HPAS_DELS_U3,G_DELS,Hidro pasada,Delsitanisagua_U3_13.8,13.8,60.003,60.0,66.67,3.6,fuera de servicio,0.0,0.0,0.0
+G_HPAS_HUAY_U1,G_HUAY,Hidro pasada,Huayquichuma_13.8,13.8,3.25008,3.25008,3.6112,,en servicio,3.231,3.231,3.231
+G_HPAS_HUAY_U2,G_HUAY,Hidro pasada,Huayquichuma_13.8,13.8,3.25008,3.25008,3.6112,,en servicio,3.231,3.231,3.231
+G_HPAS_ISIM_U1_U2,G_ISIM,Hidro pasada,Isimanchi_4.16,4.16,0.85,0.85,1.0625,1.27,fuera de servicio,0.0,0.0,0.0
+G_HPAS_ISIM_U3,G_ISIM,Hidro pasada,Isimanchi_4.16,4.16,0.55,0.55,0.6875,1.27,fuera de servicio,0.0,0.0,0.0
+G_HPAS_NORM_U1,G_NORM,Hidro pasada,Central_Normandia_13.8,13.8,9.920718,9.920718,11.097,1.36,en servicio,7.15,7.15,7.15
+G_HPAS_NORM_U2,G_NORM,Hidro pasada,Central_Normandia_13.8,13.8,9.920718,9.920718,11.097,1.36,en servicio,7.15,7.15,7.15
+G_HPAS_NORM_U3,G_NORM,Hidro pasada,Central_Normandia_13.8,13.8,9.920718,9.920718,11.097,1.36,en servicio,7.15,7.15,7.15
+G_HPAS_NORM_U4,G_NORM,Hidro pasada,Central_Normandia_13.8,13.8,9.920718,9.920718,11.097,1.36,fuera de servicio,0.0,0.0,0.0
+G_HPAS_NORM_U5,G_NORM,Hidro pasada,Central_Normandia_13.8,13.8,9.920718,9.920718,11.097,1.36,fuera de servicio,0.0,0.0,0.0
+G_HPAS_OCAN_U1,G_OCAN,Hidro pasada,Ocana_U1_13.8,13.8,13.05,13.05,14.5,,en servicio,13.0,13.0,13.0
+G_HPAS_OCAN_U2,G_OCAN,Hidro pasada,Ocana_U2_13.8,13.8,13.05,13.05,14.5,,en servicio,13.0,13.0,13.0
+G_HPAS_SABA_U1,G_SABA,Hidro pasada,Sabanilla_13.8,13.8,15.0003,15.0003,16.667,1.84,en servicio,10.0,10.0,10.0
+G_HPAS_SABA_U2,G_SABA,Hidro pasada,Sabanilla_13.8,13.8,15.0003,15.0003,16.667,1.84,en servicio,10.0,10.0,10.0
+G_HPAS_SAUC_U1,G_SAUC,Hidro pasada,Saucay_B1_4.16,4.16,4.0,4.0,5.0,4.0,en servicio,4.0,3.333333,3.333333
+G_HPAS_SAUC_U2,G_SAUC,Hidro pasada,Saucay_B1_4.16,4.16,4.0,4.0,5.0,4.0,en servicio,4.0,3.333333,3.333333
+G_HPAS_SAUC_U3,G_SAUC,Hidro pasada,Saucay_B2_4.16,4.16,8.0,8.0,10.0,4.0,en servicio,0.0,4.0,4.0
+G_HPAS_SAUC_U4,G_SAUC,Hidro pasada,Saucay_B3_4.16,4.16,8.0,8.0,10.0,4.0,fuera de servicio,0.0,0.0,0.0
+G_HPAS_SAYM_U5,G_SAYM,Hidro pasada,Saymirin_B3_2.4,2.4,4.0,4.0,5.0,4.0,en servicio,2.4,2.4,2.4
+G_HPAS_SAYM_U6,G_SAYM,Hidro pasada,Saymirin_B3_2.4,2.4,4.0,4.0,5.0,4.0,en servicio,2.4,2.4,2.4
+G_HPAS_SAYM_U7,G_SAYM,Hidro pasada,Saymirin_B4_6.3,6.3,3.753,3.753,4.17,4.5,fuera de servicio,0.0,0.0,0.0
+G_HPAS_SAYM_U8,G_SAYM,Hidro pasada,Saymirin_B4_6.3,6.3,3.753,3.753,4.17,4.5,fuera de servicio,0.0,0.0,0.0
+G_HPAS_SBAR_U1,G_SBAR,Hidro pasada,Central_San_Bartolo_13.8,13.8,17.1,17.56216,19.0,1.84,en servicio,12.0,12.0,12.0
+G_HPAS_SBAR_U2,G_SBAR,Hidro pasada,Central_San_Bartolo_13.8,13.8,17.1,17.56216,19.0,1.84,en servicio,12.0,12.0,12.0
+G_HPAS_SBAR_U3,G_SBAR,Hidro pasada,Central_San_Bartolo_13.8,13.8,17.1,17.1,19.0,1.84,en servicio,12.0,12.0,12.0
+G_HPAS_SIBI_U1_U2,G_SIBI,Hidro pasada,Nueva_Babahoyo_69,69.0,7.500401,7.500401,8.824,1.275,fuera de servicio,0.0,0.0,0.0
+G_TMCI_CATA_U1_U2,G_CATA,Termica MCI,Catamayo_69,69.0,1.008,1.008,1.12,3.6,en servicio,1.0,1.0,1.0
+G_TMCI_CATA_U4_U5,G_CATA,Termica MCI,Catamayo_69,69.0,1.008,1.008,1.12,3.6,fuera de servicio,0.0,0.0,0.0
+G_TMCI_CATA_U6_U7,G_CATA,Termica MCI,Catamayo_69,69.0,2.30004,2.30004,2.5556,2.8125,en servicio,2.3,2.3,2.3
+G_TMCI_CATA_U8_U10,G_CATA,Termica MCI,Catamayo_69,69.0,2.300004,2.300004,2.55556,2.8125,fuera de servicio,0.0,0.0,0.0
+G_TMCI_DESC_U13,G_DESC,Termica MCI,Descanso_4.16,4.16,1.5,1.5,1.875,,fuera de servicio,0.0,0.0,0.0
+G_TMCI_DESC_U1_7,G_DESC,Termica MCI,Descanso_4.16,4.16,11.2,1.6,14.0,,en servicio,0.0,0.0,10.5
+G_TMCI_DESC_U8_12,G_DESC,Termica MCI,Descanso_4.16,4.16,5.58,1.86,6.975,,en servicio,0.0,0.0,4.5
+G_TMCI_MACA_U1,G_MACA,Termica MCI,Central_Macas_0.48,0.48,1.512,1.512,1.89,3.2,fuera de servicio,0.0,0.0,0.0
+G_TMCI_MACA_U2,G_MACA,Termica MCI,Central_Macas_0.48,0.48,1.512,1.512,1.89,3.2,fuera de servicio,0.0,0.0,0.0
+G_TMCI_PICH_U1_U2,G_PICH,Termica MCI,Monay(SE03)_22,22.0,3.38004,1.681854,4.122,0.1391,en servicio,1.36,1.36,1.36
+G_TTGA_GASV_U1,G_GASV,Termica turbogas,Gasvesubio_13.8,13.8,13.6,13.6,17.0,,en servicio,9.0,9.0,9.0
+G_TTGA_MAC1_U1,G_MAC1,Termica turbogas,TGM_I_U1_13.8,13.8,65.807,65.807,77.42,1.86,en servicio,40.0,40.0,40.0
+G_TTGA_MAC1_U2,G_MAC1,Termica turbogas,TGM_I_U2_13.8,13.8,65.807,65.807,77.42,1.86,fuera de servicio,0.0,0.0,0.0
+G_TTGA_MAC2_TM1,G_MAC2,Termica turbogas,TGM_II_Grupo1_13.8,13.8,20.009,20.009,23.54,0.75,en servicio,14.3,14.3,14.3
+G_TTGA_MAC2_TM2,G_MAC2,Termica turbogas,TGM_II_Grupo1_13.8,13.8,20.009,20.009,23.54,0.75,en servicio,18.0,18.0,18.0
+G_TTGA_MAC2_TM3,G_MAC2,Termica turbogas,TGM_II_Grupo1_13.8,13.8,20.009,20.009,23.54,0.75,fuera de servicio,0.0,0.0,0.0
+G_TTGA_MAC2_TM4,G_MAC2,Termica turbogas,TGM_II_Grupo2_13.8,13.8,20.009,20.009,23.54,0.75,en servicio,18.0,18.0,18.0
+G_TTGA_MAC2_TM5,G_MAC2,Termica turbogas,TGM_II_Grupo2_13.8,13.8,20.009,20.009,23.54,0.75,fuera de servicio,0.0,0.0,0.0
+G_TTVA_AGAZ_U2,G_AGAZ,Termica turbovapor,Agroazucar_5.5,5.5,2.75,2.75,3.4375,,fuera de servicio,0.0,0.0,0.0
+G_TTVA_AGAZ_U3,G_AGAZ,Termica turbovapor,Agroazucar_13.8,13.8,12.504,12.504,15.63,,fuera de servicio,0.0,0.0,0.0
+G_TTVA_AGAZ_U4,G_AGAZ,Termica turbovapor,Agroazucar_13.8,13.8,16.8,16.8,21.0,,fuera de servicio,0.0,0.0,0.0
+G_TTVA_AGAZ_U5,G_AGAZ,Termica turbovapor,Agroazucar_13.8,13.8,14.0,14.0,17.5,,fuera de servicio,0.0,0.0,0.0
+G_TTVA_ECOE_U1,G_ECOE,Termica turbovapor,Milagro_69,69.0,20.00035,20.00035,21.053,4.75,fuera de servicio,0.0,0.0,0.0
+G_TTVA_ISCA_U1,G_ISCA,Termica turbovapor,Milagro_69,69.0,40.0,40.0,50.0,1.8824,fuera de servicio,0.0,0.0,0.0
+G_TMCI_CHAN_U1,G_CHAN,Termica MCI,Santa_Elena_69,69.0,3.0,3.0,3.75,,en servicio,3.0,3.0,3.0
+G_TMCI_GROC_U1_U8,G_GROC,Termica MCI,Generoca_U1_U8_13.8,13.8,28.2,4.7,35.25,4.0,en servicio,25.5,25.5,25.5
+G_TMCI_KPSE_U1,G_KPSE,Termica MCI,KPSE_Grupo1_13.8,13.8,17.1584,17.1584,21.448,,en servicio,16.66667,16.66667,16.66667
+G_TMCI_KPSE_U2,G_KPSE,Termica MCI,KPSE_Grupo1_13.8,13.8,17.1584,17.1584,21.448,,en servicio,16.66667,16.66667,16.66667
+G_TMCI_KPSE_U3,G_KPSE,Termica MCI,KPSE_Grupo1_13.8,13.8,17.1584,17.1584,21.448,,en servicio,16.66667,16.66667,16.66667
+G_TMCI_KPSE_U4,G_KPSE,Termica MCI,KPSE_Grupo2_13.8,13.8,17.1584,17.1584,21.448,,en servicio,16.66667,16.66667,16.66667
+G_TMCI_KPSE_U5,G_KPSE,Termica MCI,KPSE_Grupo2_13.8,13.8,17.1584,17.1584,21.448,,en servicio,16.66667,16.66667,16.66667
+G_TMCI_KPSE_U6,G_KPSE,Termica MCI,KPSE_Grupo2_13.8,13.8,17.1584,17.1584,21.448,,en servicio,16.66667,16.66667,16.66667
+G_TMCI_KPSM_U1_U7,G_KPSM,Termica MCI,KPSM_Grupo1_13.8,13.8,51.0825,7.2975,61.25,,en servicio,49.58334,49.58334,49.58334
+G_TMCI_KPSM_U8_U14,G_KPSM,Termica MCI,KPSM_Grupo2_13.8,13.8,36.4875,7.2975,43.75,,en servicio,35.41667,35.41667,35.41667
+G_TMCI_KPSS_U1,G_KPSS,Termica MCI,KPSS_Barra1_13.8,13.8,18.522,18.522,18.9,,en servicio,17.28,17.28,17.28
+G_TMCI_KPSS_U2,G_KPSS,Termica MCI,KPSS_Barra1_13.8,13.8,18.522,18.522,18.9,,en servicio,17.28,17.28,17.28
+G_TMCI_KPSS_U3,G_KPSS,Termica MCI,KPSS_Barra1_13.8,13.8,18.522,18.522,18.9,,en servicio,17.28,17.28,17.28
+G_TMCI_KPSS_U4,G_KPSS,Termica MCI,KPSS_Barra1_13.8,13.8,18.522,18.522,18.9,,en servicio,17.28,17.28,17.28
+G_TMCI_KPSS_U5,G_KPSS,Termica MCI,KPSS_Barra3_13.8,13.8,18.522,18.522,18.9,,en servicio,17.28,17.28,17.28
+G_TMCI_KPSS_U6,G_KPSS,Termica MCI,KPSS_Barra3_13.8,13.8,18.522,18.522,18.9,,fuera de servicio,0.0,0.0,0.0
+G_TMCI_KPSS_U7,G_KPSS,Termica MCI,KPSS_Barra3_13.8,13.8,18.522,18.522,18.9,,fuera de servicio,0.0,0.0,0.0
+G_TMCI_LIBE_U1,G_LIBE,Termica MCI,Santa_Elena_69,69.0,6.0,6.0,7.5,,en servicio,6.0,6.0,6.0
+G_TMCI_PECH_U1,G_PECH,Termica MCI,Santa_Elena_69,69.0,12.0,12.0,15.0,,en servicio,12.0,12.0,12.0
+G_TMCI_SEL2_U1_U48,G_SEL2,Termica MCI,Santa_Elena_II_34.5,34.5,61.2576,1.7016,76.572,,en servicio,60.69,60.69,60.69
+G_TMCI_SEL2_U49_53,G_SEL2,Termica MCI,Santa_Elena_69,69.0,8.508001,1.7016,10.635,,en servicio,7.22,7.22,7.22
+G_TMCI_SEL3_U1,G_SEL3,Termica MCI,Santa_Elena_III_13.8,13.8,11.9,11.9,14.875,0.954,en servicio,11.9,11.9,11.9
+G_TMCI_SEL3_U2,G_SEL3,Termica MCI,Santa_Elena_III_13.8,13.8,11.9,11.9,14.875,0.954,en servicio,11.3,11.3,11.3
+G_TMCI_SEL3_U3,G_SEL3,Termica MCI,Santa_Elena_III_13.8,13.8,11.9,11.9,14.875,0.954,en servicio,11.3,11.3,11.3
+G_TTGA_EGAR_TG5,G_EGAR,Termica turbogas,Enrique_Garcia_TG5_13.8,13.8,95.70599,95.70599,106.34,2.25,en servicio,40.0,40.0,40.0
+G_TTGA_EQUI_U1,G_EQUI,Termica turbogas,Electroquil_U1_13.8,13.8,48.8002,48.8002,57.412,2.0,fuera de servicio,0.0,0.0,0.0
+G_TTGA_EQUI_U2,G_EQUI,Termica turbogas,Electroquil_U2_13.8,13.8,52.81904,52.81904,57.412,2.0444,fuera de servicio,0.0,0.0,0.0
+G_TTGA_EQUI_U3,G_EQUI,Termica turbogas,Electroquil_U3_13.8,13.8,48.8002,48.8002,57.412,2.0,fuera de servicio,0.0,0.0,0.0
+G_TTGA_EQUI_U4,G_EQUI,Termica turbogas,Electroquil_U4_13.8,13.8,51.6708,51.6708,57.412,2.0,fuera de servicio,0.0,0.0,0.0
+G_TTVA_TRIN_U1,G_TRIN,Termica turbovapor,Trinitaria_U1_13.8,13.8,133.9005,133.9005,157.53,1.29,en servicio,80.0,80.0,80.0
+G_HPAS_CHAL_U1,G_CHAL,Hidro pasada,Booster1_138,138.0,4.05,4.05,4.5,0.72,en servicio,3.8,3.8,3.8
+G_HPAS_CHAL_U2,G_CHAL,Hidro pasada,Booster1_138,138.0,4.05,4.05,4.5,0.72,fuera de servicio,0.0,0.0,0.0
+G_HPAS_CHIL_U1_U2,G_CHIL,Hidro pasada,Los_Chillos(90)_2.3,2.3,0.89,0.89,1.1125,3.5556,fuera de servicio,0.0,0.0,0.0
+G_HPAS_CUMB_U1_U4,G_CUMB,Hidro pasada,Cumbaya_4.16,4.16,20.016,10.008,22.24,1.27,en servicio,20.0,20.0,20.0
+G_HPAS_ECAR_U1,G_ECAR,Hidro pasada,El_Carmen_6.6,6.6,8.3,8.3,10.375,2.9135,en servicio,6.7,6.7,6.7
+G_HPAS_GUAN_U1_U5,G_GUAN_B09,Hidro pasada,Guangopolo_Hidro(SE84)_6.3,6.3,2.0,2.0,2.5,2.1689,fuera de servicio,0.0,0.0,0.0
+G_HPAS_GUAN_U6,G_GUAN_B09,Hidro pasada,Guangopolo_Hidro(SE84)_6.3,6.3,11.007,11.007,12.23,2.44,en servicio,9.0,9.0,9.0
+G_HPAS_HVIC_U1_U2,G_HVIC,Hidro pasada,HidroVictoria_6.6,6.6,5.015,5.015,5.9,4.25,en servicio,5.0,5.0,5.0
+G_HPAS_LCAL_U1,G_LCAL,Hidro pasada,La_Calera(SE43)_6.3,6.3,0.5,0.5,0.625,1.27,en servicio,0.3,0.3,0.3
+G_HPAS_LCAL_U2,G_LCAL,Hidro pasada,La_Calera(SE43)_6.3,6.3,0.5,0.5,0.625,1.27,en servicio,0.3,0.3,0.3
+G_HPAS_LCAL_U3,G_LCAL,Hidro pasada,La_Calera(SE43)_6.3,6.3,1.0,1.0,1.25,2.55,fuera de servicio,0.0,0.0,0.0
+G_HPAS_LORE_U1,G_LORE,Hidro pasada,HCJB_Papallacta(SE54)_4.16,4.16,2.1,2.1,2.625,3.5556,en servicio,1.8,1.8,1.8
+G_HPAS_NAYO_U1_U2,G_NAYO,Hidro pasada,Nayon_6.9,6.9,28.8,14.4,32.0,3.38,en servicio,16.0,16.0,16.0
+G_HPAS_PAPA_U1,G_PAPA,Hidro pasada,HCJB_Papallacta(SE54)_4.16,4.16,1.95,1.95,2.4375,3.5556,en servicio,1.85,1.83,1.86
+G_HPAS_PAPA_U2,G_PAPA,Hidro pasada,HCJB_Papallacta(SE54)_4.16,4.16,4.25,4.25,5.0,4.25,fuera de servicio,0.0,0.0,0.0
+G_HPAS_PASO_U1_U2,G_PASO,Hidro pasada,Pasochoa(SE88)_4.16,4.16,4.5,2.25,5.625,3.5556,en servicio,3.5,3.5,3.5
+G_HPAS_RECU_U1,G_RECU,Hidro pasada,Recuperadora_6.6,6.6,14.5008,14.5008,15.264,1.27,en servicio,14.1,14.1,14.1
+G_TMCI_GHER_U1_U6,G_GHER,Termica MCI,Gualberto_Hernandez_13.8,13.8,26.9,5.38,33.625,5.14,en servicio,26.0,26.0,26.0
+G_TMCI_GUA2_U1,G_GUA2_B08,Termica MCI,GuangopoloII_13.8,13.8,8.0,8.0,10.0,5.14,en servicio,8.0,8.0,8.0
+G_TMCI_GUA2_U2,G_GUA2_B08,Termica MCI,GuangopoloII_13.8,13.8,8.0,8.0,10.0,5.14,en servicio,8.0,8.0,8.0
+G_TMCI_GUA2_U3,G_GUA2_B08,Termica MCI,GuangopoloII_13.8,13.8,8.0,8.0,10.0,5.14,en servicio,8.0,8.0,8.0
+G_TMCI_GUA2_U4,G_GUA2_B09,Termica MCI,GuangopoloII_13.8__2,13.8,8.0,8.0,10.0,5.14,en servicio,8.0,8.0,8.0
+G_TMCI_GUA2_U5,G_GUA2_B09,Termica MCI,GuangopoloII_13.8__2,13.8,8.0,8.0,10.0,5.14,fuera de servicio,0.0,0.0,0.0
+G_TMCI_GUA2_U6,G_GUA2_B09,Termica MCI,GuangopoloII_13.8__2,13.8,8.0,8.0,10.0,5.14,en servicio,8.0,8.0,8.0
+G_TMCI_GUAN_U1_U6,G_GUAN_B08,Termica MCI,Guangopolo_6.6,6.6,18.0,6.0,22.5,5.14,en servicio,15.2,15.2,15.2
+G_TMCI_GUAN_U7,G_GUAN_B08,Termica MCI,Guangopolo_6.6,6.6,1.51,1.51,1.8875,3.2,fuera de servicio,0.0,0.0,0.0
+G_T_GGRE_U1_U7,G_GGRE,Otra,GasGreen_0.48,0.48,5.712,1.1424,7.14,,en servicio,5.6,5.6,5.6
+G_TTGA_ASAN_TG1,G_ASAN,Termica turbogas,Anibal_Santos_TG1_13.8,13.8,21.20325,21.20325,24.945,1.43,fuera de servicio,0.0,0.0,0.0
+G_TTGA_ASAN_TG2,G_ASAN,Termica turbogas,Anibal_Santos_TG2_13.8,13.8,21.6002,21.6002,25.412,1.43,fuera de servicio,0.0,0.0,0.0
+G_TTGA_ASAN_TG3,G_ASAN,Termica turbogas,Anibal_Santos_TG3_13.8,13.8,21.72005,21.72005,25.553,7.57,en servicio,0.0,18.0,18.0
+G_TTGA_ASAN_TG5,G_ASAN,Termica turbogas,Anibal_Santos_TG5_13.8,13.8,20.0005,20.0005,23.53,7.54,en servicio,13.0,13.0,13.0
+G_TTGA_ASAN_TG6,G_ASAN,Termica turbogas,Anibal_Santos_TG6_13.8,13.8,18.003,18.003,21.18,7.39,fuera de servicio,0.0,0.0,0.0
+G_TTGA_ATIN_AT1,G_ATIN,Termica turbogas,Alvaro_Tinajero_AT1_13.8,13.8,45.0,38.75,50.0,1.7895,fuera de servicio,0.0,0.0,0.0
+G_TTGA_ATIN_AT2,G_ATIN,Termica turbogas,Alvaro_Tinajero_AT2_13.8,13.8,26.0015,28.0,30.59,2.0,en servicio,22.30521,26.0,26.0
+G_TTGA_GZEV_TG4,G_GZEV,Termica turbogas,Gonzalo_Zevallos_TG4_13.8,13.8,22.00225,22.00225,25.885,1.6875,fuera de servicio,0.0,0.0,0.0
+G_TTVA_ASAN_TV1,G_ASAN,Termica turbogas,Anibal_Santos_TV1_13.8,13.8,31.70215,31.70215,35.03,3.3006,fuera de servicio,0.0,0.0,0.0
+G_TTVA_GZEV_TV2,G_GZEV,Termica turbogas,Gonzalo_Zevallos_TV2_13.8,13.8,69.802,70.00002,82.12,5.967,en servicio,70.0,70.0,70.0
+G_TTVA_GZEV_TV3,G_GZEV,Termica turbogas,Gonzalo_Zevallos_TV3_13.8,13.8,70.006,70.0,82.36,5.967,fuera de servicio,0.0,0.0,0.0
+G_HEMB_PUCA_U1,G_PUCA,Hidro embalse,Pucara_U1_13.8,13.8,36.499,36.499,38.42,2.91,en servicio,0.0,10.0,33.0
+G_HEMB_PUCA_U2,G_PUCA,Hidro embalse,Pucara_U2_13.8,13.8,36.499,36.499,38.42,2.91,en servicio,0.0,0.0,33.0
+G_HPAS_AGOY_U1,G_AGOY,Hidro pasada,Agoyan_U1_13.8,13.8,76.5,77.49243,85.0,3.2691,en servicio,38.0117,44.92292,60.0
+G_HPAS_AGOY_U2,G_AGOY,Hidro pasada,Agoyan_U2_13.8,13.8,76.5,77.49243,85.0,3.2691,en servicio,0.0,44.92292,60.0
+G_HPAS_ALAO_U1_U4,G_ALAO,Hidro pasada,Riobamba_69,69.0,5.32,2.66,6.65,2.1474,en servicio,4.43,4.42,4.43
+G_HPAS_ALLU_U1,G_ALLU,Hidro pasada,Alluriquin_U1_13.8,13.8,68.0,68.0,80.0,,en servicio,50.0,50.0,65.04333
+G_HPAS_ALLU_U2,G_ALLU,Hidro pasada,Alluriquin_U2_13.8,13.8,68.0,68.0,80.0,,en servicio,50.0,50.0,65.04333
+G_HPAS_ALLU_U3,G_ALLU,Hidro pasada,Alluriquin_U3_13.8,13.8,68.0,68.0,80.0,,en servicio,50.0,50.0,65.04333
+G_HPAS_AMBI_U1,G_AMBI,Hidro pasada,Ibarra_69,69.0,4.0035,4.0035,4.71,4.25,en servicio,2.0,2.0,2.0
+G_HPAS_AMBI_U2,G_AMBI,Hidro pasada,Ibarra_69,69.0,4.0035,4.0035,4.71,4.25,en servicio,2.0,2.0,2.0
+G_HPAS_CCS_U1,G_CCS,Hidro pasada,Coca_Codo_U1_13.8,13.8,187.575,190.625,205.0,3.972,en servicio,52.17709,84.53381,101.5482
+G_HPAS_CCS_U2,G_CCS,Hidro pasada,Coca_Codo_U2_13.8,13.8,187.575,190.625,205.0,3.972,en servicio,52.17709,84.53381,101.5482
+G_HPAS_CCS_U3,G_CCS,Hidro pasada,Coca_Codo_U3_13.8,13.8,187.575,190.625,205.0,3.972,en servicio,52.17709,84.53381,101.5482
+G_HPAS_CCS_U4,G_CCS,Hidro pasada,Coca_Codo_U4_13.8,13.8,187.575,190.625,205.0,3.972,en servicio,52.17709,84.53381,101.5482
+G_HPAS_CCS_U5,G_CCS,Hidro pasada,Coca_Codo_U5_13.8,13.8,187.575,190.625,205.0,3.972,en servicio,52.17709,84.53381,101.5482
+G_HPAS_CCS_U6,G_CCS,Hidro pasada,Coca_Codo_U6_13.8,13.8,187.575,190.625,205.0,3.972,en servicio,52.17709,84.53381,101.5482
+G_HPAS_CCS_U7,G_CCS,Hidro pasada,Coca_Codo_U7_13.8,13.8,187.575,190.625,205.0,3.972,en servicio,52.17709,84.53381,101.5482
+G_HPAS_CCS_U8,G_CCS,Hidro pasada,Coca_Codo_U8_13.8,13.8,187.575,190.625,205.0,3.972,en servicio,52.17709,84.53381,101.5482
+G_HPAS_DUE_U1,G_DUE,Hidro pasada,Due_13.8,13.8,24.85008,24.85008,27.6112,1.58,en servicio,24.85,24.85,24.85
+G_HPAS_DUE_U2,G_DUE,Hidro pasada,Due_13.8,13.8,24.85008,24.85008,27.6112,1.58,en servicio,24.85,24.85,24.85
+G_HPAS_DUE_U3,G_DUE,Hidro pasada,Due_13.8,13.8,14.59008,14.59008,16.2112,1.58,en servicio,14.59,14.59,14.59
+G_HPAS_ILL1_U1_U2,G_ILL1,Hidro pasada,Mulalo_69,69.0,1.2,0.6,1.5,1.27,en servicio,0.9,0.9,0.9
+G_HPAS_ILL1_U3_U4,G_ILL1,Hidro pasada,Mulalo_69,69.0,1.4003,1.4003,1.474,2.55,fuera de servicio,0.0,0.0,0.0
+G_HPAS_ILL2_U1_U2,G_ILL2,Hidro pasada,Mulalo_69,69.0,2.5,2.5,3.125,2.1474,en servicio,0.8,0.8,0.8
+G_HPAS_LPLA_U1_U3,G_LPLA,Hidro pasada,Tulcan_69,69.0,0.41,0.41,0.5125,1.27,fuera de servicio,0.0,0.0,0.0
+G_HPAS_MCT_U1,G_MCT,Hidro pasada,Sarapullo_13.8,13.8,1.5536,1.5536,1.942,,en servicio,1.4,1.4,1.4
+G_HPAS_PENI_U1_U3,G_PENI,Hidro pasada,Ambato_69,69.0,0.5,0.5,0.625,1.27,en servicio,0.0,0.5,0.5
+G_HPAS_PENI_U4,G_PENI,Hidro pasada,Ambato_69,69.0,1.5,1.5,1.875,4.0,fuera de servicio,0.0,0.0,0.0
+G_HPAS_PERL_U1,G_PERL,Hidro pasada,San_Antonio_23,23.0,2.78001,2.78001,3.0889,1.0,en servicio,2.1,2.1,2.1
+G_HPAS_RBLA_U1,G_RBLA,Hidro pasada,Riobamba_69,69.0,2.9502,2.9502,3.278,2.1474,en servicio,0.9,0.9,0.9
+G_HPAS_RCHI_U1_U2,G_RCHI,Hidro pasada,Riobamba_69,69.0,0.9,0.9,1.125,2.1689,fuera de servicio,0.0,0.0,0.0
+G_HPAS_RVCH_U1,G_RVCH,Hidro pasada,Rio_Verde_Chico_6.9,6.9,5.0004,5.0004,5.556,0.99,en servicio,4.9999,4.9999,4.9999
+G_HPAS_RVCH_U2,G_RVCH,Hidro pasada,Rio_Verde_Chico_6.9,6.9,5.0004,5.0004,5.556,0.99,en servicio,4.9999,4.9999,4.9999
+G_HPAS_SAR_U1,G_SAR,Hidro pasada,Sarapullo_13.8,13.8,15.895,15.895,18.7,7.13,en servicio,13.0,13.0,13.0
+G_HPAS_SAR_U2,G_SAR,Hidro pasada,Sarapullo_13.8,13.8,15.895,15.895,18.7,7.13,en servicio,13.0,13.0,13.0
+G_HPAS_SAR_U3,G_SAR,Hidro pasada,Sarapullo_13.8,13.8,15.895,15.895,18.7,7.13,en servicio,13.0,13.0,13.0
+G_HPAS_SFRA_U1,G_SFRA,Hidro pasada,San_Francisco_U1_13.8,13.8,112.0001,112.0001,124.4445,3.621,en servicio,55.0,65.0,85.0
+G_HPAS_SFRA_U2,G_SFRA,Hidro pasada,San_Francisco_U2_13.8,13.8,112.0001,112.0001,124.4445,3.621,en servicio,0.0,65.0,85.0
+G_HPAS_SIGC_U1,G_SIGC,Hidro pasada,Sigchos_13.8,13.8,6.1902,6.1902,6.878,1.26,en servicio,6.18998,6.18998,6.18998
+G_HPAS_SIGC_U2,G_SIGC,Hidro pasada,Sigchos_13.8,13.8,6.1902,6.1902,6.878,1.26,en servicio,6.18998,6.18998,6.18998
+G_HPAS_SIGC_U3,G_SIGC,Hidro pasada,Sigchos_13.8,13.8,6.1902,6.1902,6.878,1.26,en servicio,6.18998,6.18998,6.18998
+G_HPAS_SJM_U1,G_SJM,Hidro pasada,SJM_4.16,4.16,5.95008,5.95008,6.6112,1.58,en servicio,5.94987,5.94987,5.94987
+G_HPAS_SMCA_U1,G_SMCA,Hidro pasada,Tulcan_69,69.0,2.94,2.94,3.675,2.1474,en servicio,2.94,2.94,2.94
+G_HPAS_ULBA_U1,G_ULBA,Hidro pasada,Agoyan_13.8,13.8,1.0,1.0,1.25,2.55,en servicio,0.675,0.675,0.675
+G_HPAS_VIND_U1,G_VIND,Hidro pasada,San_Antonio_23,23.0,1.5023,1.5023,1.81,1.0,en servicio,0.2,0.29,0.13
+G_HPAS_VIND_U2,G_VIND,Hidro pasada,San_Antonio_23,23.0,1.5023,1.5023,1.81,1.0,fuera de servicio,0.0,0.0,0.0
+G_HPAS_VIND_U3,G_VIND,Hidro pasada,San_Antonio_23,23.0,3.0175,3.0175,3.55,0.2125,fuera de servicio,0.0,0.0,0.0
+G_H_PUSUNO_II_U1,G_PUSUNO,Otra,Pusuno_II_13.8,13.8,8.109,8.109,9.01,3.0,en servicio,6.2,6.2,6.2
+G_H_PUSUNO_II_U2,G_PUSUNO,Otra,Pusuno_II_13.8,13.8,8.109,8.109,9.01,3.0,fuera de servicio,0.0,0.0,0.0
+G_H_PUSUNO_I_U1,G_PUSUNO,Otra,Pusuno_I_13.8,13.8,11.0205,11.0205,12.245,3.5,en servicio,8.2,8.2,8.2
+G_H_PUSUNO_I_U2,G_PUSUNO,Otra,Pusuno_I_13.8,13.8,11.0205,11.0205,12.245,3.5,fuera de servicio,0.0,0.0,0.0
+G_H_TOPO_U1,G_TOPO,Otra,Hidrotopo_13.8,13.8,14.025,14.025,16.5,3.1922,en servicio,7.2,7.2,7.2
+G_H_TOPO_U2,G_TOPO,Otra,Hidrotopo_13.8,13.8,14.025,14.025,16.5,3.1922,en servicio,7.2,7.2,7.2
+G_TMCI_CCAS_U1_U4,G_CCAS,Termica MCI,Lago_Agrio_69,69.0,2.0604,2.0604,2.424,2.6562,fuera de servicio,0.0,0.0,0.0
+G_TMCI_DAYU_U1,G_DAYU,Termica MCI,Francisco_de_Orellana_69,69.0,0.9,0.9,1.125,3.2,en servicio,0.9,0.9,0.9
+G_TMCI_DAYU_U2,G_DAYU,Termica MCI,Francisco_de_Orellana_69,69.0,0.9,0.9,1.125,3.2,en servicio,0.9,0.9,0.9
+G_TMCI_JIV1_U1_U3,G_JIV1,Termica MCI,Jivino_I_13.8,13.8,1.904,1.904,2.24,,fuera de servicio,0.0,0.0,0.0
+G_TMCI_JIV2_U1_U2,G_JIV2,Termica MCI,Jivino_II_13.8,13.8,5.29,5.29,6.6125,2.5,en servicio,5.0,5.0,5.0
+G_TMCI_JIV3_U1,G_JIV3,Termica MCI,Jivino_III_13.8,13.8,11.5,11.5,14.375,0.96,en servicio,10.5,10.5,10.5
+G_TMCI_JIV3_U2,G_JIV3,Termica MCI,Jivino_III_13.8,13.8,11.5,11.5,14.375,0.96,en servicio,10.5,10.5,10.5
+G_TMCI_JIV3_U3,G_JIV3,Termica MCI,Jivino_III_13.8,13.8,11.5,11.5,14.375,0.96,fuera de servicio,0.0,0.0,0.0
+G_TMCI_JIV3_U4,G_JIV3,Termica MCI,Jivino_III_13.8,13.8,11.5,11.5,14.375,0.96,en servicio,10.5,10.5,10.5
+G_TMCI_LAFA_U1_U4,G_LAFA,Termica MCI,Cemento_Selva_Alegre_4.6,4.6,13.0,13.0,16.25,4.25,fuera de servicio,0.0,0.0,0.0
+G_TMCI_LLIG_U1,G_LLIG,Termica MCI,Ambato_69,69.0,1.8003,1.8003,2.118,2.6562,fuera de servicio,0.0,0.0,0.0
+G_TMCI_LLIG_U2,G_LLIG,Termica MCI,Ambato_69,69.0,1.50025,1.50025,1.765,2.6562,fuera de servicio,0.0,0.0,0.0
+G_TMCI_PAYA_U1,G_PAYA,Termica MCI,Francisco_de_Orellana_69,69.0,1.60055,1.60055,1.883,2.6562,fuera de servicio,0.0,0.0,0.0
+G_TTGA_SROS_TG1,G_SROS,Termica turbogas,Santa_Rosa_TG1_13.8,13.8,17.8,17.8,22.25,7.2,en servicio,17.0,17.0,17.0
+G_TTGA_SROS_TG2,G_SROS,Termica turbogas,Santa_Rosa_TG2_13.8,13.8,16.2,17.8,20.25,7.2,en servicio,17.0,17.0,17.0
+G_TTGA_SROS_TG3,G_SROS,Termica turbogas,Santa_Rosa_TG3_13.8,13.8,15.7,17.8,19.625,7.2,en servicio,17.0,17.0,17.0
+G_HEMB_BABA_U1,G_BABA,Hidro embalse,Baba_U1_13.8,13.8,21.00006,21.00006,23.3334,2.91,en servicio,18.5,18.5,18.5
+G_HEMB_BABA_U2,G_BABA,Hidro embalse,Baba_U2_13.8,13.8,21.0006,21.0006,23.334,2.91,en servicio,18.5,18.5,18.5
+G_HEMB_DPER_U1,G_DPER,Hidro embalse,Daule_Peripa_U1_13.8,13.8,71.1,71.1,79.0,5.307,en servicio,60.0,60.0,60.0
+G_HEMB_DPER_U2,G_DPER,Hidro embalse,Daule_Peripa_U2_13.8,13.8,71.1,71.1,79.0,5.307,en servicio,60.0,60.0,60.0
+G_HEMB_DPER_U3,G_DPER,Hidro embalse,Daule_Peripa_U3_13.8,13.8,71.1,71.1,79.0,5.307,en servicio,60.0,60.0,60.0
+G_HPAS_CALO_U1_U2,G_CALO,Hidro pasada,Calope_6.9,6.9,16.704,8.351999,18.56,2.636,en servicio,16.7,16.7,16.7
+G_HPAS_LESP_U1_U2,G_LESP,Hidro pasada,Esperanza_4.16,4.16,3.23,3.23,3.4,2.55,fuera de servicio,0.0,0.0,0.0
+G_HPAS_MAND_U1,G_MAND,Hidro pasada,Manduriacu_U1_13.8,13.8,32.50008,32.50008,36.1112,2.26,en servicio,32.4996,32.4996,32.4996
+G_HPAS_MAND_U2,G_MAND,Hidro pasada,Manduriacu_U2_13.8,13.8,32.50008,32.50008,36.1112,2.26,en servicio,32.4996,32.4996,32.4996
+G_HPAS_PALM_U1,G_PALM,Hidro pasada,Palmira_6.9,6.9,5.0004,5.0004,5.556,0.7,en servicio,4.925,4.925,4.925
+G_HPAS_PALM_U2,G_PALM,Hidro pasada,Palmira_6.9,6.9,5.0004,5.0004,5.556,0.7,en servicio,4.925,4.925,4.925
+G_HPAS_PHON_U1_U2,G_PHON,Hidro pasada,Pozahonda_4.16,4.16,1.5675,1.5675,1.65,2.55,fuera de servicio,0.0,0.0,0.0
+G_TMCI_CES2_U1_U6,G_CES2,Termica MCI,EsmeraldasII_U1_U6_13.8,13.8,16.6991,8.34955,19.646,3.4,en servicio,14.0,14.0,14.0
+G_TMCI_CES2_U7_U12,G_CES2,Termica MCI,EsmeraldasII_U7_U12_13.8,13.8,16.6991,8.34955,19.646,3.4,en servicio,14.0,14.0,14.0
+G_TMCI_ESM_III_U17_32,G_ESM,Termica MCI,Esmeraldas_III_13.8,13.8,1.8848,1.8848,2.356,,fuera de servicio,0.0,0.0,0.0
+G_TMCI_ESM_III_U1_16,G_ESM,Termica MCI,Esmeraldas_III_13.8,13.8,1.8848,1.8848,2.356,,fuera de servicio,0.0,0.0,0.0
+G_TMCI_ESM_III_U33_48,G_ESM,Termica MCI,Esmeraldas_III_13.8,13.8,1.8848,1.8848,2.356,,fuera de servicio,0.0,0.0,0.0
+G_TMCI_JARA_U10_U14,G_JARA,Termica MCI,Jaramijo_Grupo3_13.8,13.8,7.1604,7.1604,8.424,1.071,en servicio,7.16,7.16,7.16
+G_TMCI_JARA_U15_U18,G_JARA,Termica MCI,Jaramijo_Grupo4_13.8,13.8,7.1604,7.1604,8.424,1.071,fuera de servicio,0.0,0.0,0.0
+G_TMCI_JARA_U1_U5,G_JARA,Termica MCI,Jaramijo_Grupo1_13.8,13.8,35.802,7.160399,42.12,1.071,en servicio,35.8,35.8,35.8
+G_TMCI_JARA_U6_U9,G_JARA,Termica MCI,Jaramijo_Grupo2_13.8,13.8,28.6416,7.1604,33.696,1.071,en servicio,28.64,28.64,28.64
+G_TMCI_MAN2_U1_U12,G_MAN2,Termica MCI,Manta_II_13.8,13.8,15.336,1.704,19.17,3.2,en servicio,14.45,14.45,14.45
+G_TMCI_MIRA_U11_U12,G_MIRA,Termica MCI,Miraflores_13.8,13.8,4.580556,4.580556,5.38889,4.25,en servicio,4.0,4.0,4.0
+G_TMCI_MIRA_U1_U6,G_MIRA,Termica MCI,Miraflores_13.8,13.8,6.0135,2.0045,6.33,3.8,en servicio,4.8,4.8,4.8
+G_TMCI_PEDE_U10_U15,G_PEDE,Termica MCI,Pedernales_4.16,4.16,4.009,2.0045,4.22,3.8,en servicio,3.8,3.8,3.8
+G_TMCI_PROP_U1_U3,G_PROP,Termica MCI,Cap_Esmeraldas_69,69.0,2.9,2.9,3.625,3.0,en servicio,2.2,2.2,2.2
+G_TMCI_QUEV_U1,G_QUEV,Termica MCI,Quevedo_U1_34.5,34.5,71.4672,1.7016,89.334,4.0,en servicio,68.0,68.0,68.0
+G_TTGA_MIRA_TG1,G_MIRA,Termica MCI,Miraflores_TG1_13.8,13.8,19.006,19.006,22.36,0.75,fuera de servicio,0.0,0.0,0.0
+G_TTVA_CESM_U1,G_CESM,Termica turbovapor,Esmeraldas_13.8,13.8,128.01,128.01,150.6,5.16,en servicio,120.0,120.0,120.0
+G_EOLI_MDH_U1_U14,G_MDH,Eolica,M_de_Huascachaca_34.5,34.5,16.99991,4.249978,18.3624,,en servicio,0.0,35.49,13.93
+G_EOLI_VILL_U1_U11,G_VILL,Eolica,Villonaco_35,35.0,3.0001,1.50005,3.158,,en servicio,2.26,5.69,2.85
+G_FOTO_GSOL_U1_U4,G_GSOL,Solar FV,Gran_Solar_0.27,0.27,0.6,0.6,0.6,,fuera de servicio,0.0,0.7762,0.0

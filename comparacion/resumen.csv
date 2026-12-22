@@ -1,0 +1,22 @@
+tema,comparacion,valor_A,valor_B,unidad,diferencia_pct,nota
+balance de potencia,P03: descuadre maximo entre 667 barras,0.0001,0.0,MW,,generacion menos carga menos flujos; sin las barras de Colombia
+balance de potencia,P12: descuadre maximo entre 669 barras,0.0001,0.0,MW,,generacion menos carga menos flujos; sin las barras de Colombia
+balance de potencia,P19: descuadre maximo entre 669 barras,0.0001,0.0,MW,,generacion menos carga menos flujos; sin las barras de Colombia
+demanda 1 abril 2026,P03: despacho del modelo vs demanda horaria registrada,3793.46,3798.11,MW,-0.12,el modelo es el programado; el registro es la serie horaria
+demanda 1 abril 2026,P12: despacho del modelo vs demanda horaria registrada,4888.71,4948.73,MW,-1.21,el modelo es el programado; el registro es la serie horaria
+demanda 1 abril 2026,P19: despacho del modelo vs demanda horaria registrada,5266.17,5161.12,MW,2.04,el modelo es el programado; el registro es la serie horaria
+demanda,pico de diciembre 2025: serie horaria vs Informe Anual,5059.94,5059.94,MW,0.0,
+demanda,energia de diciembre 2025: serie horaria vs Informe Anual,2986.82,2868.23,GWh,4.13,diferencia sin explicar; preguntar a CENACE que incluye cada una
+demanda por punto,dia_tipico 19:30: suma de empresas vs total nacional,4190.93,4190.93,MW,-0.0,
+demanda por punto,dia_1 19:30: suma de empresas vs total nacional,4200.7,4200.7,MW,0.0,
+demanda por punto,dia_2 19:30: suma de empresas vs total nacional,4113.05,4113.05,MW,0.0,
+demanda por punto,dia_3 19:30: suma de empresas vs total nacional,3967.94,3967.94,MW,0.0,
+demanda por punto,dia_4 19:30: suma de empresas vs total nacional,3843.44,3843.44,MW,-0.0,
+demanda por punto,dia_5 19:30: suma de empresas vs total nacional,4144.29,4144.29,MW,-0.0,
+demanda por punto,dia_6 19:30: suma de empresas vs total nacional,4133.08,4133.08,MW,0.0,
+demanda por punto,dia_7 19:30: suma de empresas vs total nacional,4199.76,4199.77,MW,-0.0,
+hidrologia,"caudales 2025, enero a noviembre: diferencia maxima en 66 comparaciones",0.02,0.0,%,,serie diaria vs tabla del Informe Anual
+hidrologia,"caudales 2025, diciembre: diferencia maxima en 6 comparaciones",5.33,0.0,%,,a la serie le falta el ultimo dia del anio
+longitud de lineas,500 kV: suma por circuito vs Informe Anual 2025,611.67,610.17,km,0.25,
+longitud de lineas,230 kV: suma por circuito vs Informe Anual 2025,5224.41,3249.0,km,60.8,el modelo suma cada circuito; el informe parece contar la ruta
+longitud de lineas,138 kV: suma por circuito vs Informe Anual 2025,3440.39,2408.82,km,42.82,el modelo suma cada circuito; el informe parece contar la ruta

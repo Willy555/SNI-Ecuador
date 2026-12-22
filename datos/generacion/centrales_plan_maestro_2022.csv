@@ -1,0 +1,301 @@
+operador,central,provincia,sistema,tecnologia,subtecnologia,P_nominal_MW,P_efectiva_MW
+CELEC-Coca Codo Sinclair,Coca Codo Sinclair,Napo,S.N.I.,Hidráulica,Pasada,1500.0,1476.0
+CELEC-Sur,Molino,Azuay,S.N.I.,Hidráulica,Embalse,1075.0,1100.0
+CELEC-Sur,Sopladora,Azuay,S.N.I.,Hidráulica,Pasada,487.0,486.9
+CELEC-Sur,Minas San Francisco,Azuay,S.N.I.,Hidráulica,Pasada,270.0,270.0
+CELEC-Hidronación,Marcel Laniado,Guayas,S.N.I.,Hidráulica,Embalse,213.0,213.0
+CELEC-Hidroagoyán,San Francisco,Tungurahua,S.N.I.,Hidráulica,Pasada,230.0,212.0
+CELEC-Gensur,Delsitanisagua,Zamora Chinchipe,S.N.I.,Hidráulica,Pasada,180.0,180.0
+CELEC-Sur,Mazar,Azuay,S.N.I.,Hidráulica,Embalse,170.0,170.0
+CELEC-Hidroagoyán,Agoyán,Tungurahua,S.N.I.,Hidráulica,Pasada,160.0,154.0
+CELEC- Electroguayas,Gonzalo Zevallos (Vapor),Guayas,S.N.I.,Térmica,Turbovapor,146.0,140.0
+CELEC- Electroguayas,Trinitaria,Guayas,S.N.I.,Térmica,Turbovapor,133.0,133.0
+CELEC-Termogas Machala,Termogas Machala I,El Oro,S.N.I.,Térmica,Turbogás,138.56,130.6
+CELEC-TermoManabi,Jaramijó,Manabi,S.N.I.,Térmica,MCI,149.22,128.88
+CELEC- Termoesmeraldas,Esmeraldas I,Esmeraldas,S.N.I.,Térmica,Turbovapor,132.5,125.0
+CELEC-Termogas Machala,Termogas Machala II,El Oro,S.N.I.,Térmica,Turbogás,136.8,119.0
+Intervisa Trade,Victoria II,Guayas,S.N.I.,Térmica,Turbogás,115.0,102.0
+CNEL-Guayaquil,Anfbal Santos (Gas),Guayas,S.N.I.,Térmica,Turbogás,113.27,97.0
+CELEC- Electroguayas,Enrique Garcfa,Guayas,S.N.I.,Térmica,Turbogás,102.0,96.0
+CELEC- Termoesmeraldas,Esmeraldas II,Esmeraldas,S.N.I.,Térmica,MCI,100.2,84.0
+Petroecuador,EPF-Eden Yuturi,Orellana,No Incorporado,Térmica,MCI,114.22,81.19
+San Carlos,San Carlos,Guayas,S.N.I.,Biomasa,Turbovapor,78.0,73.6
+CELEC-Hidroagoyán,Pucará,Tungurahua,S.N.I.,Hidráulica,Embalse,73.0,70.6
+Andes Petro,TPP,Sucumbios,No Incorporado,Térmica,MCI,75.83,65.4
+CELEC- Electroguayas,Santa Elena II,Santa Elena,S.N.I.,Térmica,MCI,90.1,65.03
+CELEC-Coca Codo Sinclair,Manduriacu,Imbabura,S.N.I.,Hidráulica,Pasada,63.36,65.0
+Hidroalto,Due,Sucumbios,S.N.I.,Hidráulica,Pasada,64.3,64.3
+CNEL-Guayaquil,Álvaro Tinajero,Guayas,S.N.I.,Térmica,Turbogás,94.8,64.0
+CELEC-Termopichincha,Santa Rosa,Pichincha,S.N.I.,Térmica,Turbogás,71.1,51.0
+Elecaustro,Huascachaca,Loja,S.N.I.,Eólica,Eólica,49.98,49.98
+Hidrosanbartolo,Hidrosanbartolo,Morona Santiago,S.N.I.,Hidráulica,Pasada,49.98,49.95
+Hidronormandfa,Hidronormandfa,Morona Santiago,S.N.I.,Hidráulica,Pasada,49.58,49.58
+CELEC-Hidrotoapi,Sarapullo,Pichincha,S.N.I.,Hidráulica,Pasada,48.45,48.45
+CELEC-Termopichincha,Guangopolo2,Pichincha,S.N.I.,Térmica,MCI,52.2,48.0
+Petroecuador,Repsol YPF- SPF-3,Orellana,No Incorporado,Térmica,MCI,45.23,44.3
+CELEC-Termopichincha,Jivino III,Sucumbios,S.N.I.,Térmica,MCI,44.0,42.0
+CELEC-Hidronación,Baba,Los Rios,S.N.I.,Hidráulica,Embalse,42.2,42.0
+CELEC-Termopichincha,Quevedo II,Los Rios,S.N.I.,Térmica,MCI,47.6,40.5
+CELEC-Electroguayas,Santa Elena III,Santa Elena,S.N.I.,Térmica,MCI,41.7,40.0
+E.E. Quito,Cumbayá,Pichincha,S.N.I.,Hidráulica,Pasada,40.0,40.0
+CELEC-TermoManabi,Miraflores,Manabi,S.N.I.,Térmica,MCI,49.0,39.4
+ElitEnergy,Pusuno,Napo,S.N.I.,Hidráulica,Pasada,38.25,38.25
+Hidroabanico,Abanico,Morona Santiago,S.N.I.,Hidráulica,Pasada,38.45,37.99
+Pluspetrol,CPF,Pastaza,No Incorporado,Térmica,MCI,40.34,36.23
+Ecoelectric,Ecoelectric,Guayas,S.N.I.,Biomasa,Turbovapor,36.5,35.2
+Petroecuador,Repsol YPF- NPF-1,Orellana,No Incorporado,Térmica,Turbogás,42.9,35.0
+Generoca,Generoca,Guayas,S.N.I.,Térmica,MCI,38.12,34.4
+Petroecuador,Palo Azul PGE,Orellana,No Incorporado,Térmica,Turbovapor,38.9,33.18
+Petroecuador,Sacha,Orellana,No Incorporado,Térmica,MCI,38.91,31.95
+E.E. Quito,G. Hernández,Pichincha,S.N.I.,Térmica,MCI,34.32,31.2
+Fideicomiso Titularización PHS,Sabanilla,Zamora Chinchipe,S.N.I.,Hidráulica,Pasada,36.0,30.6
+E.E. Quito,Nayón,Pichincha,S.N.I.,Hidráulica,Pasada,29.7,29.7
+Petroecuador,CPT Crudo Diesel CELEC,Orellana,No Incorporado,Térmica,MCI,33.56,29.5
+Petroecuador,Oso,Napo,No Incorporado,Térmica,MCI,39.46,29.13
+Agroazucar,Ecudos A-G,Cañar,S.N.I.,Biomasa,Turbovapor,29.8,27.6
+Ecuagesa,Topo,Tungurahua,S.N.I.,Hidráulica,Pasada,29.2,27.0
+Petroecuador,CPF,Sucumbios,No Incorporado,Térmica,MCI,38.59,26.59
+Petroecuador,Secoya,Sucumbios,No Incorporado,Térmica,MCI,29.75,26.27
+Elecaustro,Ocaña,Cañar,S.N.I.,Hidráulica,Pasada,26.1,26.1
+UNACEM,Selva Alegre,Imbabura,S.N.I.,Térmica,MCI,29.28,24.3
+Elecaustro,Saucay,Azuay,S.N.I.,Hidráulica,Pasada,24.0,24.0
+CELEC-Termopichincha,Guangopolo_T,Pichincha,S.N.I.,Térmica,MCI,22.5,21.8
+E.E. Quito,Guangopolo_H,Pichincha,S.N.I.,Hidráulica,Pasada,20.92,20.92
+Petroecuador,Cuyabeno Crudo Diesel CELEC,Sucumbios,No Incorporado,Térmica,MCI,25.6,20.74
+CNEL-Guayaquil,Anfbal Santos (Vapor),Guayas,S.N.I.,Térmica,Turbovapor,34.5,20.0
+CELEC-Electroguayas,Gonzalo Zevallos (Gas),Guayas,S.N.I.,Térmica,Turbogás,26.27,20.0
+Petroecuador,Tiputini A-1,Orellana,No Incorporado,Térmica,MCI,24.52,19.4
+Petroecuador,Repsol YPF- SPF-1,Orellana,No Incorporado,Térmica,Turbogás,30.1,19.0
+Petroecuador,Auca Sur,Orellana,No Incorporado,Térmica,MCI,22.72,18.98
+Hidrosigchos,Sigchos,Cotopaxi,S.N.I.,Hidráulica,Pasada,18.6,18.39
+CELEC-TermoManabi,Manta II,Manabi,S.N.I.,Térmica,MCI,20.4,17.34
+Elecaustro,El Descanso,Cañar,S.N.I.,Térmica,MCI,19.2,17.2
+E.E. Sur,Catamayo,Loja,S.N.I.,Térmica,MCI,19.74,17.17
+CELEC-Gensur,Villonaco,Loja,S.N.I.,Eólica,Eólica,16.5,16.5
+Elecaustro,Saymirfn,Azuay,S.N.I.,Hidráulica,Pasada,15.52,15.52
+Enermax,Calope,Cotopaxi,S.N.I.,Hidráulica,Pasada,16.6,15.0
+Petroecuador,Shushufindi - CG - Gas (CELEC EP),Sucumbios,No Incorporado,Térmica,Turbogás,22.8,15.0
+EPMAPS,Recuperadora,Pichincha,S.N.I.,Hidráulica,Pasada,14.7,14.5
+Hidrosibimbe,Sibimbe,Los Rios,S.N.I.,Hidráulica,Pasada,15.37,14.2
+Petroecuador,Cuyabeno,Sucumbios,No Incorporado,Térmica,MCI,23.15,14.09
+Petroecuador,Repsol YPF- SPF-2,Orellana,No Incorporado,Térmica,MCI,16.12,13.63
+Petroecuador,Tiputini C-1,Orellana,No Incorporado,Térmica,MCI,14.91,13.46
+CELEC-Termopichincha,Santa Cruz,Galápagos,No Incorporado,Térmica,MCI,14.81,13.42
+Petroecuador,Shushufindi Estación Sur- oeste,Sucumbios,No Incorporado,Térmica,MCI,18.2,12.77
+Petroecuador,Sacha Norte 2,Orellana,No Incorporado,Térmica,MCI,15.33,11.49
+Petroecuador,Auca,Orellana,No Incorporado,Térmica,MCI,15.23,11.39
+Petroecuador,Celec Sacha,Orellana,No Incorporado,Térmica,MCI,14.4,11.2
+Petroecuador,Tiputini C-2,Orellana,No Incorporado,Térmica,MCI,12.76,11.16
+Petroecuador,Lago Agrio,Sucumbios,No Incorporado,Térmica,MCI,13.8,11.12
+Petroecuador,Payamino,Orellana,No Incorporado,Térmica,MCI,16.72,10.98
+CELEC-Termopichincha,Sistemas Menores,Sucumbios,No Incorporado,Térmica,MCI,11.0,10.8
+Petroecuador,Aguarico,Sucumbios,No Incorporado,Térmica,MCI,14.62,10.7
+Petroecuador,Cononaco,Pastaza,No Incorporado,Térmica,MCI,15.04,10.53
+E.E. Riobamba,Alao,Chimborazo,S.N.I.,Hidráulica,Pasada,10.5,10.44
+IPNEGAL,Palmira- Nanegal,Pichincha,S.N.I.,Hidráulica,Pasada,10.44,10.36
+Hidrosierra,Rio Verde Chico,Tungurahua,S.N.I.,Hidráulica,Pasada,10.0,10.2
+Petroecuador,Shushufindi,Sucumbios,No Incorporado,Térmica,Turbogás,11.75,10.0
+CELEC-Termopichincha,Jivino II,Sucumbios,S.N.I.,Térmica,MCI,11.0,10.0
+Hidrovictoria,Victoria,Napo,S.N.I.,Hidráulica,Pasada,10.32,10.0
+Petroecuador,Guanta,Sucumbios,No Incorporado,Térmica,MCI,12.41,9.77
+Sipec,MDC-CPF,Orellana,No Incorporado,Térmica,MCI,12.7,9.7
+Petroecuador,Yuralpa,Napo,No Incorporado,Térmica,MCI,18.6,9.21
+Petroecuador,VHR,Sucumbios,No Incorporado,Térmica,MCI,12.32,8.7
+CELEC- Termoesmeraldas,La Propicia,Esmeraldas,S.N.I.,Térmica,MCI,10.5,8.5
+EPMAPS,El Carmen,Pichincha,S.N.I.,Hidráulica,Pasada,8.4,8.2
+Andes Petro,Tapir A,Orellana,No Incorporado,Térmica,MCI,9.19,8.17
+Petroecuador,Arcolands Shushufindi,Sucumbios,No Incorporado,Térmica,MCI,10.15,8.14
+EPMAPS,Chalpi,Napo,S.N.I.,Hidráulica,Pasada,8.1,8.1
+Hidrotambo,San José de Tambo,Bolivar,S.N.I.,Hidráulica,Pasada,8.0,8.0
+Petroecuador,Repsol YPF- NPF-2,Orellana,No Incorporado,Térmica,MCI,9.28,7.99
+Petroecuador,CPT Diesel Rentada,Orellana,No Incorporado,Térmica,MCI,11.76,7.98
+Petroecuador,Bermejo,Sucumbios,No Incorporado,Térmica,MCI,9.32,7.92
+E.E. Norte,Ambi,Imbabura,S.N.I.,Hidráulica,Pasada,8.0,7.85
+Andes Petro,Hormiguero C,Orellana,No Incorporado,Térmica,MCI,9.61,7.85
+Pluspetrol,Sarayacu,Napo,No Incorporado,Térmica,MCI,9.0,7.78
+Andes Petro,Dorine Battery,Sucumbios,No Incorporado,Térmica,MCI,12.33,7.75
+Petroecuador,Coca,Orellana,No Incorporado,Térmica,MCI,10.83,7.67
+Petroecuador,Limoncocha,Sucumbios,No Incorporado,Térmica,MCI,15.95,7.47
+CELEC-Termopichincha,Celso Castellanos,Sucumbios,S.N.I.,Térmica,MCI,10.0,7.2
+Petroecuador,Repsol YPF- SSFD,Sucumbios,No Incorporado,Térmica,MCI,9.09,6.75
+Petroecuador,Sansahuari,Sucumbios,No Incorporado,Térmica,MCI,10.28,6.49
+CELEC-Hidroazogues,Alazán,Cañar,S.N.I.,Hidráulica,Pasada,6.23,6.23
+Petroecuador,Tiputi A-2,Orellana,No Incorporado,Térmica,MCI,7.78,6.22
+Ecoluz,Papallacta,Napo,S.N.I.,Hidráulica,Pasada,6.63,6.2
+OCP Ecuador,Amazonas,Sucumbios,No Incorporado,Térmica,MCI,6.66,6.14
+San José de Minas,San José de Minas,Pichincha,S.N.I.,Hidráulica,Pasada,6.75,5.95
+CELEC-Termopichincha,San Cristóbal,Galápagos,No Incorporado,Térmica,MCI,7.41,5.91
+Vicunha,Vindobona,Pichincha,S.N.I.,Hidráulica,Pasada,6.09,5.86
+Gasgreen,El Inga,Pichincha,S.N.I.,Biogás,MCI,6.2,5.5
+Petroecuador,Yuca,Orellana,No Incorporado,Térmica,MCI,6.95,5.48
+CELEC-Termopichincha,Jivino I,Sucumbios,S.N.I.,Térmica,MCI,7.5,5.4
+OCP Ecuador,Sardinas,Napo,No Incorporado,Térmica,MCI,6.66,5.33
+E.E. Cotopaxi,Illuchi No.2,Cotopaxi,S.N.I.,Hidráulica,Pasada,5.2,5.2
+Petroecuador,RS Roth Shushufindi Drago 2,Sucumbios,No Incorporado,Térmica,MCI,7.16,4.79
+Petroecuador,Paka Sur,Orellana,No Incorporado,Térmica,MCI,8.74,4.75
+Petroecuador,Tiputini Gas,Orellana,No Incorporado,Térmica,MCI,5.25,4.75
+Andes Petro,Nantu B,Orellana,No Incorporado,Térmica,MCI,5.34,4.6
+E.E. Quito,Pasochoa,Pichincha,S.N.I.,Hidráulica,Pasada,4.5,4.5
+Andes Petro,Nantu D,Orellana,No Incorporado,Térmica,MCI,5.8,4.48
+Andes Petro,CDP,Orellana,No Incorporado,Térmica,MCI,4.88,4.31
+Petroecuador,Auca 51,Orellana,No Incorporado,Térmica,MCI,8.05,4.23
+Pluspetrol,Villano A,Pastaza,No Incorporado,Térmica,MCI,5.72,4.2
+Petroecuador,Palmar Oeste,Sucumbios,No Incorporado,Térmica,MCI,6.62,4.15
+E.E. Cotopaxi,Illuchi No.1,Cotopaxi,S.N.I.,Hidráulica,Pasada,4.19,4.0
+CELEC-Termopichincha,Macas,Morona Santiago,S.N.I.,Térmica,MCI,4.5,4.0
+Petroecuador,Tapi,Sucumbios,No Incorporado,Térmica,MCI,5.21,3.92
+CELEC-TermoManabi,Pedernales,Manabi,S.N.I.,Térmica,MCI,5.0,3.9
+Sipec,PBHI-Inchi CPF,Orellana,No Incorporado,Térmica,MCI,4.65,3.9
+Andes Petro,Wanke A,Orellana,No Incorporado,Térmica,MCI,4.87,3.87
+Petroecuador,Gacela,Orellana,No Incorporado,Térmica,MCI,5.26,3.82
+E.E. Ambato,Lligua,Tungurahua,S.N.I.,Térmica,MCI,5.0,3.6
+Petroecuador,Sacha Sur GAS Wakesha,Orellana,No Incorporado,Térmica,MCI,4.2,3.6
+Andes Petro,Kupi E,Orellana,No Incorporado,Térmica,MCI,4.08,3.38
+OCP Ecuador,Cayagama,Sucumbios,No Incorporado,Térmica,MCI,3.36,3.36
+Petroecuador,Procesos Tiputini,Orellana,No Incorporado,Térmica,MCI,4.14,3.31
+Petroecuador,Sacha Norte 1,Orellana,No Incorporado,Térmica,MCI,17.45,3.26
+Andes Petro,Mariann Vieja,Sucumbios,No Incorporado,Térmica,MCI,3.82,3.0
+Andes Petro,Hormiguero D,Orellana,No Incorporado,Térmica,MCI,3.73,3.0
+E.E. Riobamba,Rfo Blanco,Chimborazo,S.N.I.,Hidráulica,Pasada,3.03,2.95
+Petroecuador,Tetete,Sucumbios,No Incorporado,Térmica,MCI,4.61,2.91
+E.E. Ambato,Penfnsula,Tungurahua,S.N.I.,Hidráulica,Pasada,3.0,2.9
+Sipec,PBH-PAR12,Orellana,No Incorporado,Térmica,MCI,3.42,2.85
+Petroecuador,Cuyabeno E,Sucumbios,No Incorporado,Térmica,MCI,3.65,2.74
+Petroecuador,Vinita,Sucumbios,No Incorporado,Térmica,MCI,3.51,2.64
+Petroecuador,Dumbique,Orellana,No Incorporado,Térmica,MCI,2.9,2.6
+OCP Ecuador,Páramo,Napo,No Incorporado,Térmica,MCI,3.36,2.56
+E.E. Norte,San Miguel de Car,Carchi,S.N.I.,Hidráulica,Pasada,2.95,2.52
+Andes Petro,Nantu C,Orellana,No Incorporado,Térmica,MCI,3.14,2.51
+UCEM,Planta Guapán,Cañar,No Incorporado,Térmica,Turbovapor,3.63,2.5
+Andes Petro,Hormiguero Sur,Orellana,No Incorporado,Térmica,MCI,2.72,2.46
+Perlabf,Perlabf,Pichincha,S.N.I.,Hidráulica,Pasada,2.7,2.46
+E.E. Sur,Carlos Mora,Zamora Chinchipe,S.N.I.,Hidráulica,Pasada,2.4,2.4
+E.E. Galápagos,San Cristäbal Eälico,Galápagos,No Incorporado,Eälica,Eälica,2.4,2.4
+Petroecuador,Shushufindi Norte,Sucumbios,No Incorporado,Térmica,MCI,3.15,2.37
+Andes Petro,Sunka 1,Orellana,No Incorporado,Térmica,MCI,2.76,2.3
+Petroecuador,Indillana,Orellana,No Incorporado,Térmica,MCI,4.71,2.28
+E.E. Galápagos,Baltra Eälico,Galápagos,No Incorporado,Eälica,Eälica,2.25,2.25
+Ecoluz,Loreto,Napo,S.N.I.,Hidráulica,Pasada,2.3,2.2
+Andes Petro,CPH,Orellana,No Incorporado,Térmica,MCI,2.59,2.07
+Petroecuador,Auca Central,Orellana,No Incorporado,Térmica,MCI,2.66,2.04
+CELEC-Termopichincha,Puná Nueva,Guayas,No Incorporado,Térmica,MCI,2.25,2.03
+Petroecuador,Aguajal,Orellana,No Incorporado,Térmica,MCI,5.8,2.02
+Petroecuador,Sacha Sur,Orellana,No Incorporado,Térmica,MCI,2.54,2.01
+Gransolar,Salinas,Imbabura,S.N.I.,Solar,Solar,2.0,2.0
+I.M. Mejfa,La Calera,Pichincha,S.N.I.,Hidráulica,Pasada,2.5,1.98
+Andes Petro,Aurora,Orellana,No Incorporado,Térmica,MCI,2.43,1.95
+UCEM,Planta Chimborazo,Chimborazo,No Incorporado,Hidráulica,Pasada,2.0,1.9
+Sipec,MDC-LOC40,Orellana,No Incorporado,Térmica,MCI,2.35,1.85
+Petroecuador,Pakay,Orellana,No Incorporado,Térmica,MCI,3.25,1.85
+Petroecuador,Tambococha A,Orellana,No Incorporado,Térmica,MCI,2.13,1.84
+Andes Petro,Kupi A,Orellana,No Incorporado,Térmica,MCI,2.18,1.83
+CELEC-Termopichincha,Payamino,Orellana,S.N.I.,Térmica,MCI,2.5,1.8
+CELEC-Termopichincha,Loreto,Orellana,S.N.I.,Térmica,MCI,2.25,1.8
+CELEC-Termopichincha,Dayuma,Orellana,S.N.I.,Térmica,MCI,2.25,1.8
+Orion,Estaciän ENO,Sucumbios,No Incorporado,Térmica,MCI,2.0,1.8
+Andes Petro,Mariann 5-8,Sucumbios,No Incorporado,Térmica,MCI,2.2,1.78
+Andes Petro,Penke B,Orellana,No Incorporado,Térmica,MCI,2.09,1.77
+Petroecuador,Frontera,Sucumbios,No Incorporado,Térmica,MCI,2.46,1.76
+E.E. Quito,Los Chillos,Pichincha,S.N.I.,Hidráulica,Pasada,1.76,1.76
+Petroecuador,Mono,Orellana,No Incorporado,Térmica,MCI,2.6,1.74
+OCP Ecuador,Terminal Marftimo,Esmeraldas,No Incorporado,Térmica,MCI,1.72,1.72
+EMAC-BGP,Pichacay,Azuay,S.N.I.,Biogás,MCI,2.12,1.7
+E.E. Cotopaxi,El Estado,Cotopaxi,No Incorporado,Hidráulica,Pasada,1.7,1.66
+Moderna Alimentos,Geppert,Pichincha,S.N.I.,Hidráulica,Pasada,1.65,1.65
+E.E. Galápagos,Santa Cruz Solar Puerto Ayora,Galápagos,No Incorporado,Solar,Solar,1.52,1.52
+CELEC-Termopichincha,Isabela,Galápagos,No Incorporado,Térmica,MCI,1.63,1.5
+Orion,Estación Ron,Sucumbios,No Incorporado,Térmica,MCI,1.5,1.5
+Petroecuador,Pucuna,Orellana,No Incorporado,Térmica,MCI,1.88,1.46
+Andes Petro,Pindo,Orellana,No Incorporado,Térmica,MCI,1.82,1.45
+Petroecuador,Itaya A,Sucumbios,No Incorporado,Térmica,MCI,2.53,1.35
+Petroecuador,Santa Elena,Sucumbios,No Incorporado,Térmica,MCI,2.5,1.31
+Andes Petro,Nantu E,Orellana,No Incorporado,Térmica,MCI,1.5,1.3
+Andes Petro,Tapir B,Orellana,No Incorporado,Térmica,MCI,1.52,1.3
+Andes Petro,Lago Agrio LTF,Sucumbios,No Incorporado,Térmica,MCI,1.64,1.28
+Andes Petro,Tarapuy,Sucumbios,No Incorporado,Térmica,MCI,1.59,1.27
+Andes Petro,Mariann 4A,Sucumbios,No Incorporado,Térmica,MCI,1.49,1.25
+Andes Petro,Hormiguero B,Orellana,No Incorporado,Térmica,MCI,1.66,1.23
+E.E. Norte,La Playa,Carchi,S.N.I.,Hidráulica,Pasada,1.43,1.23
+Petroecuador,Yamanunka,Sucumbios,No Incorporado,Térmica,MCI,2.19,1.2
+Petroecuador,Yanaq Oeste,Orellana,No Incorporado,Térmica,MCI,1.64,1.15
+Orion,Estación Ocano,Sucumbios,No Incorporado,Térmica,MCI,1.41,1.14
+Petroecuador,Tipishca,Sucumbios,No Incorporado,Térmica,MCI,1.43,1.12
+Petroecuador,Itaya B,Sucumbios,No Incorporado,Térmica,MCI,2.55,1.1
+Petroecuador,Lobo,Orellana,No Incorporado,Térmica,MCI,1.41,1.09
+Petroecuador,Zemi,Orellana,No Incorporado,Térmica,MCI,1.36,1.07
+Petroecuador,Tumali,Orellana,No Incorporado,Térmica,MCI,1.55,1.07
+Andes Petro,Dorine 5,Sucumbíos,No Incorporado,Térmica,MCI,1.2,1.0
+Petroecuador,RS Roth Shushufindi Drago N1,Sucumbíos,No Incorporado,Térmica,MCI,1.36,1.0
+Hidroulba,Ulba,Tungurahua,S.N.I.,Hidráulica,Pasada,1.0,1.0
+E.E. Galápagos,San Cristóbal Solar,Galápagos,No Incorporado,Solar,Solar,1.0,1.0
+Gransolar,Tren Salinas,Imbabura,S.N.I.,Solar,Solar,1.0,1.0
+Brineforcorp,Brineforcorp,Manabí,S.N.I.,Solar,Solar,1.0,1.0
+Solsantros,Solsantros,El Oro,S.N.I.,Solar,Solar,1.0,1.0
+Saracaysol,Saracaysol,El Oro,S.N.I.,Solar,Solar,1.0,1.0
+Sanersol,Sanersol,El Oro,S.N.I.,Solar,Solar,1.0,1.0
+San Pedro,San Pedro,Loja,S.N.I.,Solar,Solar,1.0,1.0
+Gonzanergy,Gonzanergy,Loja,S.N.I.,Solar,Solar,1.0,1.0
+Surenergy,Surenergy,Loja,S.N.I.,Solar,Solar,1.0,1.0
+Solsantonio,Solsantonio,El Oro,S.N.I.,Solar,Solar,1.0,1.0
+Solhuaqui,Solhuaqui,El Oro,S.N.I.,Solar,Solar,1.0,1.0
+Solchacras,Solchacras,El Oro,S.N.I.,Solar,Solar,1.0,1.0
+Electrisol,Electrisol,Pichincha,S.N.I.,Solar,Solar,1.0,1.0
+Epfotovoltaica,Mulaló,Cotopaxi,S.N.I.,Solar,Solar,1.0,1.0
+Epfotovoltaica,Pastocalle,Cotopaxi,S.N.I.,Solar,Solar,1.0,1.0
+Cbsenergy,El Laurel,Carchi,S.N.I.,Hidráulica,Pasada,1.0,1.0
+Valsolar,Paragachi,Imbabura,S.N.I.,Solar,Solar,1.0,1.0
+Wildtecsa,Wildtecsa,Guayas,S.N.I.,Solar,Solar,1.0,1.0
+Sansau,Sansau,Guayas,S.N.I.,Solar,Solar,1.0,1.0
+Genrenotec,Genrenotec,Guayas,S.N.I.,Solar,Solar,0.99,0.99
+Altgenotec,Altgenotec,Guayas,S.N.I.,Solar,Solar,0.99,0.99
+Hidrosibimbe,Uravia,Pichincha,S.N.I.,Hidráulica,Pasada,0.99,0.98
+Hidrosibimbe,Corazón,Pichincha,S.N.I.,Hidráulica,Pasada,0.99,0.98
+Petroecuador,Anaconda,Orellana,No Incorporado,Térmica,MCI,2.35,0.98
+Andes Petro,Mariann 9,Sucumbíos,No Incorporado,Térmica,MCI,1.27,0.97
+Elecaustro,Gualaceo,Azuay,S.N.I.,Hidráulica,Pasada,0.97,0.97
+Orion,Estación Peña Blanca,Sucumbíos,No Incorporado,Térmica,MCI,1.37,0.96
+E.E. Galápagos,Isabela Solar,Galápagos,No Incorporado,Solar,Solar,0.95,0.95
+E.E. Norte,Buenos Aires,Imbabura,S.N.I.,Hidráulica,Pasada,0.98,0.95
+Petroecuador,Tambococha D,Orellana,No Incorporado,Térmica,MCI,1.07,0.92
+Hidroimbabura,Hidrocarolina,Imbabura,S.N.I.,Hidráulica,Pasada,0.92,0.88
+Petroecuador,Arazá,Sucumbios,No Incorporado,Térmica,MCI,1.05,0.82
+Andes Petro,Mariann Battery,Sucumbios,No Incorporado,Térmica,MCI,1.09,0.8
+Andes Petro,Shiripuno,Orellana,No Incorporado,Térmica,MCI,0.9,0.8
+Andes Petro,Campamento Base,Orellana,No Incorporado,Térmica,MCI,1.09,0.8
+Andes Petro,Mariann 30,Sucumbios,No Incorporado,Térmica,MCI,1.09,0.8
+Andes Petro,Hormiguero A,Orellana,No Incorporado,Térmica,MCI,1.07,0.77
+E.E. Cotopaxi,Catazacón,Cotopaxi,No Incorporado,Hidráulica,Pasada,0.8,0.76
+Petroecuador,Jivino A,Sucumbios,No Incorporado,Térmica,MCI,1.96,0.76
+E.E. Riobamba,Nizag,Chimborazo,No Incorporado,Hidráulica,Pasada,0.8,0.75
+Andes Petro,Dorine H,Sucumbios,No Incorporado,Térmica,MCI,1.0,0.75
+Sipec,PBHI-InchiC,Orellana,No Incorporado,Térmica,MCI,0.84,0.75
+Sabiangosolar,Sabiango Solar,Loja,S.N.I.,Solar,Solar,1.0,0.73
+Renova Loja,Renova Loja,Loja,S.N.I.,Solar,Solar,1.0,0.7
+Lojaenergy,Lojaenergy,Loja,S.N.I.,Solar,Solar,1.0,0.7
+Sipec,PBH-HUA02,Orellana,No Incorporado,Térmica,MCI,0.72,0.7
+Sipec,PBH-PSO24,Orellana,No Incorporado,Térmica,MCI,0.82,0.7
+Andes Petro,MAHOGANNY B,Sucumbios,No Incorporado,Térmica,MCI,0.73,0.65
+Sipec,MDC-LOC16,Orellana,No Incorporado,Térmica,MCI,0.9,0.65
+SERMAA EP,Fábrica Imbabura,Imbabura,S.N.I.,Hidráulica,Pasada,0.79,0.61
+Petroecuador,Pacayacu,Sucumbios,No Incorporado,Térmica,MCI,0.67,0.55
+Andes Petro,Fanny 50,Sucumbios,No Incorporado,Térmica,MCI,0.7,0.5
+Andes Petro,Dorine G,Sucumbios,No Incorporado,Térmica,MCI,0.6,0.5
+Andes Petro,Hormiguero E,Orellana,No Incorporado,Térmica,MCI,0.75,0.5
+Petroecuador,Paka Norte,Orellana,No Incorporado,Térmica,MCI,2.73,0.5
+Enersol,Enersol,Manabi,S.N.I.,Solar,Solar,0.5,0.49
+Petroecuador,Cedros,Orellana,No Incorporado,Térmica,MCI,0.73,0.45
+Petroecuador,Laguna,Sucumbios,No Incorporado,Térmica,MCI,0.82,0.44
+Andes Petro,Estación Dayuma,Orellana,No Incorporado,Térmica,MCI,0.25,0.13
+Petroecuador,PCC-Tierras Orientales,Orellana,No Incorporado,Térmica,MCI,0.15,0.11
+Agua y Gas de Sillunchi,Sillunchi I,Pichincha,S.N.I.,Hidráulica,Pasada,0.1,0.09
+E.E. Galápagos,Baltra Solar,Galápagos,No Incorporado,Solar,Solar,0.07,0.07
+Consejo Provincial De Tungurahua,Tiliví,Tungurahua,S.N.I.,Hidráulica,Pasada,0.1,0.06
+EPMAPS,Carcelén,Pichincha,No Incorporado,Hidráulica,Pasada,0.06,0.06
+Andes Petro,Cami,Orellana,No Incorporado,Térmica,MCI,0.05,0.04
+E.E. Galápagos,San Cristóbal Solar Eolicsa,Galápagos,No Incorporado,Solar,Solar,0.04,0.04
+E.E. Galápagos,Floreana Perla Solar,Galápagos,No Incorporado,Solar,Solar,0.02,0.02
+E.E. Galápagos,Santa Cruz Solar Aislados,Galápagos,No Incorporado,Solar,Solar,0.01,0.01
+E.E. Galápagos,Isabela Solar Aislados,Galápagos,No Incorporado,Solar,Solar,0.01,0.01
+E.E. Galápagos,Floreana Solar Aislados,Galápagos,No Incorporado,Solar,Solar,0.01,0.01
+Petroecuador,Puerto Nuevo,Orellana,No Incorporado,Térmica,MCI,0.0,0.0
+Petroecuador,Pañacocha,Orellana,No Incorporado,Térmica,MCI,0.0,0.0

@@ -1,0 +1,65 @@
+Item,Nombre,Código_Epsr,Tipo,Potencia_Nominal,Factor_de_Planta,Número_Unidades,Potencia_Unitaria,Potencia_Minima,Tipo_Turbina,Factor_de_Produción,Ubicación,Nivel_Mínimo_Embalse,Nivel_Maxímo_Embalse
+1.0,Agoyan,AGOYH0A,Hidroelectrica,156.0,,2.0,78.0,55.0,Francis,1.3,Ambato,1645.0,1651.0
+2.0,Abanico,HABAH0A,Hidroelectrica,38.5,,5.0,7.7,0.0,Pelton,3.08,Morona Santiago,,
+3.0,Abanico 2,HAB2H0A,Hidroelectrica,15.5,,2.0,7.73,0.0,Pelton,3.08,Morona Santiago,,
+4.0,Marcel Laniado,MLANH0A,Hidroelectrica,213.0,,3.0,71.0,50.0,Francis,0.524256,Guayas,70.0,85.0
+5.0,Paute-Molino AB,PAUTH0C,Hidroelectrica,525.0,,5.0,105.0,185.0,Pelton,5.595,Azuay,1970.0,1991.0
+6.0,Paute-Molino C,PAUTHAB,Hidroelectrica,575.0,,5.0,115.0,185.0,Pelton,5.595,Azuay,1970.0,1991.0
+7.0,Pucara,PUCAH0A,Hidroelectrica,73.0,,2.0,36.5,10.0,Pelton,3.528,Tungurahua,3541.0,3565.0
+8.0,Sibimbe,SIBIH0A,Hidroelectrica,15.0,,2.0,7.5,0.0,Francis,1.2,Bolivar,,
+9.0,Calope,CALOH0A,Hidroelectrica,8.35,,1.0,8.35,0.0,Francis,1.433,Cotopaxi,,
+10.0,Calope,CALOH0B,Hidroelectrica,8.35,,1.0,8.35,0.0,Francis,1.433,Cotopaxi,,
+11.0,San Francisco,SFRAH0A,Hidroelectrica,212.0,,2.0,106.0,86.0,Francis,1.881004,Tungurahua,1490.5,1497.5
+12.0,Mazar,MAZAH0A,Hidroelectrica,170.0,,2.0,85.0,50.0,Francis,1.26,Azuay,2098.0,2153.0
+13.0,Ocaña,OCAÑH0A,Hidroelectrica,26.1,,2.0,13.05,0.0,Pelton,3.183,Azogues,,
+14.0,Baba,BABAH0A,Hidroelectrica,42.0,,2.0,21.0,0.0,Kaplan,0.245614,Los Ríos,115.0,118.0
+15.0,Manduriacu,MANDHPAU0A,Hidroelectrica,65.0,,2.0,32.5,10.0,Kaplan,0.309524,Pichincha,470.0,492.7
+16.0,San Bartolo,SBARH0A,Hidroelectrica,53.2,,3.0,17.73,12.29,Francis,0.57,Morona Santiago,,
+17.0,Alazan,AZANH0A,Hidroelectrica,3.0,,1.0,3.0,0.57,Pelton,1.73056,Cañar,,
+18.0,Coca Codo Sinclair,CCSIH,Hidroelectrica,1500.0,0.44,8.0,187.5,0.0,Pelton,5.3042,Napo,1216.0,1229.5
+19.0,San Jose del Tambo,SJTAH0A,Hidroelectrica,8.0,,2.0,4.0,0.0,Francis,1.1952,Bolivar,,
+20.0,Sopladora,SOPLH0A,Hidroelectrica,487.0,,3.0,162.34,106.0,Francis,3.264,Azuay,1313.0,1317.0
+21.0,Topo,TOPOH0A,Hidroelectrica,29.2,,2.0,14.6,0.0,Francis,1.46,Tungurahua,,
+22.0,Victoria,HVICH0A,Hidroelectrica,10.0,,2.0,5.0,0.0,,3.65,Napo,,
+23.0,Due,DUEGH0A,Hidroelectrica,49.7,,2.0,24.85,0.0,Francis,0.994,Sucumbios,,
+24.0,Delsitanisagua,DELSH0A,Hidroelectrica,180.0,,3.0,60.0,0.0,Pelton,4.241,Zamora Chinchipe,1485.0,1491.0
+25.0,Sigchos,SIGCH0A,Hidroelectrica,18.6,,3.0,6.19,0.47,Pelton,2.664,Cotopaxi,,
+26.0,Palmira,PALMH0A,Hidroelectrica,10.0,,2.0,5.0,3.25,Francis,0.7752,Pichincha,,
+27.0,Normandia,NORMH0A,Hidroelectrica,49.6,,5.0,9.92,0.0,Pelton,2.1,Morona Santiago,,
+28.0,Pusuno 1,PUS1H0A,Hidroelectrica,22.0,,2.0,11.0,3.0,Francis,1.758,Napo,,
+29.0,Pusuno 2,PUS2H0A,Hidroelectrica,16.2,,2.0,8.11,3.0,Francis,1.3319,Napo,,
+30.0,Minas San Francisco,MSF0H0A,Hidroelectrica,270.0,,3.0,90.0,20.0,Pelton,4.1254,Azuay,783.33,792.86
+31.0,Río Verde Chico,RVERH0A,Hidroelectrica,10.0,,2.0,5.0,0.0,Pelton,1.713,Tungurahua,,
+32.0,Perlabi,PERLH0A,Hidroelectrica,2.8,,1.0,2.8,0.0,,0.653,,,
+33.0,San Jose de Minas,SJMCH0A,Hidroelectrica,6.0,,1.0,6.0,0.0387,Pelton,2.5869,Pichicnha,,
+34.0,Vindobona,VINDH0A,Hidroelectrica,4.9,,1.0,4.85,0.0,,1.0,Pichincha,,
+35.0,Due 2,DUE2H0A,Hidroelectrica,15.0,,1.0,15.0,0.0,Francis,0.994,Sucumbios,,
+36.0,Chalpi,CHALH0A,Hidroelectrica,7.6,,2.0,3.79,1.1,Pelton,6.9,Pichincha,,
+37.0,Sarapullo,SARAH0A,Hidroelectrica,47.4,,3.0,15.79,6.504,Francis,1.23,Pichincha,,
+38.0,Alluriquin,ALLUH0A,Hidroelectrica,204.0,,3.0,68.0,34.0,Francis,2.04,Santo Domingo,,
+39.0,Sabanilla,SABAH0A,Hidroelectrica,30.0,0.74,2.0,15.0,0.0,Pelton,3.0,Zamora Chinchipe,,
+40.0,Ulba,ULBAH0A,Hidroelectrica,1.0,,1.0,1.0,0.62,,0.6385,Tungurahua,,
+41.0,Huayquichuma,HUAYH0A,Hidroelectrica,6.5,,2.0,3.25,0.0,Pelton,3.757,El Oro,,
+42.0,Alao,ALAOH0A,Hidroelectrica,10.4,,4.0,2.61,0.0,Pelton,,Chimborazo,,
+43.0,Ambi,AMBIH0A,Hidroelectrica,8.0,,2.0,4.0,0.0,,,Carchi,,
+44.0,El Carmen,CARMH0A,Hidroelectrica,8.3,,1.0,8.3,0.0,,,Pichincha,,
+45.0,Los Chillos,CHILH0A,Hidroelectrica,1.8,,2.0,0.9,0.0,,,Pichincha,,
+46.0,Carlos Mora,CMORH0A,Hidroelectrica,2.4,,3.0,0.8,0.0,,,,,
+47.0,Cumbaya,CUMBH0A,Hidroelectrica,40.0,,4.0,10.0,0.0,,,Pichincha,,
+48.0,Guangopolo,GUANH0A,Hidroelectrica,21.0,,6.0,3.5,0.0,,,Pichincha,,
+49.0,Illuchi 1,ILL1H0A,Hidroelectrica,4.0,,1.0,4.0,0.0,,,Cotopaxi,,
+50.0,Illuchi 2,ILL2H0A,Hidroelectrica,5.0,,2.0,2.5,0.0,,,Cotopaxi,,
+,La Playa,LPLAH0A,Hidroelectrica,1.2,,3.0,0.4,0.0,,,,,
+51.0,Nayon,NAYOH0A,Hidroelectrica,30.0,,2.0,15.0,0.0,,,Pichincha,,
+52.0,Pasochoa,PASOH0A,Hidroelectrica,4.6,,2.0,2.3,0.0,,,Pichincha,,
+53.0,Rio Blanco,RBLAH0A,Hidroelectrica,3.0,,1.0,3.0,0.0,,,Chimborazo,,
+54.0,Recuperadora,RECUH0A,Hidroelectrica,14.7,,1.0,14.7,0.0,,,Pichincha,,
+55.0,Saucay,SAUCH0A,Hidroelectrica,24.0,,4.0,6.0,0.0,,,,,
+56.0,Saymirin,SAYMH0A,Hidroelectrica,14.4,,6.0,2.4,0.0,,,,,
+,San Miguel de Car,SMIGH0A,Hidroelectrica,2.9,,1.0,2.94,0.0,,,,,
+,Peninsula,PENIH0A,Hidroelectrica,3.2,,4.0,0.8,0.0,,,Tungurahua,,
+57.0,Papallacta,PAPAH0A,Hidroelectrica,6.2,,2.0,3.1,0.0,,,Pichincha,,
+58.0,Loreto,LOREH0A,Hidroelectrica,1.8,,1.0,1.8,0.0,,,Pichincha,,
+59.0,Saymirin V,SAY5H0A,Hidroelectrica,7.5,,2.0,3.76,0.0,,,,,
+60.0,La Calera,CALEH0A,Hidroelectrica,2.0,,1.0,2.0,0.0,,,,,
+61.0,Isimanchi,ISIMH0A,Hidroelectrica,2.3,,3.0,0.75,0.0,,,,,
