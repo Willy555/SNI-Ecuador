@@ -4,6 +4,35 @@ Red, generación, demanda e hidrología del SNI en tablas CSV, por elemento y si
 
 **Antes de hacerlo público, lee [AVISO.md](AVISO.md).** Parte de la información viene del convenio ESPE y CENACE.
 
+![Mapa de la red existente del SNI, de 22 a 500 kV](imagenes/mapa_red_SNI.png)
+
+Todas las líneas en servicio de 22 a 500 kV sobre el Ecuador continental. Las líneas unen sus extremos en recta y no siguen su recorrido real. La posición de cada punto es aproximada o estimada, y su método está en [`ubicaciones_del_mapa.csv`](imagenes/ubicaciones_del_mapa.csv). Esas ubicaciones sirven para dibujar, no son un dato de CENACE.
+
+Para ver los nombres de las subestaciones hay dos esquemas: [red completa](imagenes/red_completa_SNI.png) y [solo 230 y 500 kV](imagenes/red_230_500_kV.png).
+
+## Cuántos nodos tiene
+
+El sistema tiene **679 barras eléctricas** en Ecuador. La tabla `barras.csv` tiene 680 porque incluye Jamondino, el extremo colombiano de la interconexión.
+
+| Voltaje | Barras |
+|---|---:|
+| 500 kV | 7 |
+| 230 kV | 60 |
+| 138 kV | 115 |
+| 69 kV | 100 |
+| De 22 a 46 kV | 105 |
+| Menos de 22 kV (generadores y terciarios) | 292 |
+| **Total** | **679** |
+
+El modelo de PowerFactory tiene 4.809 secciones de barra. Aquí las que están unidas por interruptores cerrados cuentan como una sola barra.
+
+## Qué tan completa está
+
+- Están todos los elementos de la exportación del modelo de PowerFactory de CENACE. Solo se quitaron siete que no son equipos reales del Ecuador, listados en [`elementos_excluidos.csv`](datos/red/elementos_excluidos.csv).
+- No es una red reducida ni equivalente.
+- El modelo de CENACE llega hasta donde llega: no incluye los alimentadores de distribución y representa una fecha, el 1 de abril de 2026.
+- La central y la tecnología de cada unidad se tomaron del libro de 39 barras, donde estaban clasificadas. Las unidades, sus potencias y sus barras son las de la exportación completa.
+
 ## La red en cifras
 
 | Elemento | Cantidad |
@@ -24,6 +53,25 @@ Red, generación, demanda e hidrología del SNI en tablas CSV, por elemento y si
 | 69 kV | 60 | 710 |
 | 46 kV | 47 | 220 |
 | 22 kV | 5 | 16 |
+
+## Cómo está organizado
+
+```text
+SNI-Ecuador
+├── README.md                 presentación y advertencias
+├── DICCIONARIO.md            significado y unidad de cada columna
+├── FUENTES.md                origen de cada tabla
+├── AVISO.md                  condiciones de uso
+├── comprobar.py              revisa los datos (F5 en Spyder)
+├── imagenes                  mapa y esquemas de la red
+├── comparacion               cruce entre fuentes
+└── datos
+    ├── red                   barras, líneas, transformadores y compensación
+    ├── generacion            unidades, catálogos, operación y costos
+    ├── demanda               horaria, mensual, por barra y por punto de entrega
+    ├── hidrologia            caudales y niveles de embalses
+    └── operacion             flujos en tres horas
+```
 
 ## Red de transmisión
 | Archivo | Contenido | Filas | Fuente |
@@ -98,7 +146,7 @@ Para repetir la revisión, abre `comprobar.py` en Spyder y presiona F5.
 4. **Kilómetros de 230 y 138 kV.** Aquí se suma cada circuito por separado. El Informe Anual da valores menores y no aclara cómo los cuenta.
 5. **Días por punto de entrega.** La fuente no trae fechas. Los archivos originales de lunes, miércoles, sábado y domingo típicos contenían el mismo día, así que se publica una sola vez.
 6. **Estación Ulba.** El Excel de caudales perdió la parte entera de los valores. Se usó el archivo original `hidrologia.dat`.
-7. **Coordenadas.** Las fuentes de la red no las traen. Falta agregarlas.
+7. **Coordenadas.** Las fuentes de la red no las traen. Las del mapa son aproximadas o estimadas y están aparte, en `imagenes/ubicaciones_del_mapa.csv`.
 8. **Barras separadas.** Un nombre que termina en `__2`, `__3` o similar es una sección o celda separada por un interruptor abierto a las 19:00.
 9. **Secuencia cero.** R0, X0 y B0 solo están en las líneas que aparecen en el catálogo anterior.
 

@@ -1,0 +1,7 @@
+*.pfd
+*.dz
+*.xlsm
+~$*
+__pycache__/
+.spyproject/
+.venv*/
