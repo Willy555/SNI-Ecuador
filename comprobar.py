@@ -80,9 +80,5 @@ for archivo in ("costos_generacion", "vida_util", "costo_lineas_banco_mundial", 
                 "precios_combustibles", "factores_emision_co2", "tasa_de_descuento"):
     t = pd.read_csv(R / f"{archivo}.csv")
     prueba(f"{archivo}: cada fila tiene su fuente en la bibliografía", t.fuente.isin(claves).all())
-n = pd.read_csv(R / "datos_necesarios.csv")
-rutas = [x for celda in n.archivo.dropna() for x in celda.split(" y ")]
-prueba("datos necesarios: los archivos indicados existen", all((D.parent / x).exists() for x in rutas))
-print("       datos por estado:", ", ".join(f"{k}: {v}" for k, v in n.estado.value_counts().items()))
 
 print("\nRESULTADO:", "todas las pruebas pasan." if not fallas else f"{len(fallas)} prueba(s) no pasan.")

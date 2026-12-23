@@ -499,19 +499,6 @@ Demanda, despacho y pérdidas de las tres horas.
 | `fecha` |  | año, mes y día (o año y mes) |
 | `hora` |  | fin del periodo; hay un registro adicional a las 19:30 |
 
-## `referencias/datos_necesarios.csv`
-
-Todo lo que necesita la base de datos para planificar: qué hay, qué se toma de afuera y qué falta.
-
-| Columna | Unidad | Significado |
-|---|---|---|
-| `grupo` |  |  |
-| `dato` |  |  |
-| `prioridad` |  |  |
-| `estado` |  | en el repositorio, parcial, referencia internacional o falta |
-| `archivo` |  | dónde está el dato |
-| `quien_lo_tiene_o_nota` |  |  |
-
 ## `referencias/costos_generacion.csv`
 
 Inversión, O&M, consumo específico y factor de planta por tecnología.
@@ -616,20 +603,6 @@ Tasas usadas en la región y en proyectos de transmisión.
 | `fuente` |  | clave de `bibliografia.csv` |
 | `ubicacion_en_la_fuente` |  | tabla, figura o serie donde está el valor |
 | `nota` |  |  |
-
-## `referencias/fuentes_de_series.csv`
-
-Dónde descargar viento, sol, coordenadas y precios de Colombia y Perú.
-
-| Columna | Unidad | Significado |
-|---|---|---|
-| `dato` |  |  |
-| `fuente` |  | cómo o quién lo publica |
-| `que_entrega` |  |  |
-| `resolucion` |  |  |
-| `licencia` |  |  |
-| `enlace` |  |  |
-| `cuidado` |  | limitación de la fuente |
 
 ## `referencias/bibliografia.csv`
 

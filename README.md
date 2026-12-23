@@ -1,6 +1,6 @@
 # Sistema Nacional Interconectado del Ecuador: datos de la red existente
 
-Red, generación, demanda e hidrología del SNI en tablas CSV, por elemento y sin reducir. La carpeta `datos` solo tiene datos registrados o exportados de su fuente. La carpeta `referencias` tiene, aparte, valores internacionales publicados para lo que falta en el Ecuador, cada uno con su cita. No hay supuestos propios ni resultados de optimización.
+Red, generación, demanda e hidrología del SNI en tablas CSV, por elemento y sin reducir. La carpeta `datos` solo tiene datos registrados o exportados de su fuente. La carpeta `referencias` tiene, aparte, valores internacionales publicados, cada uno con su cita. No hay supuestos propios ni resultados de optimización.
 
 **Antes de hacerlo público, lee [AVISO.md](AVISO.md).** Parte de la información viene del convenio ESPE y CENACE.
 
@@ -65,7 +65,7 @@ SNI-Ecuador
 ├── comprobar.py              revisa los datos (F5 en Spyder)
 ├── imagenes                  mapa y esquemas de la red
 ├── comparacion               cruce entre fuentes
-├── referencias               valores internacionales con su cita, y lista de datos que faltan
+├── referencias               valores internacionales con su cita
 └── datos
     ├── red                   barras, líneas, transformadores y compensación
     ├── generacion            unidades, catálogos, operación y costos
@@ -126,11 +126,10 @@ Los casos P03, P12 y P19 son las 03:00, 12:00 y 19:00 del 1 de abril de 2026, se
 
 ## Referencias internacionales
 
-No son datos del SNI. Sirven para completar lo que no está disponible en el país. La explicación y las advertencias están en [`referencias/README.md`](referencias/README.md).
+No son datos del SNI. Sirven de referencia para planificar. La explicación y las advertencias están en [`referencias/README.md`](referencias/README.md).
 
 | Archivo | Contenido | Filas |
 |---|---|---:|
-| [`datos_necesarios.csv`](referencias/datos_necesarios.csv) | Todo lo que necesita la base de datos para planificar: qué hay, qué se toma de afuera y qué falta | 26 |
 | [`costos_generacion.csv`](referencias/costos_generacion.csv) | Inversión, O&M, consumo específico y factor de planta por tecnología | 77 |
 | [`vida_util.csv`](referencias/vida_util.csv) | Vida útil de centrales, líneas y subestaciones | 12 |
 | [`costo_lineas_banco_mundial.csv`](referencias/costo_lineas_banco_mundial.csv) | Costo por km de líneas de 110 a 500 kV en proyectos del Banco Mundial | 10 |
@@ -138,7 +137,6 @@ No son datos del SNI. Sirven para completar lo que no está disponible en el pa�
 | [`precios_combustibles.csv`](referencias/precios_combustibles.csv) | Petróleo, gas, carbón y diésel, con proyección hasta 2028 | 31 |
 | [`factores_emision_co2.csv`](referencias/factores_emision_co2.csv) | CO2 por combustible | 9 |
 | [`tasa_de_descuento.csv`](referencias/tasa_de_descuento.csv) | Tasas usadas en la región y en proyectos de transmisión | 4 |
-| [`fuentes_de_series.csv`](referencias/fuentes_de_series.csv) | Dónde descargar viento, sol, coordenadas y precios de Colombia y Perú | 7 |
 | [`bibliografia.csv`](referencias/bibliografia.csv) | Autor, título, año y enlace de cada fuente | 11 |
 
 ## Comparación entre fuentes
