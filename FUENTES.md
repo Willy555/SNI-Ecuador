@@ -8,6 +8,8 @@
 | IA25 | CENACE, Informe Anual 2025 | público |
 | PME | Plan Maestro de Electricidad, capítulo 4, Anexo 1. Transcripción de [EcuadorElectricGrid](https://github.com/Mateo27007/EcuadorElectricGrid), licencia Apache 2.0 | público |
 
+Las fuentes de la carpeta `referencias` son publicaciones internacionales. Su autor, título, año y enlace están en [`referencias/bibliografia.csv`](referencias/bibliografia.csv).
+
 ## Qué se hizo con los datos
 
 - Las secciones de barra unidas por interruptores cerrados se juntaron en una sola barra eléctrica.

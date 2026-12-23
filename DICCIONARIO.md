@@ -498,3 +498,148 @@ Demanda, despacho y pérdidas de las tres horas.
 | `perdidas_MW` | MW |  |
 | `fecha` |  | año, mes y día (o año y mes) |
 | `hora` |  | fin del periodo; hay un registro adicional a las 19:30 |
+
+## `referencias/datos_necesarios.csv`
+
+Todo lo que necesita la base de datos para planificar: qué hay, qué se toma de afuera y qué falta.
+
+| Columna | Unidad | Significado |
+|---|---|---|
+| `grupo` |  |  |
+| `dato` |  |  |
+| `prioridad` |  |  |
+| `estado` |  | en el repositorio, parcial, referencia internacional o falta |
+| `archivo` |  | dónde está el dato |
+| `quien_lo_tiene_o_nota` |  |  |
+
+## `referencias/costos_generacion.csv`
+
+Inversión, O&M, consumo específico y factor de planta por tecnología.
+
+| Columna | Unidad | Significado |
+|---|---|---|
+| `tecnologia` |  |  |
+| `parametro` |  | qué se mide |
+| `valor` | ver `unidad` | valor publicado |
+| `unidad` |  |  |
+| `dolares_del_anio` |  | año del dólar en que está el costo |
+| `ambito` |  | país o región que representa |
+| `fuente` |  | clave de `bibliografia.csv` |
+| `ubicacion_en_la_fuente` |  | tabla, figura o serie donde está el valor |
+| `nota` |  |  |
+
+## `referencias/vida_util.csv`
+
+Vida útil de centrales, líneas y subestaciones.
+
+| Columna | Unidad | Significado |
+|---|---|---|
+| `elemento` |  |  |
+| `vida_util_anios` | años |  |
+| `ambito` |  | país o región que representa |
+| `fuente` |  | clave de `bibliografia.csv` |
+| `ubicacion_en_la_fuente` |  | tabla, figura o serie donde está el valor |
+| `nota` |  |  |
+
+## `referencias/costo_lineas_banco_mundial.csv`
+
+Costo por km de líneas de 110 a 500 kV en proyectos del Banco Mundial.
+
+| Columna | Unidad | Significado |
+|---|---|---|
+| `voltaje_kV` | kV |  |
+| `circuitos` |  |  |
+| `promedio_USD_por_km` | USD/km |  |
+| `minimo_USD_por_km` | USD/km |  |
+| `maximo_USD_por_km` | USD/km |  |
+| `proyectos` |  | cuántos proyectos tiene la muestra |
+| `dolares_del_anio` |  | año del dólar en que está el costo |
+| `fuente` |  | clave de `bibliografia.csv` |
+| `ubicacion_en_la_fuente` |  | tabla, figura o serie donde está el valor |
+| `nota` |  |  |
+
+## `referencias/costo_transmision_colombia.csv`
+
+Líneas, bahías y transformadores de 230 y 500 kV según el regulador de Colombia.
+
+| Columna | Unidad | Significado |
+|---|---|---|
+| `codigo` |  | unidad constructiva |
+| `grupo` |  |  |
+| `descripcion` |  |  |
+| `voltaje_kV` | kV |  |
+| `altitud` | m | nivel de altura sobre el mar |
+| `configuracion` |  | sigla de la resolución |
+| `valor_miles_COP_2008` | miles de pesos colombianos de 2008 |  |
+| `por` |  | unidad a la que corresponde el valor |
+| `vida_util_anios` | años |  |
+| `fuente` |  | clave de `bibliografia.csv` |
+
+## `referencias/precios_combustibles.csv`
+
+Petróleo, gas, carbón y diésel, con proyección hasta 2028.
+
+| Columna | Unidad | Significado |
+|---|---|---|
+| `combustible` |  |  |
+| `periodo` |  | año, o año y mes |
+| `valor` | ver `unidad` | valor publicado |
+| `unidad` |  |  |
+| `tipo` |  | observado o proyección |
+| `fuente` |  | clave de `bibliografia.csv` |
+| `ubicacion_en_la_fuente` |  | tabla, figura o serie donde está el valor |
+| `nota` |  |  |
+
+## `referencias/factores_emision_co2.csv`
+
+CO2 por combustible.
+
+| Columna | Unidad | Significado |
+|---|---|---|
+| `combustible` |  |  |
+| `kg_CO2_por_MMBtu` | kg/MMBtu | poder calorífico superior |
+| `MMBtu_por_unidad` | MMBtu | por la unidad indicada |
+| `unidad` |  |  |
+| `fuente` |  | clave de `bibliografia.csv` |
+| `ubicacion_en_la_fuente` |  | tabla, figura o serie donde está el valor |
+| `nota` |  |  |
+
+## `referencias/tasa_de_descuento.csv`
+
+Tasas usadas en la región y en proyectos de transmisión.
+
+| Columna | Unidad | Significado |
+|---|---|---|
+| `caso` |  |  |
+| `tasa_pct` | % |  |
+| `ambito` |  | país o región que representa |
+| `fuente` |  | clave de `bibliografia.csv` |
+| `ubicacion_en_la_fuente` |  | tabla, figura o serie donde está el valor |
+| `nota` |  |  |
+
+## `referencias/fuentes_de_series.csv`
+
+Dónde descargar viento, sol, coordenadas y precios de Colombia y Perú.
+
+| Columna | Unidad | Significado |
+|---|---|---|
+| `dato` |  |  |
+| `fuente` |  | cómo o quién lo publica |
+| `que_entrega` |  |  |
+| `resolucion` |  |  |
+| `licencia` |  |  |
+| `enlace` |  |  |
+| `cuidado` |  | limitación de la fuente |
+
+## `referencias/bibliografia.csv`
+
+Autor, título, año y enlace de cada fuente.
+
+| Columna | Unidad | Significado |
+|---|---|---|
+| `clave` |  | identificador que usan las otras tablas |
+| `autor` |  |  |
+| `titulo` |  |  |
+| `anio` |  |  |
+| `enlace` |  |  |
+| `consultado` |  | fecha de consulta |

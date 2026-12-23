@@ -1,0 +1,78 @@
+tecnologia,parametro,valor,unidad,dolares_del_anio,ambito,fuente,ubicacion_en_la_fuente,nota
+Solar fotovoltaica,inversion,667,USD/kW,2025,Promedio mundial,IRENA2026,Figura S1,"Costo total instalado, proyectos que entraron en 2025"
+Solar fotovoltaica,factor_de_planta,16,%,,Promedio mundial,IRENA2026,Figura S1,No usar para Ecuador: depende del recurso de cada sitio
+Solar fotovoltaica,costo_nivelado,44,USD/MWh,2025,Promedio mundial,IRENA2026,Figura S1,Solo para comparar; el modelo calcula su propio costo
+Eólica terrestre,inversion,976,USD/kW,2025,Promedio mundial,IRENA2026,Figura S1,"Costo total instalado, proyectos que entraron en 2025"
+Eólica terrestre,factor_de_planta,36,%,,Promedio mundial,IRENA2026,Figura S1,No usar para Ecuador: depende del recurso de cada sitio
+Eólica terrestre,costo_nivelado,33,USD/MWh,2025,Promedio mundial,IRENA2026,Figura S1,Solo para comparar; el modelo calcula su propio costo
+Eólica marina,inversion,2931,USD/kW,2025,Promedio mundial,IRENA2026,Figura S1,"Costo total instalado, proyectos que entraron en 2025"
+Eólica marina,factor_de_planta,41,%,,Promedio mundial,IRENA2026,Figura S1,No usar para Ecuador: depende del recurso de cada sitio
+Eólica marina,costo_nivelado,78,USD/MWh,2025,Promedio mundial,IRENA2026,Figura S1,Solo para comparar; el modelo calcula su propio costo
+Solar de concentración,inversion,2418,USD/kW,2025,Promedio mundial,IRENA2026,Figura S1,"Costo total instalado, proyectos que entraron en 2025"
+Solar de concentración,factor_de_planta,22,%,,Promedio mundial,IRENA2026,Figura S1,No usar para Ecuador: depende del recurso de cada sitio
+Solar de concentración,costo_nivelado,115,USD/MWh,2025,Promedio mundial,IRENA2026,Figura S1,Solo para comparar; el modelo calcula su propio costo
+Hidroeléctrica,inversion,2079,USD/kW,2025,Promedio mundial,IRENA2026,Figura S1,"Costo total instalado, proyectos que entraron en 2025"
+Hidroeléctrica,factor_de_planta,43,%,,Promedio mundial,IRENA2026,Figura S1,No usar para Ecuador: depende del recurso de cada sitio
+Hidroeléctrica,costo_nivelado,62,USD/MWh,2025,Promedio mundial,IRENA2026,Figura S1,Solo para comparar; el modelo calcula su propio costo
+Geotermia,inversion,5997,USD/kW,2025,Promedio mundial,IRENA2026,Figura S1,"Costo total instalado, proyectos que entraron en 2025"
+Geotermia,factor_de_planta,85,%,,Promedio mundial,IRENA2026,Figura S1,No usar para Ecuador: depende del recurso de cada sitio
+Geotermia,costo_nivelado,89,USD/MWh,2025,Promedio mundial,IRENA2026,Figura S1,Solo para comparar; el modelo calcula su propio costo
+Bioenergía,inversion,3606,USD/kW,2025,Promedio mundial,IRENA2026,Figura S1,"Costo total instalado, proyectos que entraron en 2025"
+Bioenergía,factor_de_planta,78,%,,Promedio mundial,IRENA2026,Figura S1,No usar para Ecuador: depende del recurso de cada sitio
+Bioenergía,costo_nivelado,86,USD/MWh,2025,Promedio mundial,IRENA2026,Figura S1,Solo para comparar; el modelo calcula su propio costo
+Batería de 4 horas,inversion,140,USD/kWh,2025,Promedio mundial,IRENA2026,Resumen ejecutivo,Valor aproximado según la fuente. Por 4 horas equivale a 560 USD/kW
+Solar fotovoltaica,inversion,1484,USD/kW,2025,Estados Unidos,EIA2026,Tabla 3,Promedio ponderado por región. Con seguimiento. Sin factor regional: 1396 USD/kW Sin intereses durante la construcción
+Solar fotovoltaica,om_fijo,23.60,USD/kW-año,2025,Estados Unidos,EIA2026,Tabla 3,
+Solar fotovoltaica,om_variable,0.00,USD/MWh,2025,Estados Unidos,EIA2026,Tabla 3,Sin combustible
+Solar fotovoltaica,tamano_de_la_planta,150,MW,,Estados Unidos,EIA2026,Tabla 3,
+Solar fotovoltaica con batería de 4 horas,inversion,1903,USD/kW,2025,Estados Unidos,EIA2026,Tabla 3,Sin intereses durante la construcción
+Solar fotovoltaica con batería de 4 horas,om_fijo,40.00,USD/kW-año,2025,Estados Unidos,EIA2026,Tabla 3,
+Solar fotovoltaica con batería de 4 horas,om_variable,0.00,USD/MWh,2025,Estados Unidos,EIA2026,Tabla 3,Sin combustible
+Solar fotovoltaica con batería de 4 horas,tamano_de_la_planta,150,MW,,Estados Unidos,EIA2026,Tabla 3,
+Eólica terrestre,inversion,1712,USD/kW,2025,Estados Unidos,EIA2026,Tabla 3,Promedio ponderado por región. Sin factor regional: 1502 USD/kW Sin intereses durante la construcción
+Eólica terrestre,om_fijo,34.57,USD/kW-año,2025,Estados Unidos,EIA2026,Tabla 3,
+Eólica terrestre,om_variable,0.00,USD/MWh,2025,Estados Unidos,EIA2026,Tabla 3,Sin combustible
+Eólica terrestre,tamano_de_la_planta,200,MW,,Estados Unidos,EIA2026,Tabla 3,
+Eólica marina,inversion,3711,USD/kW,2025,Estados Unidos,EIA2026,Tabla 3,Sin intereses durante la construcción
+Eólica marina,om_fijo,161.09,USD/kW-año,2025,Estados Unidos,EIA2026,Tabla 3,
+Eólica marina,om_variable,0.00,USD/MWh,2025,Estados Unidos,EIA2026,Tabla 3,Sin combustible
+Eólica marina,tamano_de_la_planta,900,MW,,Estados Unidos,EIA2026,Tabla 3,
+Hidroeléctrica,inversion,3280,USD/kW,2025,Estados Unidos,EIA2026,Tabla 3,"Costo de la planta más barata según el sitio en Estados Unidos, no un promedio Sin intereses durante la construcción"
+Hidroeléctrica,om_fijo,51.30,USD/kW-año,2025,Estados Unidos,EIA2026,Tabla 3,
+Hidroeléctrica,om_variable,1.71,USD/MWh,2025,Estados Unidos,EIA2026,Tabla 3,Sin combustible
+Hidroeléctrica,tamano_de_la_planta,100,MW,,Estados Unidos,EIA2026,Tabla 3,
+Geotermia,inversion,3282,USD/kW,2025,Estados Unidos,EIA2026,Tabla 3,"Costo de la planta más barata según el sitio en Estados Unidos, no un promedio Sin intereses durante la construcción"
+Geotermia,om_fijo,167.86,USD/kW-año,2025,Estados Unidos,EIA2026,Tabla 3,
+Geotermia,om_variable,0.00,USD/MWh,2025,Estados Unidos,EIA2026,Tabla 3,Sin combustible
+Geotermia,tamano_de_la_planta,50,MW,,Estados Unidos,EIA2026,Tabla 3,
+Biomasa,inversion,4843,USD/kW,2025,Estados Unidos,EIA2026,Tabla 3,Sin intereses durante la construcción
+Biomasa,om_fijo,154.26,USD/kW-año,2025,Estados Unidos,EIA2026,Tabla 3,
+Biomasa,om_variable,5.93,USD/MWh,2025,Estados Unidos,EIA2026,Tabla 3,Sin combustible
+Biomasa,tamano_de_la_planta,50,MW,,Estados Unidos,EIA2026,Tabla 3,
+Biomasa,consumo_especifico,13300,Btu/kWh,,Estados Unidos,EIA2026,Tabla 3,Poder calorífico superior
+"Gas, ciclo combinado de un eje",inversion,1086,USD/kW,2025,Estados Unidos,EIA2026,Tabla 3,Sin intereses durante la construcción
+"Gas, ciclo combinado de un eje",om_fijo,16.23,USD/kW-año,2025,Estados Unidos,EIA2026,Tabla 3,
+"Gas, ciclo combinado de un eje",om_variable,3.49,USD/MWh,2025,Estados Unidos,EIA2026,Tabla 3,Sin combustible
+"Gas, ciclo combinado de un eje",tamano_de_la_planta,627,MW,,Estados Unidos,EIA2026,Tabla 3,
+"Gas, ciclo combinado de un eje",consumo_especifico,6226,Btu/kWh,,Estados Unidos,EIA2026,Tabla 3,Poder calorífico superior
+"Gas, ciclo combinado de varios ejes",inversion,1032,USD/kW,2025,Estados Unidos,EIA2026,Tabla 3,Planta de 1227 MW; una más pequeña cuesta más por kW Sin intereses durante la construcción
+"Gas, ciclo combinado de varios ejes",om_fijo,12.69,USD/kW-año,2025,Estados Unidos,EIA2026,Tabla 3,
+"Gas, ciclo combinado de varios ejes",om_variable,3.57,USD/MWh,2025,Estados Unidos,EIA2026,Tabla 3,Sin combustible
+"Gas, ciclo combinado de varios ejes",tamano_de_la_planta,1227,MW,,Estados Unidos,EIA2026,Tabla 3,
+"Gas, ciclo combinado de varios ejes",consumo_especifico,6226,Btu/kWh,,Estados Unidos,EIA2026,Tabla 3,Poder calorífico superior
+"Gas, turbina aeroderivada",inversion,2275,USD/kW,2025,Estados Unidos,EIA2026,Tabla 3,Sin intereses durante la construcción
+"Gas, turbina aeroderivada",om_fijo,9.99,USD/kW-año,2025,Estados Unidos,EIA2026,Tabla 3,
+"Gas, turbina aeroderivada",om_variable,5.97,USD/MWh,2025,Estados Unidos,EIA2026,Tabla 3,Sin combustible
+"Gas, turbina aeroderivada",tamano_de_la_planta,211,MW,,Estados Unidos,EIA2026,Tabla 3,
+"Gas, turbina aeroderivada",consumo_especifico,9447,Btu/kWh,,Estados Unidos,EIA2026,Tabla 3,Poder calorífico superior
+"Gas, turbina industrial",inversion,1158,USD/kW,2025,Estados Unidos,EIA2026,Tabla 3,Sin intereses durante la construcción
+"Gas, turbina industrial",om_fijo,7.18,USD/kW-año,2025,Estados Unidos,EIA2026,Tabla 3,
+"Gas, turbina industrial",om_variable,4.17,USD/MWh,2025,Estados Unidos,EIA2026,Tabla 3,Sin combustible
+"Gas, turbina industrial",tamano_de_la_planta,419,MW,,Estados Unidos,EIA2026,Tabla 3,
+"Gas, turbina industrial",consumo_especifico,9142,Btu/kWh,,Estados Unidos,EIA2026,Tabla 3,Poder calorífico superior
+Batería de 4 horas,inversion,1521,USD/kW,2025,Estados Unidos,EIA2026,Tabla 3,Sin intereses durante la construcción
+Batería de 4 horas,om_fijo,41.84,USD/kW-año,2025,Estados Unidos,EIA2026,Tabla 3,
+Batería de 4 horas,om_variable,0.00,USD/MWh,2025,Estados Unidos,EIA2026,Tabla 3,Sin combustible
+Batería de 4 horas,tamano_de_la_planta,150,MW,,Estados Unidos,EIA2026,Tabla 3,
+Batería de 4 horas,om_fijo,4,% de la inversión por año,,Estados Unidos,NLR2025B,Costos de O&M,Incluye compensar la degradación
+Batería de 4 horas,eficiencia_ida_y_vuelta,85,%,,Estados Unidos,NLR2025B,Eficiencia,

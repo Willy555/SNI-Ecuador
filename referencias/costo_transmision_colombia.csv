@@ -1,0 +1,36 @@
+codigo,grupo,descripcion,voltaje_kV,altitud,configuracion,valor_miles_COP_2008,por,vida_util_anios,fuente
+LI211,línea,"Km de línea, 1 circuito",230,hasta 500 m,,285994,km,40,CREG2009
+LI212,línea,"Km de línea, 2 circuitos",230,hasta 500 m,,421565,km,40,CREG2009
+LI213,línea,"Km de línea, 2 circuitos, 2 subconductores por fase",230,hasta 500 m,,617042,km,40,CREG2009
+LI221,línea,"Km de línea, 1 circuito",230,de 500 a 2000 m,,300396,km,40,CREG2009
+LI222,línea,"Km de línea, 2 circuitos",230,de 500 a 2000 m,,453582,km,40,CREG2009
+LI223,línea,"Km de línea, 2 circuitos, 2 subconductores por fase",230,de 500 a 2000 m,,617042,km,40,CREG2009
+LI231,línea,"Km de línea, 1 circuito",230,más de 2000 m,,338089,km,40,CREG2009
+LI232,línea,"Km de línea, 2 circuitos",230,más de 2000 m,,492049,km,40,CREG2009
+LI233,línea,"Km de línea, 2 circuitos, 2 subconductores por fase",230,más de 2000 m,,617042,km,40,CREG2009
+LI511,línea,"Km de línea, 1 circuito, 4 subconductores por fase",500,hasta 500 m,,583314,km,40,CREG2009
+LI521,línea,"Km de línea, 1 circuito, 4 subconductores por fase",500,de 500 a 2000 m,,637274,km,40,CREG2009
+SE201,subestación,Bahía de línea,230,,BS,2235080,bahía,30,CREG2009
+SE202,subestación,Bahía de transformador,230,,BS,1694181,bahía,30,CREG2009
+SE203,subestación,Bahía de línea,230,,BPT,2435395,bahía,30,CREG2009
+SE204,subestación,Bahía de transformador,230,,BPT,1987687,bahía,30,CREG2009
+SE205,subestación,Bahía de línea,230,,DB,2464749,bahía,30,CREG2009
+SE206,subestación,Bahía de transformador,230,,DB,1908239,bahía,30,CREG2009
+SE207,subestación,Bahía de línea,230,,DBT,2615170,bahía,30,CREG2009
+SE208,subestación,Bahía de transformador,230,,DBT,2072668,bahía,30,CREG2009
+SE209,subestación,Bahía de línea,230,,DBB,2675374,bahía,30,CREG2009
+SE210,subestación,Bahía de transformador,230,,DBB,2133273,bahía,30,CREG2009
+SE211,subestación,Bahía de línea,230,,IM,2569253,bahía,30,CREG2009
+SE212,subestación,Bahía de transformador,230,,IM,2026751,bahía,30,CREG2009
+SE213,subestación,Bahía de línea,230,,AN,2643048,bahía,30,CREG2009
+SE214,subestación,Bahía de transformador,230,,AN,2193975,bahía,30,CREG2009
+SE215,subestación,Bahía de línea,230,,EDB,5406440,bahía,30,CREG2009
+SE216,subestación,Bahía de transformador,230,,EDB,4883918,bahía,30,CREG2009
+SE217,subestación,Bahía de línea,230,,EDBT,5734653,bahía,30,CREG2009
+SE218,subestación,Bahía de transformador,230,,EDBT,5212131,bahía,30,CREG2009
+SE501,subestación,Bahía de línea,500,,DBT,6427761,bahía,30,CREG2009
+SE502,subestación,Bahía de transformador,500,,DBT,5294340,bahía,30,CREG2009
+SE503,subestación,Bahía de línea,500,,IM,6284579,bahía,30,CREG2009
+SE504,subestación,Bahía de transformador,500,,IM,4972599,bahía,30,CREG2009
+ATR01,transformador,"Banco de autotransformadores 500/230 kV, 450 MVA",500,,,18003884,banco,30,CREG2009
+ATR02,transformador,"Autotransformador monofásico de reserva 500/230 kV, 150 MVA",500,,,5129692,unidad,30,CREG2009

@@ -1,0 +1,10 @@
+combustible,kg_CO2_por_MMBtu,MMBtu_por_unidad,unidad,fuente,ubicacion_en_la_fuente,nota
+Gas natural,53.06,0.001026,pie cúbico,EPA2024,Tabla 1,
+Diésel (Distillate No. 2),73.96,0.138,galón,EPA2024,Tabla 1,
+Fuel oil No. 4 (Distillate No. 4),75.04,0.146,galón,EPA2024,Tabla 1,
+Fuel oil No. 5 (Residual No. 5),72.93,0.140,galón,EPA2024,Tabla 1,
+Fuel oil No. 6 (Residual No. 6),75.10,0.150,galón,EPA2024,Tabla 1,
+Petróleo crudo,74.54,0.138,galón,EPA2024,Tabla 1,
+Carbón bituminoso,93.28,24.93,tonelada corta,EPA2024,Tabla 1,
+Residuos agrícolas,118.17,8.25,tonelada corta,EPA2024,Tabla 1,CO2 biogénico: se reporta aparte
+Biogás de relleno sanitario,52.07,0.000485,pie cúbico,EPA2024,Tabla 1,CO2 biogénico: se reporta aparte

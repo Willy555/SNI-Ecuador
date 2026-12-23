@@ -1,0 +1,8 @@
+dato,fuente,que_entrega,resolucion,licencia,enlace,cuidado
+Viento y radiación por hora,"ERA5, Copernicus",Series horarias desde 1940,"0,25 grados, cada hora",CC BY 4.0,https://cds.climate.copernicus.eu/datasets/reanalysis-era5-single-levels,La malla es gruesa para la Sierra; corregir con mediciones o con los atlas
+Generación solar y eólica por hora,Renewables.ninja,Potencia horaria simulada en un punto,cada hora,CC BY-NC 4.0,https://www.renewables.ninja/,Uso no comercial: para un trabajo contratado hay que pedir permiso
+Recurso solar por zona,"Global Solar Atlas, Banco Mundial",Mapas y capas GIS por país,,CC BY 4.0,https://globalsolaratlas.info/download,"Promedios de largo plazo, no series horarias"
+Recurso eólico por zona,"Global Wind Atlas, DTU y Banco Mundial",Velocidad y densidad de potencia a varias alturas,,ver en el sitio,https://globalwindatlas.info/,"Promedios de largo plazo, no series horarias"
+Ubicación de líneas y subestaciones,"OpenStreetMap, vía Open Infrastructure Map",Trazado y puntos de la red dibujada,,ODbL 1.0,https://openinframap.org/stats/area/Ecuador,No está completa; revisar con imagen satelital
+Precio y operación del mercado de Colombia,"SiMEM, XM","Conjuntos de datos en CSV, JSON y XML, con API",,"datos abiertos, ver en el sitio",https://www.simem.co/,Falta el límite real de intercambio con Ecuador en sequía
+Costo marginal del sistema de Perú,COES,Costos marginales de corto plazo,,ver en el sitio,https://www.coes.org.pe/,Falta el límite real de intercambio con Ecuador en sequía

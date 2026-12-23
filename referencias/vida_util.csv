@@ -1,0 +1,13 @@
+elemento,vida_util_anios,ambito,fuente,ubicacion_en_la_fuente,nota
+Solar fotovoltaica,30,Estados Unidos,NLR2025A,Technical Lifetimes for Technologies,"Vida técnica, no plazo de recuperación de la inversión"
+Eólica terrestre,30,Estados Unidos,NLR2025A,Technical Lifetimes for Technologies,"Vida técnica, no plazo de recuperación de la inversión"
+Eólica marina,30,Estados Unidos,NLR2025A,Technical Lifetimes for Technologies,"Vida técnica, no plazo de recuperación de la inversión"
+Geotermia,30,Estados Unidos,NLR2025A,Technical Lifetimes for Technologies,"Vida técnica, no plazo de recuperación de la inversión"
+Hidroeléctrica,100,Estados Unidos,NLR2025A,Technical Lifetimes for Technologies,"Vida técnica, no plazo de recuperación de la inversión"
+Hidroeléctrica de bombeo,100,Estados Unidos,NLR2025A,Technical Lifetimes for Technologies,"Vida técnica, no plazo de recuperación de la inversión"
+Biomasa,45,Estados Unidos,NLR2025A,Technical Lifetimes for Technologies,"Vida técnica, no plazo de recuperación de la inversión"
+Gas natural,30,Estados Unidos,NLR2025A,Technical Lifetimes for Technologies,"Vida técnica, no plazo de recuperación de la inversión"
+Batería,15,Estados Unidos,NLR2025A,Technical Lifetimes for Technologies,"Vida técnica, no plazo de recuperación de la inversión"
+Línea de transmisión de 230 y 500 kV,40,Colombia,CREG2009,Unidades constructivas de líneas,
+Equipos de subestación de 230 y 500 kV,30,Colombia,CREG2009,Unidades constructivas de subestaciones,
+Banco de autotransformadores 500/230 kV,30,Colombia,CREG2009,ATR01,

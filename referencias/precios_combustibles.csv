@@ -1,0 +1,32 @@
+combustible,periodo,valor,unidad,tipo,fuente,ubicacion_en_la_fuente,nota
+Petróleo Brent,2024,80.7,USD/barril,observado,BM2026,Tabla 1,Dólares corrientes
+Petróleo Brent,2025,69,USD/barril,observado,BM2026,Tabla 1,Dólares corrientes
+Petróleo Brent,2026,91,USD/barril,proyección,BM2026,Tabla 1,Dólares corrientes
+Petróleo Brent,2027,79,USD/barril,proyección,BM2026,Tabla 1,Dólares corrientes
+Petróleo Brent,2028,70,USD/barril,proyección,BM2026,Tabla 1,Dólares corrientes
+"Gas natural, Estados Unidos",2024,2.2,USD/MMBtu,observado,BM2026,Tabla 1,Dólares corrientes
+"Gas natural, Estados Unidos",2025,3.5,USD/MMBtu,observado,BM2026,Tabla 1,Dólares corrientes
+"Gas natural, Estados Unidos",2026,3.5,USD/MMBtu,proyección,BM2026,Tabla 1,Dólares corrientes
+"Gas natural, Estados Unidos",2027,3.7,USD/MMBtu,proyección,BM2026,Tabla 1,Dólares corrientes
+"Gas natural, Estados Unidos",2028,3.9,USD/MMBtu,proyección,BM2026,Tabla 1,Dólares corrientes
+"Gas natural, Europa",2024,11,USD/MMBtu,observado,BM2026,Tabla 1,Dólares corrientes
+"Gas natural, Europa",2025,12,USD/MMBtu,observado,BM2026,Tabla 1,Dólares corrientes
+"Gas natural, Europa",2026,19,USD/MMBtu,proyección,BM2026,Tabla 1,Dólares corrientes
+"Gas natural, Europa",2027,17.5,USD/MMBtu,proyección,BM2026,Tabla 1,Dólares corrientes
+"Gas natural, Europa",2028,12.5,USD/MMBtu,proyección,BM2026,Tabla 1,Dólares corrientes
+"Gas natural licuado, Japón",2024,12.8,USD/MMBtu,observado,BM2026,Tabla 1,Dólares corrientes
+"Gas natural licuado, Japón",2025,12,USD/MMBtu,observado,BM2026,Tabla 1,Dólares corrientes
+"Gas natural licuado, Japón",2026,20,USD/MMBtu,proyección,BM2026,Tabla 1,Dólares corrientes
+"Gas natural licuado, Japón",2027,18,USD/MMBtu,proyección,BM2026,Tabla 1,Dólares corrientes
+"Gas natural licuado, Japón",2028,13,USD/MMBtu,proyección,BM2026,Tabla 1,Dólares corrientes
+"Carbón, Australia",2024,136.1,USD/t,observado,BM2026,Tabla 1,Dólares corrientes
+"Carbón, Australia",2025,108.4,USD/t,observado,BM2026,Tabla 1,Dólares corrientes
+"Carbón, Australia",2026,135,USD/t,proyección,BM2026,Tabla 1,Dólares corrientes
+"Carbón, Australia",2027,130,USD/t,proyección,BM2026,Tabla 1,Dólares corrientes
+"Carbón, Australia",2028,125,USD/t,proyección,BM2026,Tabla 1,Dólares corrientes
+"Diésel ULSD, Costa del Golfo",2021,2.017,USD/galón,observado,FREDA,"Serie ADFUELUSGULF, promedio anual","Precio al por mayor, sin flete a Ecuador"
+"Diésel ULSD, Costa del Golfo",2022,3.509,USD/galón,observado,FREDA,"Serie ADFUELUSGULF, promedio anual","Precio al por mayor, sin flete a Ecuador"
+"Diésel ULSD, Costa del Golfo",2023,2.734,USD/galón,observado,FREDA,"Serie ADFUELUSGULF, promedio anual","Precio al por mayor, sin flete a Ecuador"
+"Diésel ULSD, Costa del Golfo",2024,2.365,USD/galón,observado,FREDA,"Serie ADFUELUSGULF, promedio anual","Precio al por mayor, sin flete a Ecuador"
+"Diésel ULSD, Costa del Golfo",2025,2.222,USD/galón,observado,FREDA,"Serie ADFUELUSGULF, promedio anual","Precio al por mayor, sin flete a Ecuador"
+"Diésel ULSD, Costa del Golfo",2026-08,4.208,USD/galón,observado,FREDM,"Serie MDFUELUSGULF, mes de agosto","Promedio mensual, no anual"
